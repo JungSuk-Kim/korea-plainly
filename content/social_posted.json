@@ -403,6 +403,10 @@
     "kakaotalk-korea-guide": {
       "at": "2026-11-29T09:25:40+00:00",
       "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3gvkbaqn52h"
+    },
+    "arriving-in-korea-checklist": {
+      "at": "2026-11-29T18:52:19+00:00",
+      "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3hv7iaf6g25"
     }
   },
   "bluesky_videos": {
@@ -1309,6 +1313,10 @@
     "busan-1-day-itinerary": {
       "at": "2026-11-29T09:25:46+00:00",
       "ref": "1261611360380213_122119134537509276"
+    },
+    "kakaotalk-korea-guide": {
+      "at": "2026-11-29T18:52:24+00:00",
+      "ref": "1261611360380213_122119243173509276"
     }
   },
   "threads": {
@@ -1695,6 +1703,10 @@
     "busan-1-day-itinerary": {
       "at": "2026-11-29T09:25:59+00:00",
       "ref": "18136056481783461"
+    },
+    "kakaotalk-korea-guide": {
+      "at": "2026-11-29T18:52:36+00:00",
+      "ref": "17922719115540391"
     }
   }
 }
