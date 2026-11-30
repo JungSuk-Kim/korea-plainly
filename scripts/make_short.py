@@ -19,6 +19,10 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from stock_video import credit as clip_credit, stock_clip  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = Path(__file__).resolve().parent / "fonts"
 W, H, FPS = 1080, 1920, 30
@@ -166,21 +170,23 @@ def vs_badge(d, cx, cy, r=86):
     d.text((cx - d.textlength("VS", font=f) / 2, cy - 50), "VS", font=f, fill=WHITE)
 
 
-def split_frame(slide, korea_label="KOREA"):
-    """Like the hand-made comparison Shorts: the home side on top, Korea below, a VS badge on the seam."""
+def split_parts(slide, korea_label="KOREA"):
+    """Like the hand-made comparison Shorts: the home side on top, Korea below, a VS badge on the seam.
+    Returns (background photos, transparent decoration), so stock clips can play between the two."""
     half = H // 2
     vs = slide["vs"]
     top = cover_fit(Image.open(ROOT / vs["file"]), W, half) if vs.get("file") else home_panel(vs, W, half)
     with Image.open(ROOT / slide["file"]) as im:
         bottom = cover_fit(im, W, H - half)
-    img = Image.new("RGB", (W, H))
-    img.paste(top, (0, 0))
-    img.paste(bottom, (0, half))
-    d = ImageDraw.Draw(img)
+    bg = Image.new("RGB", (W, H))
+    bg.paste(top, (0, 0))
+    bg.paste(bottom, (0, half))
+    deco = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(deco)
     d.rectangle([0, half - 5, W, half + 5], fill=WHITE)
     label_pill(d, vs["label"], 80, half - 100, NAVY)
     label_pill(d, korea_label, 80, half + 30, RED)
-    if vs.get("file") and vs.get("text"):   # with a photo, the home fact goes on a strip above its label
+    if (vs.get("file") or vs.get("clip")) and vs.get("text"):   # over a picture, the home fact goes on a strip
         size = 52
         while size > 34 and d.textlength(vs["text"], font=font(size)) > SAFE_RIGHT - 160:
             size -= 2
@@ -189,7 +195,46 @@ def split_frame(slide, korea_label="KOREA"):
         d.rounded_rectangle([80, half - 190, 80 + tw + 40, half - 190 + size + 28], radius=14, fill=(10, 16, 28))
         d.text((100, half - 190 + 10), vs["text"], font=f, fill=CREAM)
     vs_badge(d, W // 2 + 170, half)
-    return img
+    return bg, deco
+
+
+def split_frame(slide, korea_label="KOREA"):
+    bg, deco = split_parts(slide, korea_label)
+    bg = bg.convert("RGBA")
+    bg.alpha_composite(deco)
+    return bg.convert("RGB")
+
+
+COVER = "scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1"
+
+
+def clip_background(slide, dur, tmp, i, korea_label):
+    """A background video for a slide with stock clips (Korea side and/or home side), or None."""
+    vs = slide.get("vs") or {}
+    if not slide.get("clip") and not vs.get("clip"):
+        return None
+    out = tmp / f"bg{i:02d}.mp4"
+    loop = lambda c: ["-stream_loop", "-1", "-t", f"{dur:.2f}", "-i", str(ROOT / c)]  # noqa: E731
+    if not vs:   # a full-screen clip
+        run(["ffmpeg", "-y", *loop(slide["clip"]), "-vf", COVER.format(w=W, h=H) + f",fps={FPS}",
+             "-an", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(out)])
+        return out
+    half = H // 2
+    bg, deco = split_parts(slide, korea_label)
+    bgp, dep = tmp / f"split{i:02d}.jpg", tmp / f"deco{i:02d}.png"
+    bg.save(bgp, quality=92)
+    deco.save(dep)
+    ins, graph, last, n = ["-loop", "1", "-t", f"{dur:.2f}", "-i", str(bgp)], f"[0]fps={FPS}[b0]", "b0", 1
+    for c, h, y in ((vs.get("clip"), half, 0), (slide.get("clip"), H - half, half)):
+        if c:
+            ins += loop(c)
+            graph += f";[{n}]{COVER.format(w=W, h=h)},fps={FPS}[c{n}];[{last}][c{n}]overlay=0:{y}[b{n}]"
+            last, n = f"b{n}", n + 1
+    ins += ["-loop", "1", "-t", f"{dur:.2f}", "-i", str(dep)]
+    graph += f";[{last}][{n}]overlay=0:0,format=yuv420p[v]"
+    run(["ffmpeg", "-y", *ins, "-filter_complex", graph, "-map", "[v]", "-an", "-t", f"{dur:.2f}",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(out)])
+    return out
 
 
 def thumbnail(spec, path):
@@ -198,7 +243,12 @@ def thumbnail(spec, path):
     th = spec.get("thumb") or {}
     if not first:
         return False
-    img = split_frame(dict(first, vs=dict(first["vs"], text="")), th.get("korea", "KOREA"))
+    vs = dict(first["vs"], text="")
+    if vs.get("clip") and not vs.get("file"):   # a still from the home-side clip
+        still = ROOT / "_shorts" / "clips" / (Path(vs["clip"]).stem + "-still.jpg")
+        run(["ffmpeg", "-y", "-v", "error", "-ss", "1.5", "-i", str(ROOT / vs["clip"]), "-frames:v", "1", "-q:v", "3", str(still)])
+        vs["file"] = str(still.relative_to(ROOT))
+    img = split_frame(dict(first, vs=vs), th.get("korea", "KOREA"))
     d = ImageDraw.Draw(img)
     line = th.get("line") or first["title"].upper()
     f = font(120)
@@ -475,9 +525,13 @@ def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False, korea
              "-af", "apad", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
              "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", str(seg)])
         return seg, dur
-    # photo scaled to fill the height; pan slowly from left to right across it (a comparison slide is split instead)
+    # photo scaled to fill the height; pan slowly from left to right across it (a comparison slide is split instead;
+    # a slide with a stock clip plays it, still under the same captions)
+    moving = clip_background(slide, dur, tmp, i, korea_label)
     if slide.get("vs"):
         pan = split_frame(slide, korea_label)
+    elif moving:
+        pan = Image.new("RGB", (W, H))
     else:
         with Image.open(ROOT / slide["file"]) as im:
             im = im.convert("RGB")
@@ -485,6 +539,8 @@ def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False, korea
             pan = im.resize((max(W, int(im.width * scale)), H), Image.LANCZOS)
     photo = tmp / f"photo{i:02d}.jpg"
     pan.save(photo, quality=92)
+    if moving:
+        pan = Image.new("RGB", (W, H))
     over = tmp / f"cap{i:02d}.png"
     caption_overlay(slide, over, series)
     travel = max(pan.width - W, 0)
@@ -493,7 +549,8 @@ def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False, korea
     m_in, m_chain = [], ""
     if mascot:
         m_in, m_chain, last = mascot_layer(audio, dur, 3 + len(subs), last, tmp, offset=i * 1.7)
-    run(["ffmpeg", "-y", "-loop", "1", "-t", f"{dur:.2f}", "-i", str(photo), "-loop", "1", "-t", f"{dur:.2f}", "-i", str(over),
+    first_in = ["-i", str(moving)] if moving else ["-loop", "1", "-t", f"{dur:.2f}", "-i", str(photo)]
+    run(["ffmpeg", "-y", *first_in, "-loop", "1", "-t", f"{dur:.2f}", "-i", str(over),
          *audio_in, *sub_inputs(subs, dur), *m_in, "-filter_complex",
          f"[0]fps={FPS},crop={W}:{H}:x='{x}':y=0[bg];[bg][1]overlay=0:0[base]{chain}{m_chain};[{last}]{fade},format=yuv420p[v]",
          "-map", "[v]", "-map", "2:a", "-af", "apad", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
@@ -514,6 +571,10 @@ def credits(spec):
     for s in spec["slides"]:
         for f in (s.get("file") or s.get("image"), (s.get("vs") or {}).get("file")):
             c = by_file.get(f)
+            if c and c not in out:
+                out.append(c)
+        for q, used in ((s.get("photo_query"), s.get("clip")), ((s.get("vs") or {}).get("photo_query"), (s.get("vs") or {}).get("clip"))):
+            c = used and clip_credit(q)
             if c and c not in out:
                 out.append(c)
     return out
@@ -572,16 +633,26 @@ def main():
     name = Path(args.spec).stem + ("-voice" if args.voice else "-silent")
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
-        taken = set()
+        taken, clips = set(), set()
         for s in spec["slides"]:
             if not s.get("end"):
                 fb = spec.get("fallback") or next((x.get("image") for x in spec["slides"] if x.get("image")), None)
                 s["file"] = slide_photo(s, taken, fb)
                 if s.get("vs") and s["vs"].get("photo_query"):
+                    q = s["vs"]["photo_query"]
+                    c = stock_clip(q, s["vs"].get("require", ()), clips)
+                    if c:
+                        s["vs"]["clip"] = str(c.relative_to(ROOT))
+                        clips.add(s["vs"]["clip"])
                     try:
                         s["vs"]["file"] = slide_photo(s["vs"], taken)
                     except SystemExit as e:   # no free photo of the home side: a plain card says it instead
                         print(f"warning: {e}")
+                if s.get("photo_query") and not s.get("image"):   # the Korea side: a moving clip if one is checked
+                    c = stock_clip(s["photo_query"], s.get("require", ()), clips)
+                    if c:
+                        s["clip"] = str(c.relative_to(ROOT))
+                        clips.add(s["clip"])
         mascot = spec.get("mascot", True) and (MASCOT_DIR / "kkachi_closed.png").exists()
         series = f"{SERIES}  #{episode(Path(args.spec).stem)}" if spec.get("series", True) else None
         body = [i for i, s in enumerate(spec["slides"]) if not s.get("end")]
@@ -601,7 +672,7 @@ def main():
         mix_music(joined, music, total, args.voice, out_dir / f"{name}.mp4")
     from video_text import header
     desc = header(spec["article"], spec.get("summary") or spec["title"]) + [
-            spec.get("hashtags", "#KoreaTravel #Korea #TravelTips"), "", "Photos (Wikimedia Commons, text added):"]
+            spec.get("hashtags", "#KoreaTravel #Korea #TravelTips"), "", "Photos and clips (Wikimedia Commons, Pixabay; text added):"]
     desc += [c.replace("Photo: ", "• ") for c in credits(spec)]
     desc += ["", "Music:", f'"{track}" Kevin MacLeod (incompetech.com)',
              "Licensed under Creative Commons: By Attribution 4.0 License", "http://creativecommons.org/licenses/by/4.0/"]

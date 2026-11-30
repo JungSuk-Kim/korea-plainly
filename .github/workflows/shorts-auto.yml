@@ -51,6 +51,7 @@ jobs:
         if: steps.write.outputs.spec != ''
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           # show the end of the error as an annotation (run logs cannot be read from outside)
           python scripts/make_short.py "${{ steps.write.outputs.spec }}" --voice 2> >(tee err.txt >&2) || {

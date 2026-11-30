@@ -47,7 +47,7 @@ def read(p):
 
 def done():
     """Articles that already have a short (a script, or an uploaded video)."""
-    have = {p.stem for p in SHORTS.glob("*.json")} - {"queue", "music", "photos", "uploads"}
+    have = {p.stem for p in SHORTS.glob("*.json")} - {"queue", "music", "photos", "uploads", "clips", "retitle"}
     for name in ("uploads.json",):
         p = SHORTS / name
         if p.exists():
