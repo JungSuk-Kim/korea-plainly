@@ -192,6 +192,12 @@ def stamp(ref):
     return {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "ref": ref}
 
 
+def handmade():
+    """YouTube ids of hand-made Shorts (content/shorts/uploads.json), whose file is added to the reels release by hand."""
+    log = json.loads(read(ROOT / "content" / "shorts" / "uploads.json"))
+    return {u["youtube"] for u in log.values() if u.get("handmade")}
+
+
 def run_videos(state, limit, dry):
     done = {k: state.setdefault(k, {}) for k in ("instagram_videos", "facebook_videos", "threads_videos")}
     todo = [v for v in videos() if any(v["key"] not in done[k] for k in done
@@ -209,6 +215,16 @@ def run_videos(state, limit, dry):
             continue
         need_file = v["key"] not in done["facebook_videos"] or (not v["long"] and v["key"] not in done["instagram_videos"])
         data = video_file(v) if need_file else None
+        if need_file and data is None and v["key"] in handmade():
+            note("warning", f"{v['slug']}: hand-made Short {v['key']} has no {v['key']}.mp4 on the reels release yet; "
+                            "Reel and Page video wait for it")
+            if E.get("THREADS_ACCESS_TOKEN") and v["key"] not in done["threads_videos"]:
+                try:
+                    done["threads_videos"][v["key"]] = stamp(threads_post(th_text, guide))
+                    note("notice", f"threads_videos: shared {v['slug']} ({v['key']})")
+                except Exception as e:
+                    note("error", f"threads_videos: could not share {v['slug']}: {e}")
+            continue
         if need_file and data is None:
             note("warning", f"{v['slug']}: video file no longer kept; Reel and Page video skipped")
         def fb_ref():
