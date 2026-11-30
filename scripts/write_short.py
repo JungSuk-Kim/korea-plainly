@@ -109,7 +109,7 @@ for first-time visitors to Korea. Turn the article below into one short.
 
 Return JSON only, in this form:
 {{"title": "...", "summary": "...", "hashtags": "#Korea #KoreaTravel ...",
- "thumb": {{"home": "TOKYO", "korea": "SEOUL", "line": "3 THINGS DIFFER"}}, "slides": [
+ "thumb": {{"korea": "SEOUL", "home": "TOKYO", "line1": "3 MISTAKES", "line2": "on the Seoul subway"}}, "slides": [
   {{"kicker": "...", "title": "...", "sub": "...", "voice": "...", "image": "...",
     "vs": {{"label": "JAPAN", "text": "...", "photo_query": "...", "require": ["..."]}}}} or
   {{"kicker": "...", "title": "...", "sub": "...", "voice": "...", "photo_query": "...", "require": ["..."]}}
@@ -152,12 +152,14 @@ Rules:
   * kicker may say "KOREA VS HOME", "NOT LIKE JAPAN", "DIFFERENT HERE"; slide 2 still pays off the hook at once.
   * no mocking of any country, Korea included; the tone is "here's what's different", friendly and useful.
   * The screen is split like our hand-made comparison Shorts: on slides with a contrast (the hook and at least two
-    more), add "vs": "label" = the other place in capitals, 1-2 words ("JAPAN", "TOKYO", "THE US", "HOME");
+    more), add "vs" (Korea is shown on top, the other place below): "label" = the other place in capitals, 1-2 words ("JAPAN", "TOKYO", "THE US", "HOME");
     "text" = the home side in at most 26 characters ("Tap out at any gate"); "photo_query" = a Wikimedia Commons
     search for a photo of exactly that home-side thing ("Tokyo Metro ticket gate"), "require" = 1-2 lowercase words
     that must be in its file title. The slide's own photo is the Korean side. Leave "vs" out where there is no
-    honest contrast. "thumb": the two place labels and one line of at most 18 characters for the thumbnail
-    (a number or the difference: "3 THINGS DIFFER", "TIP OR NOT?").
+    honest contrast. "thumb" (as on our hand-made thumbnails): "korea" and "home" place labels in capitals
+    ("SEOUL" / "TOKYO", "JJIMJILBANG · KOREA" / "ONSEN · JAPAN"), "line1" a short number or hook of at most 18
+    characters ("3 MISTAKES", "5 steps", "Convenience stores"), "line2" what it is about in at most 22 characters
+    ("on the Seoul subway", "for first-timers", "work differently").
 - What has worked best on our channel (Nov 2026): "Korea in January: What to Pack and Do" (37 s, 6 slides, hook
   "January: Pack For Seoul's Cold") is the best so far: 111% watched on average (viewers rewatch it), 113% still
   there at the halfway point. "Korea in November" (37 s, 4 slides) is the other model: 56% watched on average.
@@ -293,9 +295,9 @@ def write(slug):
            "summary": spec.get("summary", ""), "hashtags": spec.get("hashtags", "#Korea #KoreaTravel"),
            "music": TRACKS[len(done()) % len(TRACKS)], "format": form[0], "slides": slides}
     th = spec.get("thumb") if isinstance(spec.get("thumb"), dict) else {}
-    if th.get("home") and th.get("line"):
-        out["thumb"] = {"home": str(th["home"]).upper()[:14], "korea": str(th.get("korea") or "KOREA").upper()[:14],
-                        "line": str(th["line"]).upper()[:22]}
+    if th.get("home") and (th.get("line1") or th.get("line")):
+        out["thumb"] = {"home": str(th["home"]).upper()[:24], "korea": str(th.get("korea") or "KOREA").upper()[:24],
+                        "line1": str(th.get("line1") or th.get("line"))[:20], "line2": str(th.get("line2", ""))[:24]}
     path = SHORTS / f"{slug}.json"
     path.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return path

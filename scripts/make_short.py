@@ -143,58 +143,70 @@ def cover_fit(im, w, h):
     return im.crop((x, y, x + w, y + h))
 
 
-def label_pill(d, text, x, y, fill, size=46):
-    f = font(size)
-    tw = d.textlength(text, font=f)
-    d.rounded_rectangle([x, y, x + tw + 44, y + size + 30], radius=(size + 30) // 2, fill=fill)
-    d.text((x + 22, y + 10), text, font=f, fill=WHITE)
-
-
 def home_panel(vs, w, h):
     """The home side when Commons has no photo of it: a plain card with the home fact in big type."""
     img = Image.new("RGB", (w, h), (52, 64, 88))
     d = ImageDraw.Draw(img)
     f = font(84)
     lines = wrap(d, vs["text"], f, w - 200)
-    y = h - 150 - len(lines) * 100   # just above the label, below the caption
+    y = 90   # just under the seam, above the label and clear of Kkachi
     for line in lines:
         d.text(((w - d.textlength(line, font=f)) / 2, y), line, font=f, fill=CREAM)
         y += 100
     return img
 
 
-def vs_badge(d, cx, cy, r=86):
-    d.ellipse([cx - r - 8, cy - r - 8, cx + r + 8, cy + r + 8], fill=WHITE)
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
-    f = font(84)
-    d.text((cx - d.textlength("VS", font=f) / 2, cy - 50), "VS", font=f, fill=WHITE)
+INTER = FONTS / "Inter-ExtraBold.otf"
+BLUE, YEL = (29, 78, 216), (255, 214, 10)
+
+
+def inter(size):
+    return ImageFont.truetype(str(INTER), size)
+
+
+def chip(d, cx, cy, text, col, size=60):
+    """A coloured place label, centred (the hand-made comparison Shorts' style)."""
+    f = inter(size)
+    w = d.textlength(text, font=f)
+    d.rounded_rectangle((cx - w / 2 - 28, cy - size * 0.72, cx + w / 2 + 28, cy + size * 0.72), 14, fill=col)
+    d.text((cx, cy), text, font=f, fill=WHITE, anchor="mm")
+
+
+def big_text(d, xy, text, size, fill=WHITE):
+    d.text(xy, text, font=inter(size), fill=fill, anchor="mm", stroke_width=max(4, size // 14), stroke_fill=(0, 0, 0))
+
+
+def vs_seam(d):
+    """White seam and the black VS disc with yellow letters, as on the hand-made Shorts."""
+    d.rectangle((0, H // 2 - 5, W, H // 2 + 5), fill=WHITE)
+    r = 120
+    d.ellipse((W / 2 - r, H / 2 - r, W / 2 + r, H / 2 + r), fill=WHITE)
+    r = 104
+    d.ellipse((W / 2 - r, H / 2 - r, W / 2 + r, H / 2 + r), fill=(17, 17, 17))
+    d.text((W / 2, H / 2), "VS", font=inter(96), fill=YEL, anchor="mm")
 
 
 def split_parts(slide, korea_label="KOREA"):
-    """Like the hand-made comparison Shorts: the home side on top, Korea below, a VS badge on the seam.
-    Returns (background photos, transparent decoration), so stock clips can play between the two."""
+    """Like the hand-made comparison Shorts: Korea on top (blue label), the other place below (red label), a VS disc
+    on the seam. Returns (background photos, transparent decoration), so stock clips can play between the two."""
     half = H // 2
     vs = slide["vs"]
-    top = cover_fit(Image.open(ROOT / vs["file"]), W, half) if vs.get("file") else home_panel(vs, W, half)
     with Image.open(ROOT / slide["file"]) as im:
-        bottom = cover_fit(im, W, H - half)
+        top = cover_fit(im, W, half)
+    bottom = cover_fit(Image.open(ROOT / vs["file"]), W, H - half) if vs.get("file") else home_panel(vs, W, H - half)
     bg = Image.new("RGB", (W, H))
     bg.paste(top, (0, 0))
     bg.paste(bottom, (0, half))
     deco = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(deco)
-    d.rectangle([0, half - 5, W, half + 5], fill=WHITE)
-    label_pill(d, vs["label"], 80, half - 100, NAVY)
-    label_pill(d, korea_label, 80, half + 30, RED)
-    if (vs.get("file") or vs.get("clip")) and vs.get("text"):   # over a picture, the home fact goes on a strip
-        size = 52
-        while size > 34 and d.textlength(vs["text"], font=font(size)) > SAFE_RIGHT - 160:
-            size -= 2
-        f = font(size)
-        tw = d.textlength(vs["text"], font=f)
-        d.rounded_rectangle([80, half - 190, 80 + tw + 40, half - 190 + size + 28], radius=14, fill=(10, 16, 28))
-        d.text((100, half - 190 + 10), vs["text"], font=f, fill=CREAM)
-    vs_badge(d, W // 2 + 170, half)
+    chip(d, W / 2, half - 175, korea_label, BLUE, 52)
+    chip(d, W / 2, half + 260, vs["label"], RED, 52)
+    if (vs.get("file") or vs.get("clip")) and vs.get("text"):   # the other place's fact, on its own half
+        size = 64
+        while size > 40 and d.textlength(vs["text"], font=inter(size)) > SAFE_RIGHT - 120:
+            size -= 4
+        big_text(d, (W / 2, half + 140), vs["text"], size, YEL)
+    vs_seam(d)
     return bg, deco
 
 
@@ -225,7 +237,7 @@ def clip_background(slide, dur, tmp, i, korea_label):
     bg.save(bgp, quality=92)
     deco.save(dep)
     ins, graph, last, n = ["-loop", "1", "-t", f"{dur:.2f}", "-i", str(bgp)], f"[0]fps={FPS}[b0]", "b0", 1
-    for c, h, y in ((vs.get("clip"), half, 0), (slide.get("clip"), H - half, half)):
+    for c, h, y in ((slide.get("clip"), half, 0), (vs.get("clip"), H - half, half)):   # Korea on top
         if c:
             ins += loop(c)
             graph += f";[{n}]{COVER.format(w=W, h=h)},fps={FPS}[c{n}];[{last}][c{n}]overlay=0:{y}[b{n}]"
@@ -248,47 +260,28 @@ def thumbnail(spec, path):
         still = ROOT / "_shorts" / "clips" / (Path(vs["clip"]).stem + "-still.jpg")
         run(["ffmpeg", "-y", "-v", "error", "-ss", "1.5", "-i", str(ROOT / vs["clip"]), "-frames:v", "1", "-q:v", "3", str(still)])
         vs["file"] = str(still.relative_to(ROOT))
-    # its own layout, not the video frame: the place names are the thumbnail's message, so they are huge
-    from PIL import ImageEnhance
+    # exactly the hand-made thumbnails' layout (Korea on top, the other place below, two lines of text)
     half = H // 2
-    def pic(f, h):
-        if not f:
-            return home_panel(dict(vs, text=""), W, h)
-        with Image.open(ROOT / f) as im:
-            im = cover_fit(im, W, h)
-        return ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.3)).enhance(1.12)
+    with Image.open(ROOT / first["file"]) as im:
+        top = cover_fit(im, W, half)
+    bottom = cover_fit(Image.open(ROOT / vs["file"]), W, half) if vs.get("file") else home_panel(dict(vs, text=""), W, half)
     img = Image.new("RGB", (W, H))
-    img.paste(pic(vs.get("file"), half), (0, 0))
-    img.paste(pic(first["file"], H - half), (0, half))
-    shade = Image.new("L", (W, H))
+    img.paste(top, (0, 0))
+    img.paste(bottom, (0, half))
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shade)
-    for y in range(H):   # darken towards the seam and the top so the words read on any photo
-        v = max(0, 1 - abs(y - half) / 520) * 150 + max(0, 1 - y / 520) * 170
-        sd.line([(0, y), (W, y)], fill=int(min(v, 200)))
-    img.paste(Image.new("RGB", (W, H), (8, 12, 22)), (0, 0), shade)
+    sd.rectangle((0, 560, W, half), fill=(0, 0, 0, 90))
+    sd.rectangle((0, half, W, half + 400), fill=(0, 0, 0, 90))
+    img = Image.alpha_composite(img.convert("RGBA"), shade).convert("RGB")
     d = ImageDraw.Draw(img)
-    d.rectangle([0, half - 7, W, half + 7], fill=WHITE)
-    big = font(190)
-    home, korea = th.get("home") or vs["label"], th.get("korea", "KOREA")
-    for word, y, col in ((home, half - 360, WHITE), (korea, half + 150, WHITE)):
-        size = 190
-        while size > 90 and d.textlength(word, font=font(size)) > W - 140:
-            size -= 10
-        f = font(size)
-        d.text(((W - d.textlength(word, font=f)) / 2, y), word, font=f, fill=col, stroke_width=8, stroke_fill=(0, 0, 0))
-    r = 120
-    cx, cy = W // 2, half
-    d.ellipse([cx - r - 12, cy - r - 12, cx + r + 12, cy + r + 12], fill=WHITE)
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
-    vf = font(118)
-    d.text((cx - d.textlength("VS", font=vf) / 2, cy - 70), "VS", font=vf, fill=WHITE)
-    line = th.get("line") or first["title"].upper()
-    f = font(116)
-    lines = wrap(d, line, f, W - 140)[:2]
-    y = int(H * 0.07)
-    for ln in lines:
-        d.text(((W - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=(255, 214, 64), stroke_width=7, stroke_fill=(0, 0, 0))
-        y += 128
+    chip(d, W / 2, 330, th.get("korea", "KOREA"), BLUE)
+    chip(d, W / 2, H - 330, th.get("home") or vs["label"], RED)
+    t1 = th.get("line1") or th.get("line") or first["title"]
+    t2 = th.get("line2", "")
+    big_text(d, (W / 2, 700), t1, 104 if len(t1) < 17 else 88)
+    if t2:
+        big_text(d, (W / 2, half + 270), t2, 104 if len(t2) < 17 else 88, YEL)
+    vs_seam(d)
     img.save(path, quality=90)
     return True
 
@@ -534,11 +527,11 @@ def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False, korea
             if mascot:
                 subtitle_png(text, png, SUB_BESIDE[2], SUB_BESIDE[0], SUB_BESIDE[1])
             else:
-                subtitle_png(text, png, int(H * (0.66 if slide.get("vs") else 0.6)))
+                subtitle_png(text, png, int(H * (0.74 if slide.get("vs") else 0.6)))
             subs.append((png, a, min(b, dur)))
     if follow and dur > 3.0:
         png = tmp / f"follow{i:02d}.png"
-        follow_png(png, 0.56 if slide.get("vs") else 0.455)   # clear of the split screen's seam
+        follow_png(png, 0.33 if slide.get("vs") else 0.455)   # clear of the split screen's seam
         subs.append((png, 1.0, min(3.6, dur - 0.4)))
     audio_in = ["-i", str(audio)] if audio else ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
     fade = f"fade=t=out:st={dur - 0.25:.2f}:d=0.25"
