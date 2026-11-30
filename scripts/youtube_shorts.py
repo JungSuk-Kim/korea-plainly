@@ -106,7 +106,13 @@ def check():
         if now == "public" and all(e.get("youtube") != v["youtube"] for e in have):
             long = v.get("format") == "long"
             poster = f"img/video-{v['article']}{'-long' if long else ''}.jpg"
-            (ROOT / poster).write_bytes((ROOT / "_shorts" / f"{slug}-poster.jpg").read_bytes())
+            frame = ROOT / "_shorts" / f"{slug}-poster.jpg"
+            if frame.exists():
+                (ROOT / poster).write_bytes(frame.read_bytes())
+            else:   # a hand-made Short: use YouTube's own thumbnail
+                img = requests.get(f"https://i.ytimg.com/vi/{v['youtube']}/hqdefault.jpg", timeout=30)
+                img.raise_for_status()
+                (ROOT / poster).write_bytes(img.content)
             entry = {"youtube": v["youtube"], "title": v["title"], "uploaded": v["uploaded"],
                      "seconds": v["seconds"], "poster": poster}
             if long:   # the long-form video goes at the top; any Short moves to the end of the article

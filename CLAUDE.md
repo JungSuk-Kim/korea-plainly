@@ -72,6 +72,11 @@ is ignored); each run keeps its video as a 30-day artifact. Never use Google Map
 "how it works" topics do worst, so `queue.json` now puts the practical topics last and `write_short.py` keeps the search
 words first in the title, lets a counted mistake follow the colon, and asks for a number or a mistake-then-fix hook.
 Hand-made "Korea vs" comparison Shorts (scheduled Sat/Sun 22:00 KST from 28 Nov) are uploaded by hand, outside this queue.
+After uploading one, record it so the site, Reels, Facebook and Threads pick it up: add to `content/shorts/uploads.json`
+`"handmade-<youtube id>": {"article": "<guide slug>", "youtube": "<id>", "status": "private", "uploaded": "<ISO time>",
+"title": "<title>", "seconds": <length>, "handmade": true}` (the hourly check turns it public on the site, using YouTube's
+thumbnail as the poster; hand-made Shorts do not count in the episode numbers), and put the mp4 on the `reels` release as
+`<youtube id>.mp4` (`gh release upload reels <id>.mp4`) so `post_meta.py` can make the Reel and Page video.
 Long-form (16:9, 5-6 min; opens on the best view and signature food, first sentence = the promise, route map within 15 s): "Long-form video (weekly)" runs Tuesdays: `write_longform.py` (script from the next article in
 `content/longform/queue.json`, map stops geocoded with OSM Nominatim) → `make_longform.py` (OSM maps, chapters, subtitles,
 Kkachi) → `youtube_upload.py` (private) → `youtube_shorts.py record-long`; the hourly check embeds it at the top of the

@@ -7,7 +7,8 @@
 Videos: a Short (9:16) becomes an Instagram Reel and a Facebook Page video, and a Threads post
 linking to it on YouTube and to its guide. A long-form video goes to the Page and Threads only.
 The video file comes from the GitHub artifact the make run kept for 30 days (name = slug, or
-slug-long); if it has expired, only the Threads link post is made.
+slug-long), or for a hand-made Short from the "reels" release asset <youtube id>.mp4; if neither exists,
+only the Threads link post is made.
 State is kept in content/social_posted.json (keys instagram_videos, facebook_videos,
 threads_videos, facebook, threads) so nothing is posted twice.
 
@@ -62,7 +63,12 @@ def video_file(v):
     r = requests.get(f"https://api.github.com/repos/{repo}/actions/artifacts", params={"name": name, "per_page": 5},
                      headers=h, timeout=30)
     arts = [a for a in r.json().get("artifacts", []) if not a.get("expired")] if r.ok else []
-    if not arts:
+    if not arts:   # a hand-made Short: its file was put on the "reels" release as <youtube id>.mp4
+        rel = requests.get(f"https://api.github.com/repos/{repo}/releases/tags/reels", headers=h, timeout=30)
+        for a in (rel.json().get("assets", []) if rel.ok else []):
+            if a["name"] == f"{v['key']}.mp4":
+                f = requests.get(a["browser_download_url"], timeout=300)
+                return f.content if f.ok else None
         return None
     z = requests.get(arts[0]["archive_download_url"], headers=h, timeout=300)
     if not z.ok:
@@ -99,7 +105,7 @@ def release_url(v, data):
     rel = r.json()
     name = f"{v['slug']}.mp4"
     for a in rel.get("assets", []):
-        if a["name"] == name:
+        if a["name"] in (f"{v['key']}.mp4", name):   # a hand-made Short's own file first
             return a["browser_download_url"]
     up = requests.post(rel["upload_url"].split("{")[0], params={"name": name}, data=data, timeout=600,
                        headers={**h, "Content-Type": "video/mp4"})

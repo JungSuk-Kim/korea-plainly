@@ -471,7 +471,7 @@ def episode(stem):
     """This Short's number in the series: its place among uploaded Shorts, or the next number for a new one."""
     path = ROOT / "content" / "shorts" / "uploads.json"
     log = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
-    shorts = [k for k, v in log.items() if not k.endswith("-long") and (v.get("seconds") or 0) < 180]
+    shorts = [k for k, v in log.items() if not k.endswith("-long") and not v.get("handmade") and (v.get("seconds") or 0) < 180]
     return shorts.index(stem) + 1 if stem in shorts else len(shorts) + 1
 
 
