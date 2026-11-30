@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "source": "EngService2",
  "festivals": [
   {
@@ -12,13 +12,13 @@
    "lon": 126.985653181823
   },
   {
-   "id": "3435973",
-   "title": "Jindo National Gugak Center’s Saturday Show ‘I Love Gugak’(국립남도국악원 토요 상설 공연 ‘국악이 좋다’)",
-   "start": "2026-03-07",
-   "end": "2026-11-28",
-   "address": "전남광주통합특별시 진도군 임회면 진도대로 3818 Jindo National Gugak Center Jinakdang",
-   "lat": 34.3847438966,
-   "lon": 126.2255764661
+   "id": "3115770",
+   "title": "Gwangalli M Drone x Laser Show (광안리 M(Marvelous) 드론 x 레이저쇼)",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "address": "219 Gwanganhaebyeon-ro, Suyeong-gu, Busan",
+   "lat": 35.1537727886,
+   "lon": 129.1185199367
   },
   {
    "id": "3113698",
@@ -28,15 +28,6 @@
    "address": "180 Yesulgongwon-ro, Manan-gu, Anyang-si, Gyeonggi-do",
    "lat": 37.41945269174406,
    "lon": 126.92561681569023
-  },
-  {
-   "id": "3435541",
-   "title": "Daejeon Yeonjeong Korean Traditional Music Group’s Saturday Gugak Show(대전시립연정국악단 토요국악)",
-   "start": "2026-03-14",
-   "end": "2026-11-28",
-   "address": "대전광역시 서구 둔산대로 181 (만년동) Daejeon Yeonjeong Korean Traditional Music Center Jakeunmadang (Little Hall)",
-   "lat": 36.3663412716,
-   "lon": 127.3893828886
   },
   {
    "id": "3435554",
@@ -55,33 +46,6 @@
    "address": "16 Heyri-ro, Tanhyeon-myeon, Paju-si, Gyeonggi-do",
    "lat": 37.7832839326,
    "lon": 126.6946859929
-  },
-  {
-   "id": "3435533",
-   "title": "ARI-The Spirit of Korea(아리아라리)",
-   "start": "2026-04-04",
-   "end": "2026-11-27",
-   "address": "강원특별자치도 정선군 정선읍 애산로 51 Jeongseon Arirang Center",
-   "lat": 37.3761264457,
-   "lon": 128.671582418
-  },
-  {
-   "id": "3435521",
-   "title": "Gombaengi Teotta (곰뱅이텄다)",
-   "start": "2026-04-04",
-   "end": "2026-11-29",
-   "address": "경기도 안성시 보개면 남사당로 198-2 Anseong Namsadang Performance Site",
-   "lat": 37.0317771624,
-   "lon": 127.3100697966
-  },
-  {
-   "id": "3385446",
-   "title": "Raftman(뗏꾼)",
-   "start": "2026-04-04",
-   "end": "2026-11-28",
-   "address": "강원특별자치도 정선군 정선읍 애산로 51 정선아리랑센터 아리랑홀",
-   "lat": 37.3761264457,
-   "lon": 128.671582418
   },
   {
    "id": "4149562",
@@ -145,6 +109,15 @@
    "address": "33 Wolmi-ro, Jemulpo-gu, Incheon",
    "lat": 37.476568524,
    "lon": 126.6144291728
+  },
+  {
+   "id": "1876890",
+   "title": "Yangpyeong Icefish Festival (양평빙송어축제)",
+   "start": "2026-12-05",
+   "end": "2027-03-07",
+   "address": "55-2 Gopdani-gil, Yangpyeong-gun, Gyeonggi-do",
+   "lat": 37.5144962722,
+   "lon": 127.6573930025
   },
   {
    "id": "3043397",
