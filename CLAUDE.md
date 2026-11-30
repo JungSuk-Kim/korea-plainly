@@ -71,6 +71,7 @@ is ignored); each run keeps its video as a 30-day artifact. Never use Google Map
 28 Nov 2026 (review of 26 Shorts): half the views come from YouTube search, month/season topics lead and practical
 "how it works" topics do worst, so `queue.json` now puts the practical topics last and `write_short.py` keeps the search
 words first in the title, lets a counted mistake follow the colon, and asks for a number or a mistake-then-fix hook.
+30 Nov 2026: owner's call, every automatic Short is now told as a Korea-vs-home (or Japan) comparison (`write_short.py`), since the hand-made comparisons got about 10x the views.
 Hand-made "Korea vs" comparison Shorts (scheduled Sat/Sun 22:00 KST from 28 Nov) are uploaded by hand, outside this queue.
 After uploading one, record it so the site, Reels, Facebook and Threads pick it up: add to `content/shorts/uploads.json`
 `"handmade-<youtube id>": {"article": "<guide slug>", "youtube": "<id>", "status": "private", "uploaded": "<ISO time>",

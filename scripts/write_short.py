@@ -123,6 +123,18 @@ Rules:
   on-screen "title" of slide 1 shows the number or the mistake in at most four words, and slide 2 gives the fix
   at once. This is about a mistake that costs the viewer time or money, not a scare: the rule above still holds.
   Only say tourists get something wrong when the article itself says so; never invent a mistake, a price or a fee.
+- 30 Nov 2026: tell every Short as a COMPARISON between Korea and what the viewer knows from home (or Japan, the
+  country most first-timers compare Korea with). Our hand-made comparison Shorts ("Stop Tipping in Korea: 4 Things
+  Tourists Get Wrong" 920 views, "Is Myeongdong a Tourist Trap? ₩10,000 vs ¥1,000" 458) beat the neutral explainers
+  (about 60 views) many times over. The facts stay the article's; only the frame changes:
+  * hook: home habit, then the Korean difference: "Seoul subway: at home you tap out anywhere. Here, tap twice."
+    or "Korean bathhouses aren't Japanese onsen. Five steps differ."
+  * each tip slide: one "back home / in Korea" contrast in one or two short sentences, the Korean side being the
+    article's fact. The "elsewhere" side must be common, true knowledge (tipping in the US, onsen in Japan, paying
+    by card abroad); never invent a fact about another country, and if no honest contrast exists for a slide,
+    just give the Korean tip plainly.
+  * kicker may say "KOREA VS HOME", "NOT LIKE JAPAN", "DIFFERENT HERE"; slide 2 still pays off the hook at once.
+  * no mocking of any country, Korea included; the tone is "here's what's different", friendly and useful.
 - What has worked best on our channel (Nov 2026): "Korea in January: What to Pack and Do" (37 s, 6 slides, hook
   "January: Pack For Seoul's Cold") is the best so far: 111% watched on average (viewers rewatch it), 113% still
   there at the halfway point. "Korea in November" (37 s, 4 slides) is the other model: 56% watched on average.
@@ -159,7 +171,9 @@ Rules:
   "Seoul Subway for Foreigners: 5 Things to Know", "Korea in December: What to Pack and Do". Title Case.
   The search words always come first and stay plain: nearly half of our views come from YouTube search (1,156, against
   1,347 from the Shorts feed, by 27 Nov 2026), so never open the title with a question, "Stop", "Don't" or "Why". The part after the
-  colon carries the pull: a number, a mistake to avoid, or what they save.
+  colon carries the pull: a number, a mistake to avoid, or what they save. A comparison is welcome right after the
+  search words or after the colon: "Jjimjilbang vs Onsen: 5 Steps That Differ", "Korean Convenience Stores: Not Like
+  Japan's", "Korea in December: What's Different From Home".
   For a topic about the whole country, start with "Korea" (e.g. "Korea in January: ...", "Korea 10 Day Itinerary: ...").
   For anything seasonal, name the month, not the season: viewers search and click month names ("Korea in December"
   444 views, "Korea in November" 226) far more than seasons ("Korea Autumn Leaves" 11). So "Korea in January:
