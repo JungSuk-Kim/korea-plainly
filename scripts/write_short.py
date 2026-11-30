@@ -27,6 +27,18 @@ MODEL = os.environ.get("OPENAI_MODEL", "gpt-6-luna").strip()
 MAX_WORDS = 68           # content narration; with the outro about 30-38 s (our best Short, Korea in November, was 37 s)
 MAX_SLIDES = 5           # content slides, before the outro
 TRACKS = json.loads((SHORTS / "music.json").read_text(encoding="utf-8"))["tracks"]
+# 30 Nov 2026: every Short is a Korea-vs-home comparison, but the build changes from one Short to the next (YouTube
+# demonetises channels whose videos look stamped from one template). The hand-made comparison Shorts set the pattern.
+FORMATS = [
+    ("mistakes", 'MISTAKES: "Doing it the way you do at home? Three things trip tourists up here." Each slide is one '
+                 'home habit and what to do in Korea instead.'),
+    ("budget", 'BUDGET: "What the same money gets you": compare what a visitor pays or gets at home with Korea. Only '
+               'use prices the article gives, as rough amounts; otherwise compare what you get, not prices.'),
+    ("quiz", 'QUIZ: the hook asks a yes/no question a visitor would get wrong ("Tip in Korean restaurants?"), slide 2 '
+             'answers it at once, the rest explain with home-vs-Korea contrasts.'),
+    ("steps", 'STEPS: follow a first visit in order (arrive, pay, use, leave), each step showing where Korea differs '
+              'from home.'),
+]
 
 
 def read(p):
@@ -96,10 +108,14 @@ PROMPT = """You write vertical short videos (YouTube Shorts / Reels) for Korea P
 for first-time visitors to Korea. Turn the article below into one short.
 
 Return JSON only, in this form:
-{{"title": "...", "summary": "...", "hashtags": "#Korea #KoreaTravel ...", "slides": [
-  {{"kicker": "...", "title": "...", "sub": "...", "voice": "...", "image": "..."}} or
+{{"title": "...", "summary": "...", "hashtags": "#Korea #KoreaTravel ...",
+ "thumb": {{"home": "TOKYO", "korea": "SEOUL", "line": "3 THINGS DIFFER"}}, "slides": [
+  {{"kicker": "...", "title": "...", "sub": "...", "voice": "...", "image": "...",
+    "vs": {{"label": "JAPAN", "text": "...", "photo_query": "...", "require": ["..."]}}}} or
   {{"kicker": "...", "title": "...", "sub": "...", "voice": "...", "photo_query": "...", "require": ["..."]}}
 ]}}
+
+This Short's structure: {format}
 
 Rules:
 - 4 or 5 slides, 30-38 seconds in total (the subscribe ending is included in that). Viewers swipe away fast, so
@@ -135,6 +151,13 @@ Rules:
     just give the Korean tip plainly.
   * kicker may say "KOREA VS HOME", "NOT LIKE JAPAN", "DIFFERENT HERE"; slide 2 still pays off the hook at once.
   * no mocking of any country, Korea included; the tone is "here's what's different", friendly and useful.
+  * The screen is split like our hand-made comparison Shorts: on slides with a contrast (the hook and at least two
+    more), add "vs": "label" = the other place in capitals, 1-2 words ("JAPAN", "TOKYO", "THE US", "HOME");
+    "text" = the home side in at most 26 characters ("Tap out at any gate"); "photo_query" = a Wikimedia Commons
+    search for a photo of exactly that home-side thing ("Tokyo Metro ticket gate"), "require" = 1-2 lowercase words
+    that must be in its file title. The slide's own photo is the Korean side. Leave "vs" out where there is no
+    honest contrast. "thumb": the two place labels and one line of at most 18 characters for the thumbnail
+    (a number or the difference: "3 THINGS DIFFER", "TIP OR NOT?").
 - What has worked best on our channel (Nov 2026): "Korea in January: What to Pack and Do" (37 s, 6 slides, hook
   "January: Pack For Seoul's Cold") is the best so far: 111% watched on average (viewers rewatch it), 113% still
   there at the halfway point. "Korea in November" (37 s, 4 slides) is the other model: 56% watched on average.
@@ -211,11 +234,27 @@ def trim_words(slides, max_words):
     return slides
 
 
+def fmt():
+    """The structure for the next Short, in turn (counted from the Shorts already made)."""
+    return FORMATS[len(done()) % len(FORMATS)]
+
+
+def clean_vs(v):
+    if not isinstance(v, dict) or not v.get("label") or not v.get("text"):
+        return None
+    out = {"label": str(v["label"]).upper()[:14], "text": str(v["text"])[:40]}
+    if v.get("photo_query"):
+        out["photo_query"] = str(v["photo_query"])
+        out["require"] = [str(w).lower() for w in v.get("require", [])][:3]
+    return out
+
+
 def write(slug):
     from openai import OpenAI
     title, text, cover = article_text(slug)
     photos = site_photos()
-    prompt = PROMPT.format(max_words=MAX_WORDS, title=title, text=text,
+    form = fmt()
+    prompt = PROMPT.format(max_words=MAX_WORDS, title=title, text=text, format=form[1],
                            photos="\n".join(f"{f}: {d}" for f, d in sorted(photos.items())))
     client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
     r = client.responses.create(model=MODEL, input=prompt)
@@ -223,7 +262,10 @@ def write(slug):
     spec = json.loads(raw[raw.find("{"): raw.rfind("}") + 1])
     slides = []
     for s in spec["slides"][:MAX_SLIDES]:  # extras dropped from the end, before the outro
+        vs = clean_vs(s.get("vs"))
         s = {k: v for k, v in s.items() if k in ("kicker", "title", "sub", "voice", "image", "photo_query", "require")}
+        if vs:
+            s["vs"] = vs
         if s.get("image") and s["image"] not in photos:
             s.pop("image")  # not one of ours: search instead
             s.setdefault("photo_query", s["title"] + " Korea")
@@ -249,7 +291,11 @@ def write(slug):
     fallback = cover if cover in photos else next((x["image"] for x in slides if x.get("image")), next(iter(photos), ""))
     out = {"article": slug, "fallback": fallback, "title": spec["title"][:90],
            "summary": spec.get("summary", ""), "hashtags": spec.get("hashtags", "#Korea #KoreaTravel"),
-           "music": TRACKS[len(done()) % len(TRACKS)], "slides": slides}
+           "music": TRACKS[len(done()) % len(TRACKS)], "format": form[0], "slides": slides}
+    th = spec.get("thumb") if isinstance(spec.get("thumb"), dict) else {}
+    if th.get("home") and th.get("line"):
+        out["thumb"] = {"home": str(th["home"]).upper()[:14], "korea": str(th.get("korea") or "KOREA").upper()[:14],
+                        "line": str(th["line"]).upper()[:22]}
     path = SHORTS / f"{slug}.json"
     path.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return path

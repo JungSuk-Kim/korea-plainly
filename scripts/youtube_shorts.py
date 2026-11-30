@@ -71,6 +71,11 @@ def upload(slug):
     if r.status_code not in (200, 201):
         sys.exit(f"upload failed ({r.status_code}): {r.text[:500]}")
     vid = r.json()["id"]
+    thumb = ROOT / "_shorts" / f"{slug}-voice-thumb.jpg"
+    if thumb.exists():   # the VS thumbnail from make_short.py; needs a verified channel, fine if refused
+        t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", timeout=60,
+                          data=thumb.read_bytes(), headers={**auth, "Content-Type": "image/jpeg"})
+        print("thumbnail:", "set" if t.ok else f"not set ({t.status_code}: {t.text[:200]})")
     log[slug] = {"article": spec["article"], "youtube": vid, "status": "private",
                  "uploaded": datetime.now(KST).isoformat(timespec="seconds"), "title": spec["title"],
                  "seconds": round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",

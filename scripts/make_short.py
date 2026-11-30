@@ -89,13 +89,13 @@ SERIES = "KOREA BEFORE YOU GO"   # every Short is a numbered episode: a series g
 FIRST_HOLD = 0.3
 
 
-def follow_png(path):
+def follow_png(path, y=0.455):
     """A short "follow" pill shown for a few seconds mid-video, since most viewers swipe away before the end card."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     f = font(46)
     label = "Follow for Korea tips  ·  5 days a week"
-    bw, bh, by = d.textlength(label, font=f) + 130, 92, int(H * 0.455)
+    bw, bh, by = d.textlength(label, font=f) + 130, 92, int(H * y)
     d.rounded_rectangle([80, by, 80 + bw, by + bh], radius=bh // 2, fill=RED)
     d.polygon([(118, by + 28), (118, by + bh - 28), (148, by + bh / 2)], fill=WHITE)
     d.text((170, by + (bh - 46) / 2 - 5), label, font=f, fill=WHITE)
@@ -128,6 +128,88 @@ def caption_overlay(slide, path, series=None):
         y += 62
     d.text((80, y + 18), "korea-plainly.com", font=font(36, False), fill=(200, 205, 215))
     img.save(path)
+
+
+def cover_fit(im, w, h):
+    """Crop and scale a photo to fill w x h exactly."""
+    im = im.convert("RGB")
+    r = max(w / im.width, h / im.height)
+    im = im.resize((max(w, round(im.width * r)), max(h, round(im.height * r))), Image.LANCZOS)
+    x, y = (im.width - w) // 2, (im.height - h) // 2
+    return im.crop((x, y, x + w, y + h))
+
+
+def label_pill(d, text, x, y, fill, size=46):
+    f = font(size)
+    tw = d.textlength(text, font=f)
+    d.rounded_rectangle([x, y, x + tw + 44, y + size + 30], radius=(size + 30) // 2, fill=fill)
+    d.text((x + 22, y + 10), text, font=f, fill=WHITE)
+
+
+def home_panel(vs, w, h):
+    """The home side when Commons has no photo of it: a plain card with the home fact in big type."""
+    img = Image.new("RGB", (w, h), (52, 64, 88))
+    d = ImageDraw.Draw(img)
+    f = font(84)
+    lines = wrap(d, vs["text"], f, w - 200)
+    y = h - 150 - len(lines) * 100   # just above the label, below the caption
+    for line in lines:
+        d.text(((w - d.textlength(line, font=f)) / 2, y), line, font=f, fill=CREAM)
+        y += 100
+    return img
+
+
+def vs_badge(d, cx, cy, r=86):
+    d.ellipse([cx - r - 8, cy - r - 8, cx + r + 8, cy + r + 8], fill=WHITE)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
+    f = font(84)
+    d.text((cx - d.textlength("VS", font=f) / 2, cy - 50), "VS", font=f, fill=WHITE)
+
+
+def split_frame(slide, korea_label="KOREA"):
+    """Like the hand-made comparison Shorts: the home side on top, Korea below, a VS badge on the seam."""
+    half = H // 2
+    vs = slide["vs"]
+    top = cover_fit(Image.open(ROOT / vs["file"]), W, half) if vs.get("file") else home_panel(vs, W, half)
+    with Image.open(ROOT / slide["file"]) as im:
+        bottom = cover_fit(im, W, H - half)
+    img = Image.new("RGB", (W, H))
+    img.paste(top, (0, 0))
+    img.paste(bottom, (0, half))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, half - 5, W, half + 5], fill=WHITE)
+    label_pill(d, vs["label"], 80, half - 100, NAVY)
+    label_pill(d, korea_label, 80, half + 30, RED)
+    if vs.get("file") and vs.get("text"):   # with a photo, the home fact goes on a strip above its label
+        size = 52
+        while size > 34 and d.textlength(vs["text"], font=font(size)) > SAFE_RIGHT - 160:
+            size -= 2
+        f = font(size)
+        tw = d.textlength(vs["text"], font=f)
+        d.rounded_rectangle([80, half - 190, 80 + tw + 40, half - 190 + size + 28], radius=14, fill=(10, 16, 28))
+        d.text((100, half - 190 + 10), vs["text"], font=f, fill=CREAM)
+    vs_badge(d, W // 2 + 170, half)
+    return img
+
+
+def thumbnail(spec, path):
+    """A vertical VS thumbnail like the hand-made ones: two photos, a VS badge and one big line."""
+    first = next((s for s in spec["slides"] if s.get("vs")), None)
+    th = spec.get("thumb") or {}
+    if not first:
+        return False
+    img = split_frame(dict(first, vs=dict(first["vs"], text="")), th.get("korea", "KOREA"))
+    d = ImageDraw.Draw(img)
+    line = th.get("line") or first["title"].upper()
+    f = font(120)
+    lines = wrap(d, line, f, W - 160)[:2]
+    y = int(H * 0.08)
+    d.rounded_rectangle([50, y - 30, W - 50, y + len(lines) * 132 + 20], radius=28, fill=(10, 16, 28))
+    for ln in lines:
+        d.text(((W - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=(255, 214, 64))
+        y += 132
+    img.save(path, quality=90)
+    return True
 
 
 def end_card(slide, path):
@@ -355,7 +437,7 @@ def run(cmd):
     subprocess.run(cmd, check=True, capture_output=True)
 
 
-def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False):
+def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False, korea_label="KOREA"):
     seg = tmp / f"seg{i:02d}.mp4"
     audio = None
     if voice and slide.get("voice"):
@@ -371,11 +453,11 @@ def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False):
             if mascot:
                 subtitle_png(text, png, SUB_BESIDE[2], SUB_BESIDE[0], SUB_BESIDE[1])
             else:
-                subtitle_png(text, png, int(H * 0.6))
+                subtitle_png(text, png, int(H * (0.66 if slide.get("vs") else 0.6)))
             subs.append((png, a, min(b, dur)))
     if follow and dur > 3.0:
         png = tmp / f"follow{i:02d}.png"
-        follow_png(png)
+        follow_png(png, 0.56 if slide.get("vs") else 0.455)   # clear of the split screen's seam
         subs.append((png, 1.0, min(3.6, dur - 0.4)))
     audio_in = ["-i", str(audio)] if audio else ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
     fade = f"fade=t=out:st={dur - 0.25:.2f}:d=0.25"
@@ -393,11 +475,14 @@ def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False):
              "-af", "apad", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
              "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", str(seg)])
         return seg, dur
-    # photo scaled to fill the height; pan slowly from left to right across it
-    with Image.open(ROOT / slide["file"]) as im:
-        im = im.convert("RGB")
-        scale = H / im.height
-        pan = im.resize((max(W, int(im.width * scale)), H), Image.LANCZOS)
+    # photo scaled to fill the height; pan slowly from left to right across it (a comparison slide is split instead)
+    if slide.get("vs"):
+        pan = split_frame(slide, korea_label)
+    else:
+        with Image.open(ROOT / slide["file"]) as im:
+            im = im.convert("RGB")
+            scale = H / im.height
+            pan = im.resize((max(W, int(im.width * scale)), H), Image.LANCZOS)
     photo = tmp / f"photo{i:02d}.jpg"
     pan.save(photo, quality=92)
     over = tmp / f"cap{i:02d}.png"
@@ -427,9 +512,10 @@ def credits(spec):
         by_file[e["file"]] = f'{e["credit"]} ({e["source"]})'
     out = []
     for s in spec["slides"]:
-        c = by_file.get(s.get("file") or s.get("image"))
-        if c and c not in out:
-            out.append(c)
+        for f in (s.get("file") or s.get("image"), (s.get("vs") or {}).get("file")):
+            c = by_file.get(f)
+            if c and c not in out:
+                out.append(c)
     return out
 
 
@@ -491,12 +577,20 @@ def main():
             if not s.get("end"):
                 fb = spec.get("fallback") or next((x.get("image") for x in spec["slides"] if x.get("image")), None)
                 s["file"] = slide_photo(s, taken, fb)
+                if s.get("vs") and s["vs"].get("photo_query"):
+                    try:
+                        s["vs"]["file"] = slide_photo(s["vs"], taken)
+                    except SystemExit as e:   # no free photo of the home side: a plain card says it instead
+                        print(f"warning: {e}")
         mascot = spec.get("mascot", True) and (MASCOT_DIR / "kkachi_closed.png").exists()
         series = f"{SERIES}  #{episode(Path(args.spec).stem)}" if spec.get("series", True) else None
         body = [i for i, s in enumerate(spec["slides"]) if not s.get("end")]
         mid = body[len(body) // 2] if len(body) > 1 else None
-        segs = [segment(s, i, tmp, args.voice, mascot, series if i == 0 else None, i == mid)
+        kl = (spec.get("thumb") or {}).get("korea", "KOREA")
+        segs = [segment(s, i, tmp, args.voice, mascot, series if i == 0 else None, i == mid, kl)
                 for i, s in enumerate(spec["slides"])]
+        if thumbnail(spec, out_dir / f"{name}-thumb.jpg"):
+            print(f"{name}-thumb.jpg written")
         lst = tmp / "list.txt"
         lst.write_text("".join(f"file '{p}'\n" for p, _ in segs))
         joined = tmp / "joined.mp4"
