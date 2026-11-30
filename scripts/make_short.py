@@ -248,16 +248,47 @@ def thumbnail(spec, path):
         still = ROOT / "_shorts" / "clips" / (Path(vs["clip"]).stem + "-still.jpg")
         run(["ffmpeg", "-y", "-v", "error", "-ss", "1.5", "-i", str(ROOT / vs["clip"]), "-frames:v", "1", "-q:v", "3", str(still)])
         vs["file"] = str(still.relative_to(ROOT))
-    img = split_frame(dict(first, vs=vs), th.get("korea", "KOREA"))
+    # its own layout, not the video frame: the place names are the thumbnail's message, so they are huge
+    from PIL import ImageEnhance
+    half = H // 2
+    def pic(f, h):
+        if not f:
+            return home_panel(dict(vs, text=""), W, h)
+        with Image.open(ROOT / f) as im:
+            im = cover_fit(im, W, h)
+        return ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.3)).enhance(1.12)
+    img = Image.new("RGB", (W, H))
+    img.paste(pic(vs.get("file"), half), (0, 0))
+    img.paste(pic(first["file"], H - half), (0, half))
+    shade = Image.new("L", (W, H))
+    sd = ImageDraw.Draw(shade)
+    for y in range(H):   # darken towards the seam and the top so the words read on any photo
+        v = max(0, 1 - abs(y - half) / 520) * 150 + max(0, 1 - y / 520) * 170
+        sd.line([(0, y), (W, y)], fill=int(min(v, 200)))
+    img.paste(Image.new("RGB", (W, H), (8, 12, 22)), (0, 0), shade)
     d = ImageDraw.Draw(img)
+    d.rectangle([0, half - 7, W, half + 7], fill=WHITE)
+    big = font(190)
+    home, korea = th.get("home") or vs["label"], th.get("korea", "KOREA")
+    for word, y, col in ((home, half - 360, WHITE), (korea, half + 150, WHITE)):
+        size = 190
+        while size > 90 and d.textlength(word, font=font(size)) > W - 140:
+            size -= 10
+        f = font(size)
+        d.text(((W - d.textlength(word, font=f)) / 2, y), word, font=f, fill=col, stroke_width=8, stroke_fill=(0, 0, 0))
+    r = 120
+    cx, cy = W // 2, half
+    d.ellipse([cx - r - 12, cy - r - 12, cx + r + 12, cy + r + 12], fill=WHITE)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
+    vf = font(118)
+    d.text((cx - d.textlength("VS", font=vf) / 2, cy - 70), "VS", font=vf, fill=WHITE)
     line = th.get("line") or first["title"].upper()
-    f = font(120)
-    lines = wrap(d, line, f, W - 160)[:2]
-    y = int(H * 0.08)
-    d.rounded_rectangle([50, y - 30, W - 50, y + len(lines) * 132 + 20], radius=28, fill=(10, 16, 28))
+    f = font(116)
+    lines = wrap(d, line, f, W - 140)[:2]
+    y = int(H * 0.07)
     for ln in lines:
-        d.text(((W - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=(255, 214, 64))
-        y += 132
+        d.text(((W - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=(255, 214, 64), stroke_width=7, stroke_fill=(0, 0, 0))
+        y += 128
     img.save(path, quality=90)
     return True
 
