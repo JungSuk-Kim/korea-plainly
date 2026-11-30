@@ -59,7 +59,9 @@ def upload(slug):
     auth = token()
     meta = {"snippet": {"title": title[:100], "description": description[:4900], "tags": tags + ["Korea travel", "Korea Plainly"],
                         "categoryId": "19", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True}}
+            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True,
+                       # AI illustrations in the video: declared, as the hand-made Shorts were
+                       "containsSyntheticMedia": any(x.get("ai_image") for x in spec.get("slides", []))}}
     data = video.read_bytes()
     start = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                           timeout=60, json=meta, headers={**auth, "X-Upload-Content-Type": "video/mp4",

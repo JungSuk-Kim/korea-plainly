@@ -134,6 +134,27 @@ def caption_overlay(slide, path, series=None):
     img.save(path)
 
 
+def ai_picture(desc, article, n):
+    """An illustration for a slide about an idea (never a real place), like the ChatGPT images in the hand-made
+    Shorts. Returns a path relative to ROOT, or None (no key, refused, failed): the slide then uses its photo."""
+    if not os.environ.get("OPENAI_API_KEY"):
+        return None
+    try:
+        import base64
+        from openai import OpenAI
+        r = OpenAI(api_key=os.environ["OPENAI_API_KEY"]).images.generate(
+            model=os.environ.get("OPENAI_IMAGE_MODEL", "gpt-image-1"), size="1024x1536",
+            prompt=f"{desc}. Clean, bright, friendly illustration for a travel video about Korea. No text, no letters, "
+                   "no logos, no banknote designs, no real landmarks, no recognisable people.")
+        out = ROOT / "_shorts" / "ai" / f"{article}-{n}.png"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(base64.b64decode(r.data[0].b64_json))
+        return str(out.relative_to(ROOT))
+    except Exception as e:  # noqa: BLE001 - an illustration is optional
+        print(f"warning: no AI image ({e})")
+        return None
+
+
 def cover_fit(im, w, h):
     """Crop and scale a photo to fill w x h exactly."""
     im = im.convert("RGB")
@@ -661,7 +682,10 @@ def main():
         for s in spec["slides"]:
             if not s.get("end"):
                 fb = spec.get("fallback") or next((x.get("image") for x in spec["slides"] if x.get("image")), None)
-                s["file"] = slide_photo(s, taken, fb)
+                ai = s.get("ai_image") and ai_picture(s["ai_image"], spec["article"], len(taken))
+                s["file"] = ai or slide_photo(s, taken, fb)
+                if ai:
+                    taken.add(ai)
                 if s.get("vs") and s["vs"].get("photo_query"):
                     q = s["vs"]["photo_query"]
                     c = stock_clip(q, s["vs"].get("require", ()), clips)

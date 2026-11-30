@@ -116,6 +116,9 @@ Return JSON only, in this form:
 ]}}
 
 This Short's structure: {format}
+This Short compares Korea with: {partner}. Use it only where you are sure of a widely known, true fact about
+{partner} for this topic (how people pay, tip, ride, eat, bathe there); for any slide where you are not sure,
+compare with Japan or simply "home" instead. Never guess a price or rule for another country.
 
 Rules:
 - 4 or 5 slides, 30-38 seconds in total (the subscribe ending is included in that). Viewers swipe away fast, so
@@ -190,13 +193,22 @@ Rules:
     that must appear in the photo's file title (e.g. ["haedong", "yonggungsa"]).
   * For a general tip with no single place, pick the site photo that fits best, or a concrete thing
     (e.g. "T-money card", "Incheon Airport arrivals hall").
+- A slide whose point is an idea rather than a place (a quiz question, money, a tip jar, a ticket in a hand, a
+  suitcase) may instead have "ai_image": a one-sentence description of a simple illustration for it, as the
+  hand-made Shorts used ChatGPT images. At most two per Short, never on a slide with "vs", and never of a real place,
+  landmark, shop, sign, written text, banknote design or a person's face; real places are always real photos. Still
+  give "image" (a site photo) as a fallback.
 - Never use the same site photo twice in one video.
 - "title" of the video: at most 60 characters. Start with the words a traveller would type into YouTube search
   (place + what they want), then a short promise, e.g. "Busan One Day Itinerary: The Easy East Coast Route",
   "Seoul Subway for Foreigners: 5 Things to Know", "Korea in December: What to Pack and Do". Title Case.
-  The search words always come first and stay plain: nearly half of our views come from YouTube search (1,156, against
-  1,347 from the Shorts feed, by 27 Nov 2026), so never open the title with a question, "Stop", "Don't" or "Why". The part after the
-  colon carries the pull: a number, a mistake to avoid, or what they save. A comparison is welcome right after the
+  Nearly half of our views come from YouTube search (1,156, against 1,347 from the Shorts feed, by 27 Nov 2026),
+  so the search words must sit in the first four words. Since 1 Dec 2026 the title may also open like our best
+  hand-made Shorts, with "Stop", "Don't" or a question, as long as the place and topic follow at once:
+  "Stop Tipping in Korea: 4 Things Tourists Get Wrong" (920 views), "Is Myeongdong a Tourist Trap? ₩10,000 vs ¥1,000",
+  "Don't Ride the Seoul Subway Like This: 3 Tourist Mistakes". Use such an opening for about half the Shorts and
+  only when the article backs the mistake; otherwise start with the search words. The first two seconds (hook
+  slide) show the number or the mistake. The part after the colon carries the pull: a number, a mistake to avoid, or what they save. A comparison is welcome right after the
   search words or after the colon: "Jjimjilbang vs Onsen: 5 Steps That Differ", "Korean Convenience Stores: Not Like
   Japan's", "Korea in December: What's Different From Home".
   For a topic about the whole country, start with "Korea" (e.g. "Korea in January: ...", "Korea 10 Day Itinerary: ...").
@@ -236,6 +248,15 @@ def trim_words(slides, max_words):
     return slides
 
 
+# The hand-made series' plan (30 Nov 2026): Japan first, then the countries that send the most visitors or that
+# travellers weigh against Korea. China is left out (no YouTube there).
+PARTNERS = ["Japan", "Taiwan", "the US", "the Philippines", "Thailand", "Vietnam"]
+
+
+def partner():
+    return PARTNERS[(len(done()) - 31) % len(PARTNERS)]   # 31 Shorts were made before the plan, so Japan goes first
+
+
 def fmt():
     """The structure for the next Short, in turn (counted from the Shorts already made)."""
     return FORMATS[len(done()) % len(FORMATS)]
@@ -256,7 +277,7 @@ def write(slug):
     title, text, cover = article_text(slug)
     photos = site_photos()
     form = fmt()
-    prompt = PROMPT.format(max_words=MAX_WORDS, title=title, text=text, format=form[1],
+    prompt = PROMPT.format(max_words=MAX_WORDS, title=title, text=text, format=form[1], partner=partner(),
                            photos="\n".join(f"{f}: {d}" for f, d in sorted(photos.items())))
     client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
     r = client.responses.create(model=MODEL, input=prompt)
@@ -265,9 +286,13 @@ def write(slug):
     slides = []
     for s in spec["slides"][:MAX_SLIDES]:  # extras dropped from the end, before the outro
         vs = clean_vs(s.get("vs"))
-        s = {k: v for k, v in s.items() if k in ("kicker", "title", "sub", "voice", "image", "photo_query", "require")}
+        s = {k: v for k, v in s.items() if k in ("kicker", "title", "sub", "voice", "image", "photo_query", "require",
+                                                  "ai_image")}
         if vs:
             s["vs"] = vs
+            s.pop("ai_image", None)
+        if s.get("ai_image") and sum(1 for x in slides if x.get("ai_image")) >= 2:
+            s.pop("ai_image")
         if s.get("image") and s["image"] not in photos:
             s.pop("image")  # not one of ours: search instead
             s.setdefault("photo_query", s["title"] + " Korea")
@@ -293,7 +318,8 @@ def write(slug):
     fallback = cover if cover in photos else next((x["image"] for x in slides if x.get("image")), next(iter(photos), ""))
     out = {"article": slug, "fallback": fallback, "title": spec["title"][:90],
            "summary": spec.get("summary", ""), "hashtags": spec.get("hashtags", "#Korea #KoreaTravel"),
-           "music": TRACKS[len(done()) % len(TRACKS)], "format": form[0], "slides": slides}
+           "music": TRACKS[len(done()) % len(TRACKS)], "format": form[0], "partner": partner(),
+           "slides": slides}
     th = spec.get("thumb") if isinstance(spec.get("thumb"), dict) else {}
     if th.get("home") and (th.get("line1") or th.get("line")):
         out["thumb"] = {"home": str(th["home"]).upper()[:24], "korea": str(th.get("korea") or "KOREA").upper()[:24],
