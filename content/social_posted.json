@@ -427,6 +427,10 @@
     "seoul-neighborhoods-guide": {
       "at": "2026-12-02T08:14:35+00:00",
       "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3ocxvue3u2v"
+    },
+    "naver-map-vs-google-maps-korea": {
+      "at": "2026-12-02T23:21:36+00:00",
+      "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3pvnr3tz72f"
     }
   },
   "bluesky_videos": {
@@ -573,6 +577,10 @@
     "WMU9mGJ_lGc": {
       "at": "2026-11-30T10:35:33+00:00",
       "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3jjw4lldr2j"
+    },
+    "qfzGAvVaR0A": {
+      "at": "2026-12-02T23:21:38+00:00",
+      "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3pvnthzh42j"
     }
   },
   "instagram_videos": {
@@ -687,6 +695,10 @@
     "WMU9mGJ_lGc": {
       "at": "2026-11-30T10:36:16+00:00",
       "ref": "17962739262312749"
+    },
+    "qfzGAvVaR0A": {
+      "at": "2026-12-02T23:22:29+00:00",
+      "ref": "18032032529862939"
     }
   },
   "facebook_videos": {
@@ -833,6 +845,10 @@
     "WMU9mGJ_lGc": {
       "at": "2026-11-30T10:35:40+00:00",
       "ref": "2378902892900042"
+    },
+    "qfzGAvVaR0A": {
+      "at": "2026-12-02T23:21:48+00:00",
+      "ref": "1151928577428238"
     }
   },
   "threads_videos": {
@@ -979,6 +995,10 @@
     "WMU9mGJ_lGc": {
       "at": "2026-11-30T10:36:27+00:00",
       "ref": "17894096055687047"
+    },
+    "qfzGAvVaR0A": {
+      "at": "2026-12-02T23:22:41+00:00",
+      "ref": "17961620970273809"
     }
   },
   "facebook": {
@@ -1389,6 +1409,10 @@
     "seoul-subway-for-foreigners": {
       "at": "2026-12-02T08:14:41+00:00",
       "ref": "1261611360380213_122119823211509276"
+    },
+    "seoul-neighborhoods-guide": {
+      "at": "2026-12-02T23:22:47+00:00",
+      "ref": "1261611360380213_122119957497509276"
     }
   },
   "threads": {
@@ -1799,6 +1823,10 @@
     "seoul-subway-for-foreigners": {
       "at": "2026-12-02T08:14:51+00:00",
       "ref": "18256216822311780"
+    },
+    "seoul-neighborhoods-guide": {
+      "at": "2026-12-02T23:22:58+00:00",
+      "ref": "18114877325268585"
     }
   }
 }
