@@ -42,6 +42,8 @@ USER_AGENT = "KoreaPlainlyBot/1.0 (https://korea-plainly.com)"
 # back to words from their title.
 QUERIES = {
     "gungnamji-pond-buyeo": "Gungnamji Buyeo",
+    "tongyeong-somaemuldo-island": "Somaemuldo Tongyeong",
+    "namhae-island-road-trip": "Namhae German Village",
     "maisan-tapsa-temple": "Maisan Tapsa",
     "korea-emergency-help": "pharmacy Seoul",
     "korea-travel-apps": "Hongdae street Seoul",

@@ -599,6 +599,12 @@
     "source": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_1.jpg",
     "query": "Myeongdong Night Market Korea"
   },
+  "namhae-island-road-trip": {
+    "file": "photo-own-namhae-german-village.jpg",
+    "credit": "Photo: Jungsuk Kim, Korea Plainly",
+    "source": "",
+    "manual": true
+  },
   "nami-island-gapyeong": {
     "file": "photo-nami-island-gapyeong.jpg",
     "credit": "Photo: Minseong Kim, CC BY-SA 4.0, via Wikimedia Commons",
@@ -749,6 +755,12 @@
     "reject": [
       "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Presents_Certificate_to_2018_%27TIP_Report_Hero%27_Kim_Jong-chul_of_South_Korea_(43078724031).jpg"
     ]
+  },
+  "tongyeong-somaemuldo-island": {
+    "file": "photo-own-somaemuldo-view.jpg",
+    "credit": "Photo: Jungsuk Kim, Korea Plainly",
+    "source": "",
+    "manual": true
   },
   "vegetarian-food-korea": {
     "file": "photo-vegetarian-food-korea.jpg",

@@ -493,5 +493,17 @@
     "filename": "korea-travel-advisory.html",
     "title": "Seoul Travel Advisory: Is South Korea Safe? Alerts, Drills and Protests Explained",
     "category": "Travel"
+  },
+  {
+    "slug": "tongyeong-somaemuldo-island",
+    "filename": "tongyeong-somaemuldo-island.html",
+    "title": "Somaemuldo from Tongyeong: Ferry, Tides and the Lighthouse Island",
+    "category": "Travel"
+  },
+  {
+    "slug": "namhae-island-road-trip",
+    "filename": "namhae-island-road-trip.html",
+    "title": "Namhae Road Trip: German Village, Boriam and Sea-View Cafes",
+    "category": "Travel"
   }
 ]
