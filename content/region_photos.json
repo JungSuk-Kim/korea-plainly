@@ -4,7 +4,19 @@
     "credit": "Photo: Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
     "alt": "Gyeongbokgung Palace in Seoul",
-    "manual": true
+    "manual": true,
+    "more": [
+      {
+        "file": "photo-own-seoul-naksan-sunset.jpg",
+        "alt": "A pink sunset sky over Seoul and its mountains, seen from Naksan Park",
+        "caption": "Sunset over the city from Naksan Park, by the old city wall."
+      },
+      {
+        "file": "photo-own-seoul-han-river-night.jpg",
+        "alt": "Lights of tower blocks and a bridge reflected in the Han River at night",
+        "caption": "The Han River at night."
+      }
+    ]
   },
   "busan": {
     "file": "regional-busan-culture-haedong-yonggungsa-temple.jpg",
@@ -51,7 +63,14 @@
     "credit": "Photo: Klaus314 at English Wikipedia, Public domain, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Korea-Gangneung-Ojukheon-01.jpg",
     "alt": "Ojukheon in Gangneung",
-    "manual": true
+    "manual": true,
+    "more": [
+      {
+        "file": "photo-own-jeongdongjin-dusk.jpg",
+        "alt": "Dusk over the rocky shore and sea at Jeongdongjin",
+        "caption": "Dusk on the shore at Jeongdongjin."
+      }
+    ]
   },
   "incheon": {
     "file": "regional-incheon-travel-songdo-central-park.jpg",
@@ -98,13 +117,27 @@
     "file": "region-daejeon.jpg",
     "credit": "Photo: Yoo Chung, CC BY-SA 2.5, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Daejeon_Expo_Bridge.jpg",
-    "alt": ""
+    "alt": "",
+    "more": [
+      {
+        "file": "photo-own-daejeon-hanbit-tower.jpg",
+        "alt": "Hanbit Tower lit up at night at Expo Science Park in Daejeon",
+        "caption": "Hanbit Tower at Expo Science Park after dark."
+      }
+    ]
   },
   "gwangju": {
     "query": "Gwangju Mudeungsan",
     "file": "region-gwangju.jpg",
     "credit": "Photo: Kgw1226, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Gwangju_Mudeungsan.jpg",
-    "alt": ""
+    "alt": "",
+    "more": [
+      {
+        "file": "photo-own-damyang-bamboo.jpg",
+        "alt": "A sandy path through tall bamboo at Juknokwon in Damyang",
+        "caption": "Juknokwon bamboo forest in Damyang, a short trip from Gwangju."
+      }
+    ]
   }
 }
