@@ -44,7 +44,10 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
-          spec=$(python scripts/write_short.py ${{ inputs.article }} | tail -1)
+          # fail loudly (an empty OpenAI balance went unnoticed for a week, 27 Nov - 4 Dec 2026)
+          python scripts/write_short.py ${{ inputs.article }} > out.txt 2> err.txt || {
+            echo "::error::script writer failed: $(tail -c 600 err.txt | tr '\n' ' ')"; exit 1; }
+          spec=$(tail -1 out.txt)
           echo "$spec"
           case "$spec" in content/shorts/*.json) echo "spec=$spec" >> "$GITHUB_OUTPUT"; echo "slug=$(basename "$spec" .json)" >> "$GITHUB_OUTPUT";; esac
       - name: Render
