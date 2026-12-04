@@ -280,9 +280,19 @@ def write(slug):
     prompt = PROMPT.format(max_words=MAX_WORDS, title=title, text=text, format=form[1], partner=partner(),
                            photos="\n".join(f"{f}: {d}" for f, d in sorted(photos.items())))
     client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
-    r = client.responses.create(model=MODEL, input=prompt)
-    raw = r.output_text.strip()
-    spec = json.loads(raw[raw.find("{"): raw.rfind("}") + 1])
+    spec = None
+    for attempt in range(3):   # the reply is sometimes not clean JSON (a stray quote, a note after it): ask again
+        r = client.responses.create(model=MODEL, input=prompt if attempt == 0 else
+                                    prompt + "\n\nReply with ONLY the JSON object: valid JSON, double quotes, no comments.")
+        raw = r.output_text.strip()
+        try:
+            spec = json.loads(raw[raw.find("{"): raw.rfind("}") + 1])
+            break
+        except json.JSONDecodeError as e:
+            print(f"reply was not valid JSON ({e}); asking again", file=sys.stderr)
+            print(raw[:1500], file=sys.stderr)
+    if spec is None:
+        sys.exit("no valid JSON after three tries")
     slides = []
     for s in spec["slides"][:MAX_SLIDES]:  # extras dropped from the end, before the outro
         vs = clean_vs(s.get("vs"))
