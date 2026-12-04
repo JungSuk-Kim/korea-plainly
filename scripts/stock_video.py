@@ -95,7 +95,7 @@ def stock_clip(query, require=(), taken=()):
             LOG.write_text(json.dumps(log, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             return path
         path.unlink(missing_ok=True)
-    print(f"note: no checked Pixabay clip for {query!r}")
+    print(f"note: no checked Pixabay clip for {query!r} ({len(hits)} found, {tried} shown to the model)")
     return None
 
 

@@ -160,7 +160,8 @@ Rules:
     search for a photo of exactly that home-side thing ("Tokyo Metro ticket gate"), "require" = 1-2 lowercase words
     that must be in its file title. The slide's own photo is the Korean side. Leave "vs" out where there is no
     honest contrast. "thumb" (as on our hand-made thumbnails): "korea" and "home" place labels in capitals
-    ("SEOUL" / "TOKYO", "JJIMJILBANG · KOREA" / "ONSEN · JAPAN"), "line1" a short number or hook of at most 18
+    ("SEOUL" / "TOKYO", "JJIMJILBANG · KOREA" / "ONSEN · JAPAN"). The Korea label names the place the Korean photos
+    really show ("JEONGDONGJIN", "BUSAN"); use "SEOUL" only for Seoul, and "KOREA" when unsure. "line1" a short number or hook of at most 18
     characters ("3 MISTAKES", "5 steps", "Convenience stores"), "line2" what it is about in at most 22 characters
     ("on the Seoul subway", "for first-timers", "work differently").
 - What has worked best on our channel (Nov 2026): "Korea in January: What to Pack and Do" (37 s, 6 slides, hook

@@ -142,8 +142,13 @@ def ai_picture(desc, article, n):
     try:
         import base64
         from openai import OpenAI
-        r = OpenAI(api_key=os.environ["OPENAI_API_KEY"]).images.generate(
-            model=os.environ.get("OPENAI_IMAGE_MODEL", "gpt-image-1"), size="1024x1536",
+        client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+        model = os.environ.get("OPENAI_IMAGE_MODEL") or max(
+            (m.id for m in client.models.list() if m.id.startswith(("gpt-image", "dall-e"))),
+            key=lambda i: (i.startswith("gpt-image"), i), default="dall-e-3")
+        extra = {"size": "1024x1536"} if model.startswith("gpt-image") else {"size": "1024x1792", "response_format": "b64_json"}
+        r = client.images.generate(
+            model=model, **extra,
             prompt=f"{desc}. Clean, bright, friendly illustration for a travel video about Korea. No text, no letters, "
                    "no logos, no banknote designs, no real landmarks, no recognisable people.")
         out = ROOT / "_shorts" / "ai" / f"{article}-{n}.png"
@@ -546,7 +551,7 @@ def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False, korea
         for k, (text, a, b) in enumerate(chunks(word_times(audio, slide["voice"]))):
             png = tmp / f"sub{i:02d}_{k:02d}.png"
             if mascot:
-                subtitle_png(text, png, SUB_BESIDE[2], SUB_BESIDE[0], SUB_BESIDE[1])
+                subtitle_png(text, png, int(H * 0.79) if slide.get("vs") else SUB_BESIDE[2], SUB_BESIDE[0], SUB_BESIDE[1])
             else:
                 subtitle_png(text, png, int(H * (0.74 if slide.get("vs") else 0.6)))
             subs.append((png, a, min(b, dur)))
