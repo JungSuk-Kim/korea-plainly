@@ -435,6 +435,10 @@
     "korean-street-food-guide": {
       "at": "2026-12-03T12:52:10+00:00",
       "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3rcx66coh2t"
+    },
+    "korean-dining-etiquette": {
+      "at": "2026-12-04T02:32:00+00:00",
+      "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3sqr62tmi2h"
     }
   },
   "bluesky_videos": {
@@ -585,6 +589,10 @@
     "qfzGAvVaR0A": {
       "at": "2026-12-02T23:21:38+00:00",
       "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3pvnthzh42j"
+    },
+    "gM6FWpXxoTI": {
+      "at": "2026-12-04T02:32:02+00:00",
+      "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3sqr7wazi2x"
     }
   },
   "instagram_videos": {
@@ -703,6 +711,10 @@
     "qfzGAvVaR0A": {
       "at": "2026-12-02T23:22:29+00:00",
       "ref": "18032032529862939"
+    },
+    "gM6FWpXxoTI": {
+      "at": "2026-12-04T02:33:05+00:00",
+      "ref": "17931886158431748"
     }
   },
   "facebook_videos": {
@@ -853,6 +865,10 @@
     "qfzGAvVaR0A": {
       "at": "2026-12-02T23:21:48+00:00",
       "ref": "1151928577428238"
+    },
+    "gM6FWpXxoTI": {
+      "at": "2026-12-04T02:32:09+00:00",
+      "ref": "1855182795604450"
     }
   },
   "threads_videos": {
@@ -1003,6 +1019,10 @@
     "qfzGAvVaR0A": {
       "at": "2026-12-02T23:22:41+00:00",
       "ref": "17961620970273809"
+    },
+    "gM6FWpXxoTI": {
+      "at": "2026-12-04T02:33:18+00:00",
+      "ref": "18083632526396694"
     }
   },
   "facebook": {
@@ -1421,6 +1441,10 @@
     "naver-map-vs-google-maps-korea": {
       "at": "2026-12-03T12:52:16+00:00",
       "ref": "1261611360380213_122120064099509276"
+    },
+    "korean-street-food-guide": {
+      "at": "2026-12-04T02:33:23+00:00",
+      "ref": "1261611360380213_122120178621509276"
     }
   },
   "threads": {
@@ -1839,6 +1863,10 @@
     "naver-map-vs-google-maps-korea": {
       "at": "2026-12-03T12:52:27+00:00",
       "ref": "18109932158344699"
+    },
+    "korean-street-food-guide": {
+      "at": "2026-12-04T02:33:34+00:00",
+      "ref": "18589859680074593"
     }
   }
 }
