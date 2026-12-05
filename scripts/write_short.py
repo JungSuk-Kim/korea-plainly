@@ -161,7 +161,11 @@ Rules:
     that must be in its file title. The slide's own photo is the Korean side. Leave "vs" out where there is no
     honest contrast. "thumb" (as on our hand-made thumbnails): "korea" and "home" place labels in capitals
     ("SEOUL" / "TOKYO", "JJIMJILBANG · KOREA" / "ONSEN · JAPAN"). The other side must be a real country or city,
-    never just "HOME": if you cannot name one with a sure fact, leave "vs" out and the Short is a plain one. The Korea label names the place the Korean photos
+    never just "HOME": if you cannot name one with a sure fact, leave "vs" out and the Short is a plain one.
+    Compare like with like: a country with a country (KOREA vs THE US) or a city with a city (SEOUL vs NEW YORK),
+    never a country with a city, and use the same pair on every slide and on the thumbnail.
+    A comparison Short names both sides in its TITLE, as our hand-made ones do: "Jjimjilbang vs Onsen: ...",
+    "Korea vs the US: 4 Money Mistakes", "Korean Convenience Stores Don't Work Like Japan's". The Korea label names the place the Korean photos
     really show ("JEONGDONGJIN", "BUSAN"); use "SEOUL" only for Seoul, and "KOREA" when unsure. "line1" a short number or hook of at most 18
     characters ("3 MISTAKES", "5 steps", "Convenience stores"), "line2" what it is about in at most 22 characters
     ("on the Seoul subway", "for first-timers", "work differently").
@@ -308,6 +312,42 @@ def fix_count(spec, slides):
                     th[key] = sub(th[key])
 
 
+COUNTRIES = {"KOREA", "SOUTH KOREA", "JAPAN", "TAIWAN", "THE US", "USA", "THE USA", "AMERICA", "THE PHILIPPINES",
+             "PHILIPPINES", "THAILAND", "VIETNAM", "CHINA", "THE UK", "UK", "BRITAIN", "FRANCE", "GERMANY", "AUSTRALIA",
+             "CANADA", "SINGAPORE", "HONG KONG", "INDONESIA", "MALAYSIA", "INDIA"}
+
+
+def same_level(spec, slides):
+    """Country with country, city with city (5 Dec 2026, owner): a pair that mixes them becomes country vs country."""
+    th = spec.setdefault("thumb", {})
+    others = {x["vs"]["label"] for x in slides if x.get("vs")}
+    korea = th.get("korea", "KOREA")
+    country_pair = korea in COUNTRIES and all(o in COUNTRIES for o in others) and th.get("home", "") in COUNTRIES | {""}
+    city_pair = korea not in COUNTRIES and not (others & COUNTRIES) and th.get("home", "") not in COUNTRIES
+    if country_pair or (city_pair and len(others) == 1 and th.get("home") in others):
+        return
+    country = next((o for o in others if o in COUNTRIES), None) or spec.get("partner", "").upper() or "JAPAN"
+    th["korea"], th["home"] = "KOREA", country
+    for x in slides:
+        if x.get("vs"):
+            x["vs"]["label"] = country
+
+
+def name_both(spec, slides):
+    """The title of a comparison names the other side (a country, its people, or a city in the pair)."""
+    th = spec.get("thumb", {})
+    other = (th.get("home") or "").replace("THE ", "").strip()
+    if not other:
+        return
+    words = {other.lower(), other.lower().rstrip("s"), {"US": "american", "USA": "american", "JAPAN": "japanese",
+             "TAIWAN": "taiwanese", "PHILIPPINES": "filipino", "THAILAND": "thai", "VIETNAM": "vietnamese"}.get(other, "~")}
+    if any(w in spec["title"].lower() for w in words if len(w) > 1):
+        return
+    pretty = {"US": "the US", "USA": "the US", "UK": "the UK", "PHILIPPINES": "the Philippines"}.get(other, other.title())
+    head, _, tail = spec["title"].partition(":")
+    spec["title"] = f"{head.strip()} vs {pretty}: {tail.strip()}" if tail else f"{head.strip()} vs {pretty}"
+
+
 def write(slug):
     from openai import OpenAI
     title, text, cover = article_text(slug)
@@ -372,6 +412,8 @@ def write(slug):
         for x in slides:
             if x.get("vs") and x["vs"]["label"] in vague:
                 x.pop("vs")
+        same_level(spec, slides)
+        name_both(spec, slides)
     slides.append({"end": True, "title": "New Korea tips", "sub": "Five days a week",
                    "voice": SHORT_OUTRO})
     # the photo used when a slide's Commons search finds nothing: the cover, else any site photo the slides use
