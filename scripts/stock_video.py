@@ -61,9 +61,11 @@ def _shows(jpg, query, place=None):
             "It is fine if the country cannot be proven from the picture, but answer NO if it clearly shows a "
             "different country from the one named (for example Korean signs for a scene in the US).")
     r = OpenAI(api_key=os.environ["OPENAI_API_KEY"]).responses.create(model=MODEL, input=[{"role": "user", "content": [
-        {"type": "input_text", "text": f"Would this picture work in a travel video as: {query}? {rule} Answer NO if "
-                                       "it shows something else, or if a close-up of a person's face is the main "
-                                       "subject. Answer only YES or NO."},
+        {"type": "input_text", "text": f"Scene wanted for a travel video: {query}. Is the MAIN SUBJECT of this "
+                                       "picture clearly that scene, so a viewer would recognise it at a glance? "
+                                       "Answer NO for anything only loosely related (food when the scene is tipping, "
+                                       f"a building when it is cash), for something else, or for a close-up face. {rule} "
+                                       "Answer only YES or NO."},
         {"type": "input_image", "image_url": f"data:image/jpeg;base64,{b64}"}]}])
     ans = r.output_text.strip()
     print(f"check {query[:60]!r}: {ans[:80]!r}")
