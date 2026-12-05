@@ -160,7 +160,8 @@ Rules:
     search for a photo of exactly that home-side thing ("Tokyo Metro ticket gate"), "require" = 1-2 lowercase words
     that must be in its file title. The slide's own photo is the Korean side. Leave "vs" out where there is no
     honest contrast. "thumb" (as on our hand-made thumbnails): "korea" and "home" place labels in capitals
-    ("SEOUL" / "TOKYO", "JJIMJILBANG · KOREA" / "ONSEN · JAPAN"). The Korea label names the place the Korean photos
+    ("SEOUL" / "TOKYO", "JJIMJILBANG · KOREA" / "ONSEN · JAPAN"). The other side must be a real country or city,
+    never just "HOME": if you cannot name one with a sure fact, leave "vs" out and the Short is a plain one. The Korea label names the place the Korean photos
     really show ("JEONGDONGJIN", "BUSAN"); use "SEOUL" only for Seoul, and "KOREA" when unsure. "line1" a short number or hook of at most 18
     characters ("3 MISTAKES", "5 steps", "Convenience stores"), "line2" what it is about in at most 22 characters
     ("on the Seoul subway", "for first-timers", "work differently").
@@ -358,6 +359,19 @@ def write(slug):
         slides.pop(-2)
     trim_words(slides, MAX_WORDS)
     fix_count(spec, slides)
+    # a comparison needs a real place on the other side: "HOME" alone is not one (5 Dec 2026, owner). Without at
+    # least two slides naming a country or city, drop the split screen and the VS thumbnail; it is a plain Short.
+    vague = {"HOME", "ABROAD", "BACK HOME", "ELSEWHERE", "YOUR COUNTRY", "OTHER COUNTRIES"}
+    real = [x for x in slides if x.get("vs") and x["vs"]["label"] not in vague]
+    if len(real) < 2:
+        for x in slides:
+            x.pop("vs", None)
+        spec["thumb"] = {"plain": True, "line1": (spec.get("thumb") or {}).get("line1") or slides[0].get("title", ""),
+                         "line2": (spec.get("thumb") or {}).get("line2", "")}
+    else:
+        for x in slides:
+            if x.get("vs") and x["vs"]["label"] in vague:
+                x.pop("vs")
     slides.append({"end": True, "title": "New Korea tips", "sub": "Five days a week",
                    "voice": SHORT_OUTRO})
     # the photo used when a slide's Commons search finds nothing: the cover, else any site photo the slides use
@@ -367,7 +381,9 @@ def write(slug):
            "music": TRACKS[len(done()) % len(TRACKS)], "format": form[0], "partner": partner(),
            "slides": slides}
     th = spec.get("thumb") if isinstance(spec.get("thumb"), dict) else {}
-    if th.get("home") and (th.get("line1") or th.get("line")):
+    if th.get("plain"):
+        out["thumb"] = {"plain": True, "line1": str(th["line1"])[:20], "line2": str(th.get("line2", ""))[:24]}
+    elif th.get("home") and (th.get("line1") or th.get("line")):
         out["thumb"] = {"home": str(th["home"]).upper()[:24], "korea": str(th.get("korea") or "KOREA").upper()[:24],
                         "line1": str(th.get("line1") or th.get("line"))[:20], "line2": str(th.get("line2", ""))[:24]}
     path = SHORTS / f"{slug}.json"

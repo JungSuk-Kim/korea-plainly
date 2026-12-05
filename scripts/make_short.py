@@ -279,12 +279,34 @@ def clip_background(slide, dur, tmp, i, korea_label):
     return out
 
 
+def plain_thumbnail(spec, th, path):
+    """A Short that is not a country comparison: one full photo, the place label and two lines, no VS."""
+    first = next((s for s in spec["slides"] if s.get("file") and not s.get("end")), None)
+    if not first:
+        return False
+    with Image.open(ROOT / first["file"]) as im:
+        img = cover_fit(im, W, H)
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shade)
+    sd.rectangle((0, 560, W, 1160), fill=(0, 0, 0, 110))
+    img = Image.alpha_composite(img.convert("RGBA"), shade).convert("RGB")
+    d = ImageDraw.Draw(img)
+    chip(d, W / 2, 330, "KOREA" if first.get("stand_in") else th.get("korea", "KOREA"), BLUE)
+    t1 = th.get("line1") or first.get("title", "")
+    t2 = th.get("line2", "")
+    big_text(d, (W / 2, 760), t1, 120 if len(t1) < 15 else 96)
+    if t2:
+        big_text(d, (W / 2, 930), t2, 92 if len(t2) < 20 else 76, YEL)
+    img.save(path, quality=90)
+    return True
+
+
 def thumbnail(spec, path):
     """A vertical VS thumbnail like the hand-made ones: two photos, a VS badge and one big line."""
     first = next((s for s in spec["slides"] if s.get("vs")), None)
     th = spec.get("thumb") or {}
     if not first:
-        return False
+        return plain_thumbnail(spec, th, path)
     vs = dict(first["vs"], text="")
     if vs.get("clip") and not vs.get("file"):   # a still from the home-side clip
         still = ROOT / "_shorts" / "clips" / (Path(vs["clip"]).stem + "-still.jpg")
