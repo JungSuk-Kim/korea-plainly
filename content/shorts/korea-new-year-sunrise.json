@@ -1,78 +1,72 @@
 {
   "article": "korea-new-year-sunrise",
   "fallback": "photo-own-island-sunset.jpg",
-  "title": "Korea New Year Sunrise: 4 Tips for First Light",
-  "summary": "See how Korea’s New Year sunrise differs from the US midnight countdown, and learn when to arrive, where to watch, and how to stay warm.",
-  "hashtags": "#Korea #KoreaTravel #NewYearInKorea #Jeongdongjin #Sunrise",
+  "title": "Korea New Year Sunrise: 3 Ways to See First Light",
+  "summary": "See Korea’s New Year sunrise without arriving too late: learn when to go, where to watch, and what to bring. It’s a dawn tradition, not just a midnight countdown.",
+  "hashtags": "#Korea #KoreaTravel #NewYearInKorea #Sunrise #TravelTips",
   "music": "Daily Beetle",
   "format": "budget",
   "partner": "the US",
   "slides": [
     {
       "kicker": "KOREA VS US",
-      "title": "Arrive 30–45 Min Early",
-      "sub": "Catch the glow before sunrise",
-      "voice": "Korea's New Year sunrise: arrive early, not at midnight.",
-      "photo_query": "Homigot New Year sunrise hand sculpture Korea",
+      "title": "45 MIN EARLY",
+      "sub": "Reach your spot before sunrise",
+      "voice": "Korea New Year sunrise: arrive forty-three minutes early.",
+      "photo_query": "Homigot sunrise hand",
       "require": [
         "homigot",
         "sunrise"
       ],
       "vs": {
         "label": "THE US",
-        "text": "Midnight countdown",
-        "photo_query": "United States New Year's Eve midnight countdown crowd",
+        "text": "Midnight ball drop",
+        "photo_query": "Times Square ball drop",
         "require": [
-          "new year's eve"
+          "times",
+          "square"
         ]
       }
     },
     {
-      "kicker": "THE TIMING",
-      "title": "Get There Before First Light",
+      "kicker": "TIP 1",
+      "title": "Catch the sky glow",
       "sub": "Arrive 30–45 minutes early",
-      "voice": "US countdowns center on midnight; Korea's southeast coast sunrise is about seven-thirty. Arrive thirty to forty-five minutes early.",
-      "photo_query": "New Year sunrise Korea southeast coast dawn",
+      "voice": "Get there thirty to forty-five minutes early; the sky starts glowing before the sun appears.",
+      "photo_query": "Korea sunrise beach dawn",
       "require": [
-        "sunrise",
-        "korea"
-      ],
-      "vs": {
-        "label": "THE US",
-        "text": "New Year's Eve at midnight",
-        "photo_query": "Times Square New Year's Eve midnight ball drop",
-        "require": [
-          "times square"
-        ]
-      }
+        "sunrise"
+      ]
     },
     {
-      "kicker": "BEACH ACCESS",
-      "title": "Train, Then Walk to Sand",
-      "sub": "Jeongdongjin station is right by the beach",
-      "voice": "Compared with New York's midnight ball drop, Jeongdongjin station puts you right beside the beach.",
-      "photo_query": "Jeongdongjin Station beach Korea",
+      "kicker": "TIP 2",
+      "title": "Train to the beach",
+      "sub": "Jeongdongjin station sits by the sand",
+      "voice": "At Jeongdongjin, the station is right by the beach. Take the train, then walk onto the sand.",
+      "photo_query": "Jeongdongjin station beach",
       "require": [
         "jeongdongjin",
         "station"
       ],
       "vs": {
-        "label": "NEW YORK",
+        "label": "THE US",
         "text": "Midnight in Times Square",
-        "photo_query": "Times Square New Year's Eve ball drop crowd",
+        "photo_query": "Times Square New Year's Eve",
         "require": [
-          "times square"
+          "times",
+          "square"
         ]
       }
     },
     {
-      "kicker": "STAY WARM",
-      "title": "Dress for the Dawn",
-      "sub": "Warm layers, then tteokguk",
-      "voice": "Wear your warmest coat, hat, gloves, and thermal layers for the sea wind. After sunrise, try tteokguk, New Year's rice-cake soup.",
-      "photo_query": "Tteokguk Korean rice cake soup New Year's Day",
+      "kicker": "TIP 3",
+      "title": "Dress for the wait",
+      "sub": "Coat, hat, gloves, thermal layers",
+      "voice": "Bring your warmest coat, hat, gloves, and thermal layers. After sunrise, try tteokguk, Korea’s New Year rice cake soup.",
+      "photo_query": "Korean tteokguk New Year soup",
       "require": [
-        "tteokguk"
+        "tteokguk",
+        "soup"
       ]
     },
     {
@@ -84,8 +78,8 @@
   ],
   "thumb": {
     "home": "NEW YORK",
-    "korea": "JEONGDONGJIN",
-    "line1": "30–45 MIN EARLY",
-    "line2": "for Korea's sunrise"
+    "korea": "KOREA",
+    "line1": "45 MIN EARLY",
+    "line2": "for Korea's first light"
   }
 }
