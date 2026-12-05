@@ -1,86 +1,90 @@
 {
   "article": "korea-new-year-sunrise",
   "fallback": "photo-own-island-sunset.jpg",
-  "title": "Korea New Year Sunrise: 3 Easy Fixes",
-  "summary": "Watching Korea’s first sunrise is an unforgettable New Year tradition. Learn when to arrive, how to plan transport, and what to bring to stay comfortable.",
-  "hashtags": "#Korea #KoreaTravel #NewYearSunrise #WinterTravel #TravelTips",
+  "title": "Korea New Year Sunrise: How to Make It Easy",
+  "summary": "Watching Korea’s first sunrise is an unforgettable New Year tradition. Learn when to arrive, where to go, and how to stay comfortable.",
+  "hashtags": "#Korea #KoreaTravel #NewYearSunrise #Jeongdongjin #WinterTravel",
   "music": "Wallpaper",
   "format": "mistakes",
   "partner": "Taiwan",
   "slides": [
     {
       "kicker": "NEW YEAR",
-      "title": "3 EASY SWAPS",
-      "sub": "Arrive early • book ahead • layer up",
-      "voice": "Korea New Year sunrise: three swaps beat midnight-only plans.",
-      "photo_query": "Homigot sunrise Pohang South Korea",
-      "require": [
-        "homigot",
-        "sunrise"
-      ],
-      "vs": {
-        "label": "HOME",
-        "text": "Celebrate only at midnight",
-        "photo_query": "New Year's Eve midnight fireworks celebration",
-        "require": [
-          "fireworks",
-          "midnight"
-        ]
-      }
-    },
-    {
-      "kicker": "TIP 1",
-      "title": "Beat the First Light",
-      "sub": "Arrive 30–45 minutes early",
-      "voice": "Arrive thirty to forty-five minutes early; the sky glows before sunrise.",
-      "photo_query": "Jeongdongjin sunrise South Korea",
+      "title": "40 Minutes Early",
+      "sub": "See Korea’s first sunrise without rushing",
+      "voice": "Korea New Year sunrise: arrive forty minutes early.",
+      "photo_query": "Jeongdongjin sunrise beach Korea",
       "require": [
         "jeongdongjin",
         "sunrise"
       ],
       "vs": {
         "label": "HOME",
-        "text": "Arrive as the sun appears",
-        "photo_query": "beach sunrise horizon",
+        "text": "Celebrate at midnight",
+        "photo_query": "New Year's Eve midnight fireworks celebration",
         "require": [
-          "beach",
-          "sunrise"
+          "fireworks"
         ]
       }
     },
     {
-      "kicker": "TIP 2",
-      "title": "Plan Your Journey",
-      "sub": "Book trains early or stay nearby",
-      "voice": "Book east-coast trains early or stay nearby; trains and beach hotels sell out weeks ahead.",
-      "image": "photo-ktx-train-guide.jpg",
+      "kicker": "TIMING",
+      "title": "Get There Before Dawn",
+      "sub": "Arrive 30–45 minutes early",
+      "voice": "Arrive at sunrise at home; here, be in place thirty to forty-five minutes early.",
+      "photo_query": "Haeundae Beach sunrise crowd Korea",
+      "require": [
+        "haeundae",
+        "sunrise"
+      ],
       "vs": {
         "label": "HOME",
-        "text": "Book the train later",
-        "photo_query": "train ticket booking",
+        "text": "Arrive as the sun appears",
+        "photo_query": "sunrise beach people watching horizon",
         "require": [
-          "train",
-          "ticket"
+          "sunrise",
+          "beach"
         ]
       }
     },
     {
-      "kicker": "TIP 3",
-      "title": "Dress for the Wait",
-      "sub": "Warm layers, gloves, hat, hand warmers",
-      "voice": "Wear a warm coat, hat, gloves, thermal layers; bring hand warmers for the hour outside.",
-      "image": "photo-korea-in-january.jpg",
-      "ai_image": "A simple illustration of a warm winter coat, hat, gloves, thermal layers, and hand warmers laid out together; no text, no people."
+      "kicker": "GANGNEUNG",
+      "title": "Walk Onto the Beach",
+      "sub": "Jeongdongjin station is beside the sand",
+      "voice": "Jeongdongjin station is beside the beach; step off and walk onto the sand.",
+      "photo_query": "Jeongdongjin Station beach Korea",
+      "require": [
+        "jeongdongjin",
+        "station"
+      ]
     },
     {
-      "kicker": "AFTER SUNRISE",
-      "title": "Try New Year Soup",
-      "sub": "Tteokguk is a New Year’s Day tradition",
-      "voice": "Try tteokguk, New Year's rice-cake soup. Subscribe for more Korea tips.",
-      "photo_query": "tteokguk Korean rice cake soup",
+      "kicker": "GETTING THERE",
+      "title": "Skip the Dawn Traffic",
+      "sub": "Park far away, walk, or taxi partway",
+      "voice": "Driving? Roads jam before dawn. Park far away, then walk or take a taxi partway.",
+      "photo_query": "Homigot sunrise traffic South Korea",
       "require": [
-        "tteokguk"
-      ]
+        "homigot",
+        "sunrise"
+      ],
+      "vs": {
+        "label": "HOME",
+        "text": "Drive right to the beach",
+        "photo_query": "cars driving beach access road",
+        "require": [
+          "cars",
+          "road"
+        ]
+      }
+    },
+    {
+      "kicker": "STAY WARM",
+      "title": "Dress for an Hour Outside",
+      "sub": "Warm coat, hat, gloves, thermal layers",
+      "voice": "You’ll stand in sea wind: wear your warmest coat, hat, gloves, and thermal layers.",
+      "image": "photo-korea-in-january.jpg",
+      "ai_image": "A simple, faceless illustration of a bundled-up winter traveler wearing a warm coat, hat, gloves, and thermal layers outdoors in cold wind."
     },
     {
       "end": true,
@@ -91,8 +95,8 @@
   ],
   "thumb": {
     "home": "HOME",
-    "korea": "KOREA",
-    "line1": "3 EASY SWAPS",
+    "korea": "JEONGDONGJIN",
+    "line1": "40 MINUTES EARLY",
     "line2": "for New Year sunrise"
   }
 }
