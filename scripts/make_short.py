@@ -175,7 +175,7 @@ def home_panel(vs, w, h):
     d = ImageDraw.Draw(img)
     f = font(84)
     lines = wrap(d, vs["text"], f, w - 200)
-    y = 90   # just under the seam, above the label and clear of Kkachi
+    y = 160   # below the VS disc, above the label
     for line in lines:
         d.text(((w - d.textlength(line, font=f)) / 2, y), line, font=f, fill=CREAM)
         y += 100
@@ -226,7 +226,11 @@ def split_parts(slide, korea_label="KOREA"):
     deco = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(deco)
     chip(d, W / 2, half - 175, korea_label, BLUE, 52)
-    chip(d, W / 2, half + 260, vs["label"], RED, 52)
+    chip_y = half + 260
+    if not (vs.get("file") or vs.get("clip")):   # a text card: the label goes below however many lines it has
+        lines = len(wrap(d, vs.get("text", ""), font(84), W - 200)) if vs.get("text") else 0
+        chip_y = max(chip_y, half + 160 + lines * 100 + 60)
+    chip(d, W / 2, chip_y, vs["label"], RED, 52)
     if (vs.get("file") or vs.get("clip")) and vs.get("text"):   # the other place's fact, on its own half
         size = 64
         while size > 40 and d.textlength(vs["text"], font=inter(size)) > SAFE_RIGHT - 120:
