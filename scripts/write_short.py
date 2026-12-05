@@ -273,6 +273,40 @@ def clean_vs(v):
     return out
 
 
+NUM = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+
+
+def fix_count(spec, slides):
+    """If slides were dropped to fit the time, renumber "TIP 3"-style kickers and correct the promised count
+    ("4 Ways", "four changes") in the title, hook and thumbnail, so the video never promises more than it shows."""
+    numbered = [x for x in slides[1:] if re.match(r"^[A-Z ]+\s\d+$", x.get("kicker", ""))]
+    for i, x in enumerate(numbered, 1):
+        x["kicker"] = re.sub(r"\d+$", str(i), x["kicker"])
+    n = len(numbered)
+    if not n:
+        return
+    shown = set()
+    for m in re.finditer(r"\b(\d+|" + "|".join(NUM[2:]) + r")\b", spec.get("title", "") + " " + slides[0].get("voice", ""), re.I):
+        v = m.group(1).lower()
+        shown.add(int(v) if v.isdigit() else NUM.index(v))
+    for old in shown - {n}:
+        if not 2 <= old <= 10 or old < n:
+            continue
+        def sub(t):
+            t = re.sub(rf"\b{old}\b", str(n), t)
+            return re.sub(rf"\b{NUM[old]}\b", lambda m: NUM[n].capitalize() if m.group(0)[0].isupper() else NUM[n], t,
+                          flags=re.I)
+        spec["title"] = sub(spec["title"])
+        for key in ("voice", "title", "sub"):
+            if slides[0].get(key):
+                slides[0][key] = sub(slides[0][key])
+        th = spec.get("thumb")
+        if isinstance(th, dict):
+            for key in ("line1", "line", "line2"):
+                if th.get(key):
+                    th[key] = sub(th[key])
+
+
 def write(slug):
     from openai import OpenAI
     title, text, cover = article_text(slug)
@@ -323,6 +357,7 @@ def write(slug):
     while sum(len(s["voice"].split()) for s in slides) > MAX_WORDS and len(slides) > 4:
         slides.pop(-2)
     trim_words(slides, MAX_WORDS)
+    fix_count(spec, slides)
     slides.append({"end": True, "title": "New Korea tips", "sub": "Five days a week",
                    "voice": SHORT_OUTRO})
     # the photo used when a slide's Commons search finds nothing: the cover, else any site photo the slides use
