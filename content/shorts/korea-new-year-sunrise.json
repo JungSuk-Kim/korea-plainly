@@ -1,8 +1,8 @@
 {
   "article": "korea-new-year-sunrise",
   "fallback": "photo-own-island-sunset.jpg",
-  "title": "Korea New Year Sunrise: How to Make It Easy",
-  "summary": "Watching Korea’s first sunrise is an unforgettable New Year tradition. Learn when to arrive, where to go, and how to stay comfortable.",
+  "title": "Korea New Year Sunrise: 3 Habits to Change",
+  "summary": "Watching Korea’s New Year sunrise is easier when you arrive early, dress for the cold and plan your transport ahead. Here are three home habits to rethink.",
   "hashtags": "#Korea #KoreaTravel #NewYearSunrise #Jeongdongjin #WinterTravel",
   "music": "Wallpaper",
   "format": "mistakes",
@@ -10,10 +10,10 @@
   "slides": [
     {
       "kicker": "NEW YEAR",
-      "title": "40 Minutes Early",
-      "sub": "See Korea’s first sunrise without rushing",
-      "voice": "Korea New Year sunrise: arrive forty minutes early.",
-      "photo_query": "Jeongdongjin sunrise beach Korea",
+      "title": "3 Home Habits",
+      "sub": "Three easy fixes for Korea’s first sunrise",
+      "voice": "Korea New Year sunrise: three home habits, three easy fixes.",
+      "photo_query": "Jeongdongjin New Year sunrise Korea",
       "require": [
         "jeongdongjin",
         "sunrise"
@@ -21,70 +21,59 @@
       "vs": {
         "label": "HOME",
         "text": "Celebrate at midnight",
-        "photo_query": "New Year's Eve midnight fireworks celebration",
+        "photo_query": "New Year's Eve midnight celebration fireworks",
         "require": [
-          "fireworks"
+          "new",
+          "year"
         ]
       }
     },
     {
-      "kicker": "TIMING",
-      "title": "Get There Before Dawn",
-      "sub": "Arrive 30–45 minutes early",
-      "voice": "Arrive at sunrise at home; here, be in place thirty to forty-five minutes early.",
-      "photo_query": "Haeundae Beach sunrise crowd Korea",
-      "require": [
-        "haeundae",
-        "sunrise"
-      ],
-      "vs": {
-        "label": "HOME",
-        "text": "Arrive as the sun appears",
-        "photo_query": "sunrise beach people watching horizon",
-        "require": [
-          "sunrise",
-          "beach"
-        ]
-      }
-    },
-    {
-      "kicker": "GANGNEUNG",
-      "title": "Walk Onto the Beach",
-      "sub": "Jeongdongjin station is beside the sand",
-      "voice": "Jeongdongjin station is beside the beach; step off and walk onto the sand.",
-      "photo_query": "Jeongdongjin Station beach Korea",
+      "kicker": "TIP 1",
+      "title": "Arrive Before Sunrise",
+      "sub": "Aim for thirty to forty-five minutes early",
+      "voice": "Back home, you might arrive at sunrise. In Korea, aim for thirty to forty-five minutes early; the sky glows first.",
+      "photo_query": "Jeongdongjin beach before sunrise Korea",
       "require": [
         "jeongdongjin",
-        "station"
-      ]
-    },
-    {
-      "kicker": "GETTING THERE",
-      "title": "Skip the Dawn Traffic",
-      "sub": "Park far away, walk, or taxi partway",
-      "voice": "Driving? Roads jam before dawn. Park far away, then walk or take a taxi partway.",
-      "photo_query": "Homigot sunrise traffic South Korea",
-      "require": [
-        "homigot",
-        "sunrise"
+        "beach"
       ],
       "vs": {
         "label": "HOME",
-        "text": "Drive right to the beach",
-        "photo_query": "cars driving beach access road",
+        "text": "Arrive at sunrise",
+        "photo_query": "people arriving at a beach at sunrise",
         "require": [
-          "cars",
-          "road"
+          "beach",
+          "sunrise"
         ]
       }
     },
     {
-      "kicker": "STAY WARM",
-      "title": "Dress for an Hour Outside",
-      "sub": "Warm coat, hat, gloves, thermal layers",
-      "voice": "You’ll stand in sea wind: wear your warmest coat, hat, gloves, and thermal layers.",
-      "image": "photo-korea-in-january.jpg",
-      "ai_image": "A simple, faceless illustration of a bundled-up winter traveler wearing a warm coat, hat, gloves, and thermal layers outdoors in cold wind."
+      "kicker": "TIP 2",
+      "title": "Dress For Standing Still",
+      "sub": "Coat, hat, gloves, thermals, hand warmers",
+      "voice": "A regular winter outfit may work at home. Here, wear thermal layers, your warmest coat, hat and gloves; bring hand warmers.",
+      "photo_query": "People in winter coats watching sunrise in Korea",
+      "require": [
+        "winter",
+        "coat"
+      ],
+      "vs": {
+        "label": "HOME",
+        "text": "A regular winter outfit",
+        "photo_query": "winter coat hat gloves outfit",
+        "require": [
+          "winter",
+          "coat"
+        ]
+      }
+    },
+    {
+      "kicker": "TIP 3",
+      "title": "Book Trains Early",
+      "sub": "East-coast trains sell out weeks ahead",
+      "voice": "East-coast trains sell out weeks ahead. Book early. Subscribe for more Korea tips.",
+      "image": "photo-ktx-train-guide.jpg"
     },
     {
       "end": true,
@@ -96,7 +85,7 @@
   "thumb": {
     "home": "HOME",
     "korea": "JEONGDONGJIN",
-    "line1": "40 MINUTES EARLY",
+    "line1": "3 HOME HABITS",
     "line2": "for New Year sunrise"
   }
 }
