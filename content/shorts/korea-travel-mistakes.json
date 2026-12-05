@@ -1,0 +1,96 @@
+{
+  "article": "korea-travel-mistakes",
+  "fallback": "photo-korea-travel-mistakes.jpg",
+  "title": "Korea Travel Mistakes: 3 Habits to Switch",
+  "summary": "Three familiar habits can cost you time or cause awkward moments in Korea. Learn what to do instead with maps, cash, and tipping.",
+  "hashtags": "#Korea #KoreaTravel #VisitKorea #SeoulTravel #TravelTips",
+  "music": "Wallpaper",
+  "format": "mistakes",
+  "partner": "Taiwan",
+  "slides": [
+    {
+      "kicker": "KOREA VS HOME",
+      "title": "3 Habits to Switch",
+      "sub": "Three quick fixes for first-timers",
+      "voice": "Korea travel mistakes: switch three habits, save time.",
+      "image": "photo-korea-travel-mistakes.jpg",
+      "vs": {
+        "label": "HOME",
+        "text": "Rely on your usual routine",
+        "photo_query": "Google Maps navigation on smartphone",
+        "require": [
+          "google",
+          "maps"
+        ]
+      }
+    },
+    {
+      "kicker": "TIP 1",
+      "title": "Use A Korean Map App",
+      "sub": "Naver Map or KakaoMap; save your hotel",
+      "voice": "At home, use your usual map. In Korea, install Naver Map or KakaoMap and save your hotel.",
+      "photo_query": "Naver Map app in South Korea",
+      "require": [
+        "naver",
+        "map"
+      ],
+      "vs": {
+        "label": "HOME",
+        "text": "Use your usual map app",
+        "photo_query": "Google Maps navigation on smartphone",
+        "require": [
+          "google",
+          "maps"
+        ]
+      }
+    },
+    {
+      "kicker": "TIP 2",
+      "title": "Carry A Little Cash",
+      "sub": "Small notes for markets and street food",
+      "voice": "Cards work almost everywhere, but markets and street-food stalls may prefer cash. Carry small notes.",
+      "photo_query": "Cash payment at a Korean street food market",
+      "require": [
+        "market",
+        "cash"
+      ],
+      "vs": {
+        "label": "THE US",
+        "text": "Expect to pay by card",
+        "photo_query": "United States credit card payment terminal",
+        "require": [
+          "credit",
+          "card"
+        ]
+      }
+    },
+    {
+      "kicker": "TIP 3",
+      "title": "Skip The Tip",
+      "sub": "A simple thank-you is enough",
+      "voice": "Unlike the US, tipping isn't expected in Korean restaurants, cafés, or taxis. Just say gamsahamnida.",
+      "image": "photo-korean-dining-etiquette.jpg",
+      "vs": {
+        "label": "THE US",
+        "text": "Restaurant tips are customary",
+        "photo_query": "United States restaurant tipping",
+        "require": [
+          "restaurant",
+          "tip"
+        ]
+      }
+    },
+    {
+      "end": true,
+      "title": "New Korea tips",
+      "sub": "Five days a week",
+      "voice": "Subscribe for more Korea tips five days a week."
+    }
+  ],
+  "thumb": {
+    "home": "HOME",
+    "korea": "KOREA",
+    "line1": "3 MISTAKES",
+    "line2": "to fix before Korea"
+  }
+}
