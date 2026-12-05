@@ -21,7 +21,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from stock_video import credit as clip_credit, stock_clip  # noqa: E402
+from stock_video import _shows as photo_shows, credit as clip_credit, stock_clip  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = Path(__file__).resolve().parent / "fonts"
@@ -704,7 +704,20 @@ def main():
                         s["vs"]["clip"] = str(c.relative_to(ROOT))
                         clips.add(s["vs"]["clip"])
                     try:
-                        s["vs"]["file"] = slide_photo(s["vs"], taken)
+                        f = slide_photo(s["vs"], taken)
+                        # a Commons search can return the wrong thing (a Korean rite for "midnight celebration"):
+                        # the other side's photo must really show it, outside Korea, or the text card is used
+                        side = s["vs"]["label"].title()
+                        side = "a country other than Korea" if side in ("Home", "Abroad") else side
+                        try:
+                            ok = photo_shows(ROOT / f, f'{q} (in {side}, NOT in Korea)')
+                        except Exception as e:  # noqa: BLE001
+                            print(f"warning: photo check failed ({e})")
+                            ok = False
+                        if ok:
+                            s["vs"]["file"] = f
+                        else:
+                            print(f"note: Commons photo for {q!r} does not show it; using a text card")
                     except SystemExit as e:   # no free photo of the home side: a plain card says it instead
                         print(f"warning: {e}")
                 if s.get("photo_query") and not s.get("image"):   # the Korea side: a moving clip if one is checked

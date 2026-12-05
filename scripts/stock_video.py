@@ -39,7 +39,7 @@ def _shows(jpg, query):
     from openai import OpenAI
     b64 = base64.b64encode(Path(jpg).read_bytes()).decode()
     r = OpenAI(api_key=os.environ["OPENAI_API_KEY"]).responses.create(model=MODEL, input=[{"role": "user", "content": [
-        {"type": "input_text", "text": f"Does this video frame clearly show: {query}? It must be that country or city "
+        {"type": "input_text", "text": f"Does this picture clearly show: {query}? It must be that country or city "
                                        "(signs, script, style), not somewhere else, and no person's face may be the "
                                        "main subject. Answer only YES or NO."},
         {"type": "input_image", "image_url": f"data:image/jpeg;base64,{b64}"}]}])
