@@ -304,7 +304,7 @@ def thumbnail(spec, path):
     sd.rectangle((0, half, W, half + 400), fill=(0, 0, 0, 90))
     img = Image.alpha_composite(img.convert("RGBA"), shade).convert("RGB")
     d = ImageDraw.Draw(img)
-    chip(d, W / 2, 330, th.get("korea", "KOREA"), BLUE)
+    chip(d, W / 2, 330, "KOREA" if first.get("stand_in") else th.get("korea", "KOREA"), BLUE)
     chip(d, W / 2, H - 330, th.get("home") or vs["label"], RED)
     t1 = th.get("line1") or th.get("line") or first["title"]
     t2 = th.get("line2", "")
@@ -693,6 +693,8 @@ def main():
                 fb = spec.get("fallback") or next((x.get("image") for x in spec["slides"] if x.get("image")), None)
                 ai = s.get("ai_image") and ai_picture(s["ai_image"], spec["article"], len(taken))
                 s["file"] = ai or slide_photo(s, taken, fb)
+                # a stand-in photo (the article's cover, not the place searched for) must not carry a place name
+                s["stand_in"] = bool(not ai and s["file"] == fb)
                 if ai:
                     taken.add(ai)
                 if s.get("vs") and s["vs"].get("photo_query"):
@@ -715,7 +717,8 @@ def main():
         body = [i for i, s in enumerate(spec["slides"]) if not s.get("end")]
         mid = body[len(body) // 2] if len(body) > 1 else None
         kl = (spec.get("thumb") or {}).get("korea", "KOREA")
-        segs = [segment(s, i, tmp, args.voice, mascot, series if i == 0 else None, i == mid, kl)
+        segs = [segment(s, i, tmp, args.voice, mascot, series if i == 0 else None, i == mid,
+                        "KOREA" if s.get("stand_in") else kl)
                 for i, s in enumerate(spec["slides"])]
         if thumbnail(spec, out_dir / f"{name}-thumb.jpg"):
             print(f"{name}-thumb.jpg written")
