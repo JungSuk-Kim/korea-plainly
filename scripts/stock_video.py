@@ -65,7 +65,9 @@ def _shows(jpg, query, place=None):
                                        "it shows something else, or if a close-up of a person's face is the main "
                                        "subject. Answer only YES or NO."},
         {"type": "input_image", "image_url": f"data:image/jpeg;base64,{b64}"}]}])
-    return r.output_text.strip().upper().startswith("YES")
+    ans = r.output_text.strip()
+    print(f"check {query[:60]!r}: {ans[:80]!r}")
+    return ans.upper().lstrip("*\"' ").startswith("YES")
 
 
 def _search(kind, key, q):
