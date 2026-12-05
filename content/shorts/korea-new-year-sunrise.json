@@ -1,75 +1,83 @@
 {
   "article": "korea-new-year-sunrise",
   "fallback": "photo-own-island-sunset.jpg",
-  "title": "Korea New Year Sunrise: 4 Ways to Make It Work",
-  "summary": "Watching Korea’s New Year sunrise? Learn when to arrive, how to handle the crowds, what to wear, and what to eat afterward.",
-  "hashtags": "#Korea #KoreaTravel #NewYearInKorea #KoreaSunrise #WinterTravel",
+  "title": "Korea New Year Sunrise: 3 Easy Fixes",
+  "summary": "Watching Korea’s first sunrise is an unforgettable New Year tradition. Learn when to arrive, how to plan transport, and what to bring to stay comfortable.",
+  "hashtags": "#Korea #KoreaTravel #NewYearSunrise #WinterTravel #TravelTips",
   "music": "Wallpaper",
   "format": "mistakes",
   "partner": "Taiwan",
   "slides": [
     {
-      "kicker": "KOREA VS HOME",
-      "title": "4 Changes for Dawn",
-      "sub": "Make Korea’s sunrise easier",
-      "voice": "Korea New Year sunrise: four changes make dawn easier.",
-      "photo_query": "Wikimedia Commons Homigot sunrise hand Pohang Korea",
+      "kicker": "NEW YEAR",
+      "title": "3 EASY SWAPS",
+      "sub": "Arrive early • book ahead • layer up",
+      "voice": "Korea New Year sunrise: three swaps beat midnight-only plans.",
+      "photo_query": "Homigot sunrise Pohang South Korea",
       "require": [
         "homigot",
-        "hand"
+        "sunrise"
       ],
       "vs": {
         "label": "HOME",
-        "text": "Celebrate at midnight",
-        "photo_query": "Wikimedia Commons New Year's Eve midnight celebration",
+        "text": "Celebrate only at midnight",
+        "photo_query": "New Year's Eve midnight fireworks celebration",
         "require": [
+          "fireworks",
           "midnight"
         ]
       }
     },
     {
       "kicker": "TIP 1",
-      "title": "Get There Early",
-      "sub": "Arrive 30–45 minutes ahead",
-      "voice": "Arrive thirty to forty-five minutes early; the sky glows before the sun appears.",
-      "photo_query": "Wikimedia Commons Achasan sunrise Seoul",
+      "title": "Beat the First Light",
+      "sub": "Arrive 30–45 minutes early",
+      "voice": "Arrive thirty to forty-five minutes early; the sky glows before sunrise.",
+      "photo_query": "Jeongdongjin sunrise South Korea",
       "require": [
-        "achasan",
+        "jeongdongjin",
         "sunrise"
       ],
       "vs": {
         "label": "HOME",
         "text": "Arrive as the sun appears",
-        "photo_query": "Wikimedia Commons sunrise beach horizon",
+        "photo_query": "beach sunrise horizon",
         "require": [
+          "beach",
           "sunrise"
         ]
       }
     },
     {
       "kicker": "TIP 2",
-      "title": "Plan Around Traffic",
-      "sub": "Stay nearby or walk in",
-      "voice": "Driving straight to the coast? Here, roads jam before dawn. Stay nearby or park farther out and walk.",
-      "photo_query": "Wikimedia Commons Homigot New Year traffic queue",
-      "require": [
-        "homigot"
-      ],
+      "title": "Plan Your Journey",
+      "sub": "Book trains early or stay nearby",
+      "voice": "Book east-coast trains early or stay nearby; trains and beach hotels sell out weeks ahead.",
+      "image": "photo-ktx-train-guide.jpg",
       "vs": {
         "label": "HOME",
-        "text": "Drive to the beach",
-        "photo_query": "Wikimedia Commons car driving to beach",
+        "text": "Book the train later",
+        "photo_query": "train ticket booking",
         "require": [
-          "beach"
+          "train",
+          "ticket"
         ]
       }
     },
     {
-      "kicker": "TIP 4",
+      "kicker": "TIP 3",
+      "title": "Dress for the Wait",
+      "sub": "Warm layers, gloves, hat, hand warmers",
+      "voice": "Wear a warm coat, hat, gloves, thermal layers; bring hand warmers for the hour outside.",
+      "image": "photo-korea-in-january.jpg",
+      "ai_image": "A simple illustration of a warm winter coat, hat, gloves, thermal layers, and hand warmers laid out together; no text, no people."
+    },
+    {
+      "kicker": "AFTER SUNRISE",
       "title": "Try New Year Soup",
-      "sub": "Tteokguk after sunrise",
-      "voice": "After sunrise, try tteokguk, the rice-cake soup traditionally eaten on New Year's Day.",
-      "photo_query": "Wikimedia Commons tteokguk Korean rice cake soup",
+      "sub": "Tteokguk is a New Year’s Day tradition",
+      "voice": "Try tteokguk, New Year's rice-cake soup. Subscribe for more Korea tips.",
+      "photo_query": "tteokguk Korean rice cake soup",
       "require": [
         "tteokguk"
       ]
@@ -84,7 +92,7 @@
   "thumb": {
     "home": "HOME",
     "korea": "KOREA",
-    "line1": "4 QUICK FIXES",
+    "line1": "3 EASY SWAPS",
     "line2": "for New Year sunrise"
   }
 }

@@ -758,5 +758,10 @@
     "file": "_shorts/photos/wikimedia-commons-car-driving-to-beach.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_(Busan,_Korea).jpg",
     "credit": "Photo: dom brassey draws comics, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  "train ticket booking": {
+    "file": "_shorts/photos/train-ticket-booking.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Korea_DMZ_Train_01_(14061927467).jpg",
+    "credit": "Photo: Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0, via Wikimedia Commons"
   }
 }
