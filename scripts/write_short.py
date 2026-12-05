@@ -291,7 +291,7 @@ def fix_count(spec, slides):
         v = m.group(1).lower()
         shown.add(int(v) if v.isdigit() else NUM.index(v))
     for old in shown - {n}:
-        if not 2 <= old <= 10 or old < n:
+        if not 2 <= old <= 10:
             continue
         def sub(t):
             t = re.sub(rf"\b{old}\b", str(n), t)
@@ -357,10 +357,8 @@ def write(slug):
     # keep the narration short: drop middle slides until it fits
     while sum(len(s["voice"].split()) for s in slides) > MAX_WORDS and len(slides) > 4:
         slides.pop(-2)
-    before = len(slides)
     trim_words(slides, MAX_WORDS)
-    if len(slides) < before:   # only when slides were actually dropped
-        fix_count(spec, slides)
+    fix_count(spec, slides)   # the title's count must match the numbered slides shown (dropped, or miscounted)
     # a comparison needs a real place on the other side: "HOME" alone is not one (5 Dec 2026, owner). Without at
     # least two slides naming a country or city, drop the split screen and the VS thumbnail; it is a plain Short.
     vague = {"HOME", "ABROAD", "BACK HOME", "ELSEWHERE", "YOUR COUNTRY", "OTHER COUNTRIES"}
