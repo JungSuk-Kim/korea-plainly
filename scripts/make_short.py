@@ -303,7 +303,9 @@ def plain_thumbnail(spec, th, path):
 
 def thumbnail(spec, path):
     """A vertical VS thumbnail like the hand-made ones: two photos, a VS badge and one big line."""
-    first = next((s for s in spec["slides"] if s.get("vs")), None)
+    vs_slides = [s for s in spec["slides"] if s.get("vs")]
+    # prefer a comparison slide with a picture on both sides
+    first = next((s for s in vs_slides if s["vs"].get("file") or s["vs"].get("clip")), vs_slides[0] if vs_slides else None)
     th = spec.get("thumb") or {}
     if not first:
         return plain_thumbnail(spec, th, path)
