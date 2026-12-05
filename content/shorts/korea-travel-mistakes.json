@@ -1,23 +1,23 @@
 {
   "article": "korea-travel-mistakes",
   "fallback": "photo-korea-travel-mistakes.jpg",
-  "title": "Korea Travel Budget: 4 Ways to Spend Smarter",
-  "summary": "Korea’s payment habits differ from the US in a few useful ways. Learn when to skip tipping, how to save on transit, and why to carry some cash.",
-  "hashtags": "#Korea #KoreaTravel #TravelBudget #Seoul #FirstTimeKorea",
+  "title": "Korea Travel Budget: Skip Tips, Keep More for Meals",
+  "summary": "See how everyday spending works differently in Korea. Learn when to skip tipping, use a transit card, carry cash, and pay at the counter.",
+  "hashtags": "#Korea #KoreaTravel #Seoul #TravelBudget #FirstTimeInKorea",
   "music": "Daily Beetle",
   "format": "budget",
   "partner": "the US",
   "slides": [
     {
       "kicker": "KOREA VS US",
-      "title": "4 Spending Fixes",
-      "sub": "Skip tips, tap transit, carry cash",
-      "voice": "Korea travel budget: skip tips, tap transit, carry small cash.",
-      "image": "photo-korea-travel-budget.jpg",
+      "title": "Skip The Tip",
+      "sub": "Keep that money for food",
+      "voice": "Korea travel budget: skip tipping; save that money for food.",
+      "image": "photo-own-shared-table.jpg",
       "vs": {
         "label": "THE US",
-        "text": "Tip at US restaurants",
-        "photo_query": "United States restaurant tipping",
+        "text": "Restaurant tips are expected",
+        "photo_query": "US restaurant tipping",
         "require": [
           "restaurant",
           "tipping"
@@ -26,9 +26,43 @@
     },
     {
       "kicker": "TIP 1",
-      "title": "Pay at the counter",
-      "sub": "Pay at the counter by the door",
-      "voice": "Korea: pay at the counter. In US sit-down dining, checks come to the table.",
+      "title": "Tips Aren’t Expected",
+      "sub": "Restaurants, cafés, and taxis",
+      "voice": "Korea doesn’t expect restaurant tips; US restaurant tipping is standard.",
+      "image": "photo-korean-dining-etiquette.jpg",
+      "vs": {
+        "label": "THE US",
+        "text": "Tipping is standard",
+        "photo_query": "US restaurant tip",
+        "require": [
+          "restaurant",
+          "tip"
+        ]
+      }
+    },
+    {
+      "kicker": "TIP 2",
+      "title": "Use A Transit Card",
+      "sub": "T-money: buses, subways, transfers",
+      "voice": "T-money works on buses and subways, with free or cheap transfers. Single tickets cost more.",
+      "photo_query": "T-money transit card Korea",
+      "require": [
+        "t-money",
+        "card"
+      ]
+    },
+    {
+      "kicker": "TIP 3",
+      "title": "Carry Small Cash",
+      "sub": "Markets and street stalls may prefer it",
+      "voice": "Cards work almost everywhere; markets and street stalls may prefer cash. Carry small notes.",
+      "photo_query": "Carry Small Cash Korea"
+    },
+    {
+      "kicker": "TIP 4",
+      "title": "Pay On Your Way Out",
+      "sub": "Korean restaurants: pay at the counter",
+      "voice": "Korea: pay at the counter. US: ask for the check. Follow for more Korea tips.",
       "photo_query": "Korean restaurant payment counter",
       "require": [
         "restaurant",
@@ -36,47 +70,13 @@
       ],
       "vs": {
         "label": "THE US",
-        "text": "Check comes to your table",
-        "photo_query": "United States restaurant check table",
+        "text": "Ask for the check",
+        "photo_query": "US restaurant check",
         "require": [
           "restaurant",
-          "table"
+          "check"
         ]
       }
-    },
-    {
-      "kicker": "TIP 2",
-      "title": "Skip the tip",
-      "sub": "Tipping isn't expected",
-      "voice": "No tips expected in Korean restaurants, cafés or taxis; US restaurants commonly expect them.",
-      "image": "photo-korean-cafe-etiquette.jpg",
-      "vs": {
-        "label": "THE US",
-        "text": "Tip at US restaurants",
-        "photo_query": "United States restaurant tipping",
-        "require": [
-          "restaurant",
-          "tipping"
-        ]
-      }
-    },
-    {
-      "kicker": "TIP 3",
-      "title": "Use a transit card",
-      "sub": "T-money: rides and transfers",
-      "voice": "T-money covers buses and subways, with free or cheap transfers. Single tickets cost more.",
-      "photo_query": "T-money card Seoul",
-      "require": [
-        "t-money",
-        "card"
-      ]
-    },
-    {
-      "kicker": "TIP 4",
-      "title": "Carry some cash",
-      "sub": "Markets may prefer cash",
-      "voice": "Cards work almost everywhere; markets and some small shops prefer cash. Follow for more.",
-      "photo_query": "Carry some cash Korea"
     },
     {
       "end": true,
@@ -87,8 +87,8 @@
   ],
   "thumb": {
     "home": "THE US",
-    "korea": "KOREA",
-    "line1": "4 SPENDING FIXES",
-    "line2": "for your Korea budget"
+    "korea": "SEOUL",
+    "line1": "SKIP THE TIP",
+    "line2": "Korea travel budget"
   }
 }
