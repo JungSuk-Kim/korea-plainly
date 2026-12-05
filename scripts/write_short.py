@@ -156,7 +156,7 @@ Rules:
   * no mocking of any country, Korea included; the tone is "here's what's different", friendly and useful.
   * The screen is split like our hand-made comparison Shorts: on slides with a contrast (the hook and at least two
     more), add "vs" (Korea is shown on top, the other place below): "label" = the other place in capitals, 1-2 words ("JAPAN", "TOKYO", "THE US", "HOME");
-    "text" = the home side in at most 26 characters ("Tap out at any gate"); "photo_query" = a Wikimedia Commons
+    "text" = the home side in at most 26 characters ("Tap out at any gate"); "photo_query" = a short (2-5 words) stock search, used on Pixabay and Wikimedia Commons,
     search for a photo of exactly that home-side thing ("Tokyo Metro ticket gate"), "require" = 1-2 lowercase words
     that must be in its file title. The slide's own photo is the Korean side. Leave "vs" out where there is no
     honest contrast. "thumb" (as on our hand-made thumbnails): "korea" and "home" place labels in capitals
@@ -190,7 +190,7 @@ Rules:
   Where something changes (hours, prices), say "check before you go" rather than a number.
 - Every slide's picture must show exactly what that slide's narration is about.
   * If one of the site photos below clearly shows it, set "image" to that file name.
-  * Otherwise set "photo_query" to a Wikimedia Commons search for that exact place or thing in Korea
+  * Otherwise set "photo_query" to a short (2-5 words) search for that exact place or thing in Korea
     (e.g. "Haedong Yonggungsa Temple Busan", "Gamcheon Culture Village"), and "require" to 1-3 lowercase words
     that must appear in the photo's file title (e.g. ["haedong", "yonggungsa"]).
   * For a general tip with no single place, pick the site photo that fits best, or a concrete thing

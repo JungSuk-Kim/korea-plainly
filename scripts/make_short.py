@@ -21,7 +21,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from stock_video import _shows as photo_shows, credit as clip_credit, stock_clip  # noqa: E402
+from stock_video import _shows as photo_shows, credit_for_file, stock_clip, stock_photo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = Path(__file__).resolve().parent / "fonts"
@@ -646,11 +646,11 @@ def credits(spec):
     out = []
     for s in spec["slides"]:
         for f in (s.get("file") or s.get("image"), (s.get("vs") or {}).get("file")):
-            c = by_file.get(f)
+            c = by_file.get(f) or (f and credit_for_file(f))
             if c and c not in out:
                 out.append(c)
-        for q, used in ((s.get("photo_query"), s.get("clip")), ((s.get("vs") or {}).get("photo_query"), (s.get("vs") or {}).get("clip"))):
-            c = used and clip_credit(q)
+        for used in (s.get("clip"), (s.get("vs") or {}).get("clip")):
+            c = used and credit_for_file(used)
             if c and c not in out:
                 out.append(c)
     return out
@@ -719,31 +719,42 @@ def main():
                 s["stand_in"] = bool(not ai and s["file"] == fb)
                 if ai:
                     taken.add(ai)
+                if s["stand_in"] and s.get("photo_query"):   # Commons had nothing: try a checked Pixabay photo
+                    sp = stock_photo(f'{s["photo_query"]} (in Korea)', s.get("require", ()), taken)
+                    if sp:
+                        s["file"] = str(sp.relative_to(ROOT))
+                        taken.add(s["file"])
                 if s.get("vs") and s["vs"].get("photo_query"):
                     q = s["vs"]["photo_query"]
-                    c = stock_clip(q, s["vs"].get("require", ()), clips)
+                    side = s["vs"]["label"].title()
+                    side = "a country other than Korea" if side in ("Home", "Abroad") else side
+                    scene = f"{q} (in {side}, not in Korea)"
+                    c = stock_clip(scene, s["vs"].get("require", ()), clips)
                     if c:
                         s["vs"]["clip"] = str(c.relative_to(ROOT))
                         clips.add(s["vs"]["clip"])
-                    try:
-                        f = slide_photo(s["vs"], taken)
-                        # a Commons search can return the wrong thing (a Korean rite for "midnight celebration"):
-                        # the other side's photo must really show it, outside Korea, or the text card is used
-                        side = s["vs"]["label"].title()
-                        side = "a country other than Korea" if side in ("Home", "Abroad") else side
+                    sp = stock_photo(scene, s["vs"].get("require", ()), taken)
+                    if sp:
+                        s["vs"]["file"] = str(sp.relative_to(ROOT))
+                        taken.add(s["vs"]["file"])
+                    else:
                         try:
-                            ok = photo_shows(ROOT / f, f'{q} (in {side}, NOT in Korea)')
-                        except Exception as e:  # noqa: BLE001
-                            print(f"warning: photo check failed ({e})")
-                            ok = False
-                        if ok:
-                            s["vs"]["file"] = f
-                        else:
-                            print(f"note: Commons photo for {q!r} does not show it; using a text card")
-                    except SystemExit as e:   # no free photo of the home side: a plain card says it instead
-                        print(f"warning: {e}")
+                            f = slide_photo(s["vs"], taken)
+                            # a Commons search can return the wrong thing (a Korean rite for "midnight celebration"):
+                            # the other side's photo must fit the scene, outside Korea, or the text card is used
+                            try:
+                                ok = photo_shows(ROOT / f, scene)
+                            except Exception as e:  # noqa: BLE001
+                                print(f"warning: photo check failed ({e})")
+                                ok = False
+                            if ok:
+                                s["vs"]["file"] = f
+                            else:
+                                print(f"note: Commons photo for {q!r} does not fit; using a text card")
+                        except SystemExit as e:   # no free photo of the home side: a plain card says it instead
+                            print(f"warning: {e}")
                 if s.get("photo_query") and not s.get("image"):   # the Korea side: a moving clip if one is checked
-                    c = stock_clip(s["photo_query"], s.get("require", ()), clips)
+                    c = stock_clip(f'{s["photo_query"]} (in Korea)', s.get("require", ()), clips)
                     if c:
                         s["clip"] = str(c.relative_to(ROOT))
                         clips.add(s["clip"])

@@ -20,7 +20,6 @@ ROOT = Path(__file__).resolve().parent.parent
 CLIPS = ROOT / "_shorts" / "clips"
 LOG = ROOT / "content" / "shorts" / "clips.json"
 MODEL = os.environ.get("OPENAI_MODEL", "gpt-6-luna").strip()
-PEOPLE = re.compile(r"(?i)\b(woman|man|girl|boy|people|person|portrait|model|selfie|couple|face)\b")
 
 
 def _log():
@@ -32,70 +31,124 @@ def _frame(path, out):
                     "-vf", "scale=512:-1", "-q:v", "5", str(out)], check=True)
 
 
-def _shows(jpg, query):
-    """Ask the model whether this frame really shows the query (place and thing). No key: no check, no clip."""
+COUNTRY = re.compile(r"(?i)\b(united states|the us|usa|american|south korea|korean|korea|japanese|japan|taiwanese|taiwan)\b")
+
+
+def queries(query, require=()):
+    """Stock sites match short searches: the full one, then 2-4 key words, then the required words."""
+    query = re.sub(r"\(.*?\)", " ", query).strip()   # "(in the US)" is for the check, not the search
+    out = [query]
+    short = " ".join(COUNTRY.sub(" ", query).split()[:4])
+    if short and short.lower() != query.lower():
+        out.append(short)
+    if require:
+        out.append(" ".join(require))
+    seen = []
+    for q in out:
+        if q.lower() not in [x.lower() for x in seen]:
+            seen.append(q)
+    return seen
+
+
+def _shows(jpg, query, place=None):
+    """Ask the model whether this picture fits the scene. A generic scene (a tip on a table, a transit card) need
+    not prove its country, but must not plainly show another one; a named place must really be that place."""
     if not os.environ.get("OPENAI_API_KEY"):
         return False
     from openai import OpenAI
     b64 = base64.b64encode(Path(jpg).read_bytes()).decode()
+    rule = (f"It must really be {place}." if place else
+            "It is fine if the country cannot be proven from the picture, but answer NO if it clearly shows a "
+            "different country from the one named (for example Korean signs for a scene in the US).")
     r = OpenAI(api_key=os.environ["OPENAI_API_KEY"]).responses.create(model=MODEL, input=[{"role": "user", "content": [
-        {"type": "input_text", "text": f"Does this picture clearly show: {query}? It must be that country or city "
-                                       "(signs, script, style), not somewhere else, and no person's face may be the "
-                                       "main subject. Answer only YES or NO."},
+        {"type": "input_text", "text": f"Would this picture work in a travel video as: {query}? {rule} Answer NO if "
+                                       "it shows something else, or if a close-up of a person's face is the main "
+                                       "subject. Answer only YES or NO."},
         {"type": "input_image", "image_url": f"data:image/jpeg;base64,{b64}"}]}])
     return r.output_text.strip().upper().startswith("YES")
 
 
-def stock_clip(query, require=(), taken=()):
-    """Local path of a checked Pixabay clip for `query`, or None."""
+def _search(kind, key, q):
+    url = "https://pixabay.com/api/videos/" if kind == "video" else "https://pixabay.com/api/"
+    params = {"key": key, "q": q[:100], "per_page": 15, "safesearch": "true"}
+    if kind == "photo":
+        params["image_type"] = "photo"
+    r = requests.get(url, timeout=30, params=params)
+    r.raise_for_status()
+    return r.json().get("hits", [])
+
+
+def _find(kind, query, require=(), taken=(), place=None):
+    """A checked Pixabay video or photo for `query` (several searches, up to 6 candidates shown to the model)."""
     log = _log()
-    if query in log:
-        p = ROOT / log[query]["file"]
-        return p if p.exists() and log[query]["file"] not in taken else None
+    lk = query if kind == "video" else "photo:" + query
+    if lk in log:
+        p = ROOT / log[lk]["file"]
+        return p if p.exists() and log[lk]["file"] not in taken else None
     key = os.environ.get("PIXABAY_API_KEY", "").strip()
     if not key:
         return None
-    try:
-        r = requests.get("https://pixabay.com/api/videos/", timeout=30,
-                         params={"key": key, "q": query[:100], "per_page": 12, "safesearch": "true"})
-        r.raise_for_status()
-        hits = r.json().get("hits", [])
-    except Exception as e:  # noqa: BLE001 - stock is a nice extra; never sink a video over it
-        print(f"warning: Pixabay search failed for {query!r}: {e}")
-        return None
     CLIPS.mkdir(parents=True, exist_ok=True)
-    tried = 0
-    for h in hits:
-        tags = h.get("tags", "").lower()
-        if require and not any(w in tags or w in h.get("pageURL", "").lower() for w in require):
-            continue
-        if PEOPLE.search(tags) or not 4 <= h.get("duration", 0) <= 60:
-            continue
-        v = h.get("videos", {})
-        src = (v.get("medium") or v.get("small") or {}).get("url")
-        if not src:
-            continue
-        tried += 1
-        if tried > 4:
-            break
-        path = CLIPS / f"pixabay-{h['id']}.mp4"
-        if str(path.relative_to(ROOT)) in taken:
-            continue
+    tried, found, seen = 0, 0, set()
+    for q in queries(query, require):
         try:
-            path.write_bytes(requests.get(src, timeout=120).content)
-            jpg = path.with_suffix(".jpg")
-            _frame(path, jpg)
-            ok = _shows(jpg, query)
-        except Exception as e:  # noqa: BLE001
-            print(f"warning: clip {h['id']} unusable: {e}")
-            ok = False
-        if ok:
-            log[query] = {"file": str(path.relative_to(ROOT)), "source": h.get("pageURL", ""),
-                          "credit": f"Video: {h.get('user', 'Pixabay user')} on Pixabay"}
-            LOG.write_text(json.dumps(log, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-            return path
-        path.unlink(missing_ok=True)
-    print(f"note: no checked Pixabay clip for {query!r} ({len(hits)} found, {tried} shown to the model)")
+            hits = _search(kind, key, q)
+        except Exception as e:  # noqa: BLE001 - stock is a nice extra; never sink a video over it
+            print(f"warning: Pixabay {kind} search failed for {q!r}: {e}")
+            continue
+        found += len(hits)
+        for h in hits:
+            if h["id"] in seen or tried >= 6:
+                continue
+            seen.add(h["id"])
+            if kind == "video":
+                if not 4 <= h.get("duration", 0) <= 60:
+                    continue
+                v = h.get("videos", {})
+                src = (v.get("medium") or v.get("small") or {}).get("url")
+                path = CLIPS / f"pixabay-{h['id']}.mp4"
+            else:
+                src = h.get("largeImageURL") or h.get("webformatURL")
+                path = ROOT / "_shorts" / "photos" / f"pixabay-{h['id']}.jpg"
+            if not src or str(path.relative_to(ROOT)) in taken:
+                continue
+            tried += 1
+            try:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(requests.get(src, timeout=120).content)
+                jpg = path.with_suffix(".check.jpg")
+                if kind == "video":
+                    _frame(path, jpg)
+                else:
+                    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(path), "-vf", "scale=512:-1",
+                                    "-q:v", "5", str(jpg)], check=True)
+                ok = _shows(jpg, query, place)
+                jpg.unlink(missing_ok=True)
+            except Exception as e:  # noqa: BLE001
+                print(f"warning: Pixabay {kind} {h['id']} unusable: {e}")
+                ok = False
+            if ok:
+                log[lk] = {"file": str(path.relative_to(ROOT)), "source": h.get("pageURL", ""),
+                           "credit": f"{'Video' if kind == 'video' else 'Photo'}: {h.get('user', 'Pixabay user')} on Pixabay"}
+                LOG.write_text(json.dumps(log, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                return path
+            path.unlink(missing_ok=True)
+    print(f"note: no checked Pixabay {kind} for {query!r} ({found} found, {tried} shown to the model)")
+    return None
+
+
+def stock_clip(query, require=(), taken=(), place=None):
+    return _find("video", query, require, taken, place)
+
+
+def stock_photo(query, require=(), taken=(), place=None):
+    return _find("photo", query, require, taken, place)
+
+
+def credit_for_file(f):
+    for e in _log().values():
+        if e.get("file") == f:
+            return f'{e["credit"]} ({e["source"]})'
     return None
 
 
