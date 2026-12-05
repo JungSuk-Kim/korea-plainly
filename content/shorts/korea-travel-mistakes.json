@@ -1,82 +1,71 @@
 {
   "article": "korea-travel-mistakes",
   "fallback": "photo-korea-travel-mistakes.jpg",
-  "title": "Korea Travel Budget: Skip Tips, Keep More for Meals",
-  "summary": "See how everyday spending works differently in Korea. Learn when to skip tipping, use a transit card, carry cash, and pay at the counter.",
-  "hashtags": "#Korea #KoreaTravel #Seoul #TravelBudget #FirstTimeInKorea",
+  "title": "Korea Tipping: 4 Money Mistakes to Skip",
+  "summary": "Learn how tipping, restaurant payments and cash work in Korea. These simple fixes help first-time visitors avoid awkward moments and keep their trip budget on track.",
+  "hashtags": "#Korea #KoreaTravel #KoreaTips #TravelBudget #FirstTimeInKorea",
   "music": "Daily Beetle",
   "format": "budget",
   "partner": "the US",
   "slides": [
     {
       "kicker": "KOREA VS US",
-      "title": "Skip The Tip",
-      "sub": "Keep that money for food",
-      "voice": "Korea travel budget: skip tipping; save that money for food.",
-      "image": "photo-own-shared-table.jpg",
+      "title": "4 Money Mistakes to Skip",
+      "sub": "Keep more of your travel budget",
+      "voice": "Korea tipping: don't tip like home; save your cash.",
+      "image": "photo-korean-dining-etiquette.jpg",
       "vs": {
         "label": "THE US",
-        "text": "Restaurant tips are expected",
+        "text": "Restaurant tips are common",
         "photo_query": "US restaurant tipping",
         "require": [
-          "restaurant",
-          "tipping"
+          "restaurant"
         ]
       }
     },
     {
       "kicker": "TIP 1",
-      "title": "Tips Aren’t Expected",
-      "sub": "Restaurants, cafés, and taxis",
-      "voice": "Korea doesn’t expect restaurant tips; US restaurant tipping is standard.",
-      "image": "photo-korean-dining-etiquette.jpg",
+      "title": "No Tip Needed",
+      "sub": "Restaurants, cafes and taxis",
+      "voice": "No tips are expected in Korean restaurants, cafes or taxis. Say thank you instead.",
+      "image": "photo-own-cafe-latte.jpg",
       "vs": {
         "label": "THE US",
-        "text": "Tipping is standard",
-        "photo_query": "US restaurant tip",
+        "text": "Restaurant tips are common",
+        "photo_query": "US restaurant tipping",
         "require": [
-          "restaurant",
-          "tip"
+          "restaurant"
         ]
       }
     },
     {
       "kicker": "TIP 2",
-      "title": "Use A Transit Card",
-      "sub": "T-money: buses, subways, transfers",
-      "voice": "T-money works on buses and subways, with free or cheap transfers. Single tickets cost more.",
-      "photo_query": "T-money transit card Korea",
-      "require": [
-        "t-money",
-        "card"
-      ]
+      "title": "Pay on Your Way Out",
+      "sub": "Most restaurants: pay at the counter",
+      "voice": "In most Korean restaurants, pay at the counter on your way out.",
+      "image": "photo-korean-restaurant-words.jpg",
+      "vs": {
+        "label": "THE US",
+        "text": "Pay at your table",
+        "photo_query": "US restaurant table service",
+        "require": [
+          "restaurant"
+        ]
+      }
     },
     {
       "kicker": "TIP 3",
-      "title": "Carry Small Cash",
-      "sub": "Markets and street stalls may prefer it",
-      "voice": "Cards work almost everywhere; markets and street stalls may prefer cash. Carry small notes.",
-      "photo_query": "Carry Small Cash Korea"
+      "title": "Carry a Little Cash",
+      "sub": "Small notes for markets and street food",
+      "voice": "Cards work almost everywhere; keep small notes for markets and street-food stalls.",
+      "image": "photo-korea-travel-budget.jpg"
     },
     {
       "kicker": "TIP 4",
-      "title": "Pay On Your Way Out",
-      "sub": "Korean restaurants: pay at the counter",
-      "voice": "Korea: pay at the counter. US: ask for the check. Follow for more Korea tips.",
-      "photo_query": "Korean restaurant payment counter",
-      "require": [
-        "restaurant",
-        "counter"
-      ],
-      "vs": {
-        "label": "THE US",
-        "text": "Ask for the check",
-        "photo_query": "US restaurant check",
-        "require": [
-          "restaurant",
-          "check"
-        ]
-      }
+      "title": "Keep Your Passport Handy",
+      "sub": "Tax Free sign + actual passport",
+      "voice": "For eligible purchases, check for a Tax Free sign; carry your actual passport.",
+      "image": "photo-korea-tax-refund-guide.jpg"
     },
     {
       "end": true,
@@ -87,8 +76,8 @@
   ],
   "thumb": {
     "home": "THE US",
-    "korea": "SEOUL",
-    "line1": "SKIP THE TIP",
-    "line2": "Korea travel budget"
+    "korea": "KOREA",
+    "line1": "4 MONEY MISTAKES",
+    "line2": "on your Korea trip"
   }
 }
