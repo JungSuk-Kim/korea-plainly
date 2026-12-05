@@ -1,82 +1,67 @@
 {
   "article": "korea-travel-mistakes",
   "fallback": "photo-korea-travel-mistakes.jpg",
-  "title": "Korea Travel Mistakes: 3 Habits to Switch",
-  "summary": "Three familiar habits can cost you time or cause awkward moments in Korea. Learn what to do instead with maps, cash, and tipping.",
-  "hashtags": "#Korea #KoreaTravel #VisitKorea #SeoulTravel #TravelTips",
-  "music": "Wallpaper",
-  "format": "mistakes",
-  "partner": "Taiwan",
+  "title": "Korea Travel Budget: 1 Money-Saving Fixes",
+  "summary": "Keep more of your travel budget in Korea with a transit-card fix and two useful differences at restaurants. Learn when to tap, where to pay, and why you can skip the tip.",
+  "hashtags": "#Korea #KoreaTravel #BudgetTravel #TravelTips #FirstTimeKorea",
+  "music": "Daily Beetle",
+  "format": "budget",
+  "partner": "the US",
   "slides": [
     {
-      "kicker": "KOREA VS HOME",
-      "title": "3 Habits to Switch",
-      "sub": "Three quick fixes for first-timers",
-      "voice": "Korea travel mistakes: switch three habits, save time.",
-      "image": "photo-korea-travel-mistakes.jpg",
-      "vs": {
-        "label": "HOME",
-        "text": "Rely on your usual routine",
-        "photo_query": "Google Maps navigation on smartphone",
-        "require": [
-          "google",
-          "maps"
-        ]
-      }
+      "kicker": "KOREA",
+      "title": "MISS ONE TAP",
+      "sub": "Tap off to keep your transfer discount",
+      "voice": "Korea travel budget: miss one bus tap, lose transfer discount.",
+      "photo_query": "Seoul city bus T-money card reader",
+      "require": [
+        "bus",
+        "card"
+      ]
     },
     {
-      "kicker": "TIP 1",
-      "title": "Use A Korean Map App",
-      "sub": "Naver Map or KakaoMap; save your hotel",
-      "voice": "At home, use your usual map. In Korea, install Naver Map or KakaoMap and save your hotel.",
-      "photo_query": "Naver Map app in South Korea",
+      "kicker": "FIX 1",
+      "title": "TAP ON, TAP OFF",
+      "sub": "T-money can mean free or cheaper transfers",
+      "voice": "Tap on and off. T-money can give you free or cheap transfers within the time limit.",
+      "photo_query": "T-money card South Korea",
       "require": [
-        "naver",
-        "map"
-      ],
-      "vs": {
-        "label": "HOME",
-        "text": "Use your usual map app",
-        "photo_query": "Google Maps navigation on smartphone",
-        "require": [
-          "google",
-          "maps"
-        ]
-      }
+        "t-money"
+      ]
     },
     {
-      "kicker": "TIP 2",
-      "title": "Carry A Little Cash",
-      "sub": "Small notes for markets and street food",
-      "voice": "Cards work almost everywhere, but markets and street-food stalls may prefer cash. Carry small notes.",
-      "photo_query": "Cash payment at a Korean street food market",
+      "kicker": "KOREA VS US",
+      "title": "PAY AT THE COUNTER",
+      "sub": "In Korea, pay on your way out",
+      "voice": "In Korea, pay at the counter on your way out. In a US sit-down restaurant, the check usually comes to you.",
+      "photo_query": "Korean restaurant payment counter",
       "require": [
-        "market",
-        "cash"
+        "restaurant",
+        "counter"
       ],
       "vs": {
         "label": "THE US",
-        "text": "Expect to pay by card",
-        "photo_query": "United States credit card payment terminal",
+        "text": "Check usually comes to you",
+        "photo_query": "American restaurant check brought to table",
         "require": [
-          "credit",
-          "card"
+          "restaurant",
+          "check"
         ]
       }
     },
     {
-      "kicker": "TIP 3",
-      "title": "Skip The Tip",
-      "sub": "A simple thank-you is enough",
-      "voice": "Unlike the US, tipping isn't expected in Korean restaurants, cafés, or taxis. Just say gamsahamnida.",
+      "kicker": "KOREA VS US",
+      "title": "SKIP THE TIP",
+      "sub": "A simple “gamsahamnida” is enough",
+      "voice": "Korea doesn’t expect tips at restaurants, cafés, or taxis. Unlike the US, you can keep that cash.",
       "image": "photo-korean-dining-etiquette.jpg",
       "vs": {
         "label": "THE US",
-        "text": "Restaurant tips are customary",
-        "photo_query": "United States restaurant tipping",
+        "text": "Tipping is expected",
+        "photo_query": "United States restaurant tipping server",
         "require": [
           "restaurant",
-          "tip"
+          "tipping"
         ]
       }
     },
@@ -88,9 +73,9 @@
     }
   ],
   "thumb": {
-    "home": "HOME",
+    "home": "USA",
     "korea": "KOREA",
-    "line1": "3 MISTAKES",
-    "line2": "to fix before Korea"
+    "line1": "1 MONEY FIXES",
+    "line2": "on buses and at meals"
   }
 }
