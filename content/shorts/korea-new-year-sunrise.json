@@ -1,81 +1,83 @@
 {
   "article": "korea-new-year-sunrise",
   "fallback": "photo-own-island-sunset.jpg",
-  "title": "Korea New Year Sunrise: 4 Steps to Get It Right",
-  "summary": "Watching Korea’s first sunrise is easier with a little planning. Follow these four steps, from booking your trip to trying tteokguk.",
-  "hashtags": "#Korea #KoreaTravel #NewYearSunrise #WinterTravel #TravelTips",
-  "music": "Easy Lemon",
-  "format": "steps",
-  "partner": "Japan",
+  "title": "Korea New Year Sunrise: 3 Ways to Get It Right",
+  "summary": "Watching Korea’s first sunrise is a memorable New Year tradition. Learn when to arrive, how to prepare, and what to eat afterward.",
+  "hashtags": "#Korea #KoreaTravel #NewYearSunrise #KoreaWinter #TravelTips",
+  "music": "Wallpaper",
+  "format": "mistakes",
+  "partner": "Taiwan",
   "slides": [
     {
       "kicker": "NEW YEAR",
-      "title": "4 Steps to Sunrise",
-      "sub": "From booking to tteokguk",
-      "voice": "Korea New Year sunrise: four steps, from booking to tteokguk.",
-      "photo_query": "Jeongdongjin New Year sunrise Korea",
+      "title": "3 DAWN FIXES",
+      "sub": "Trade midnight plans for dawn",
+      "voice": "Korea New Year sunrise: swap midnight plans for dawn.",
+      "photo_query": "Korea New Year sunrise celebration beach",
+      "require": [
+        "sunrise"
+      ],
+      "vs": {
+        "label": "HOME",
+        "text": "Celebrate at midnight",
+        "photo_query": "New Year's Eve midnight countdown",
+        "require": [
+          "countdown"
+        ]
+      }
+    },
+    {
+      "kicker": "TIP 1",
+      "title": "Arrive Before Sunrise",
+      "sub": "Get there 30–45 minutes early",
+      "voice": "At home, arrive at sunrise. Here, arrive thirty to forty-five minutes early; dawn glows first.",
+      "photo_query": "Jeongdongjin sunrise Korea",
       "require": [
         "jeongdongjin"
       ],
       "vs": {
-        "label": "JAPAN",
-        "text": "Hatsuhinode: first sunrise",
-        "photo_query": "Japan hatsuhinode first sunrise",
+        "label": "HOME",
+        "text": "Arrive at sunrise",
+        "photo_query": "sunrise beach arrival",
         "require": [
           "sunrise"
         ]
       }
     },
     {
-      "kicker": "STEP 1",
-      "title": "Book Early",
-      "sub": "Trains and beach hotels sell out weeks ahead",
-      "voice": "Book east-coast trains early; seats and beach hotels can sell out weeks ahead.",
+      "kicker": "TIP 2",
+      "title": "Book Ahead",
+      "sub": "Reserve trains and beach hotels early",
+      "voice": "Book trains and beach hotels early; they sell out weeks ahead. Stay nearby.",
       "image": "photo-ktx-train-guide.jpg"
     },
     {
-      "kicker": "STEP 2",
-      "title": "Dress for the Wait",
-      "sub": "Warm layers and hand warmers",
-      "voice": "Pack a warm coat, hat, gloves, thermal layers, and hand warmers; you’ll stand in sea wind.",
-      "image": "photo-korea-in-january.jpg",
-      "ai_image": "A simple flat-lay illustration of a warm winter coat, hat, gloves, thermal layers, and hand warmers, with no text or people."
-    },
-    {
-      "kicker": "STEP 3",
-      "title": "Get There Before Dawn",
-      "sub": "Arrive 30–45 minutes before sunrise",
-      "voice": "At Jeongdongjin, the station is beside the beach. Arrive thirty to forty-five minutes early.",
-      "photo_query": "Jeongdongjin station beach sunrise Korea",
+      "kicker": "TIP 3",
+      "title": "Layer Up",
+      "sub": "Hat, gloves, thermals, hand warmers",
+      "voice": "A quick outing at home may need one coat. Here, standing still means a hat, gloves, thermals, and hand warmers.",
+      "photo_query": "Korea winter gloves thermal layers",
       "require": [
-        "jeongdongjin"
+        "gloves"
       ],
       "vs": {
-        "label": "JAPAN",
-        "text": "New Year shrine visits",
-        "photo_query": "Meiji Jingu hatsumode visitors",
+        "label": "HOME",
+        "text": "Just a coat for a quick trip",
+        "photo_query": "person wearing winter coat",
         "require": [
-          "meiji"
+          "coat"
         ]
       }
     },
     {
-      "kicker": "STEP 4",
-      "title": "Eat Tteokguk After",
-      "sub": "Korea’s New Year rice-cake soup",
-      "voice": "After sunrise, try tteokguk, Korea’s New Year rice-cake soup. Japan has ozoni. Follow for more.",
+      "kicker": "AFTER DAWN",
+      "title": "Try Tteokguk",
+      "sub": "Rice-cake soup for New Year's Day",
+      "voice": "After sunrise, try tteokguk, rice-cake soup eaten on New Year's Day.",
       "photo_query": "Korean tteokguk rice cake soup",
       "require": [
         "tteokguk"
-      ],
-      "vs": {
-        "label": "JAPAN",
-        "text": "Ozoni, New Year's soup",
-        "photo_query": "Japanese ozoni soup",
-        "require": [
-          "ozoni"
-        ]
-      }
+      ]
     },
     {
       "end": true,
@@ -85,9 +87,9 @@
     }
   ],
   "thumb": {
-    "home": "JAPAN",
-    "korea": "SEOUL",
-    "line1": "4 SUNRISE STEPS",
-    "line2": "for New Year in Korea"
+    "home": "HOME",
+    "korea": "KOREA",
+    "line1": "3 DAWN FIXES",
+    "line2": "for Korea's New Year"
   }
 }
