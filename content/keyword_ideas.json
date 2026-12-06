@@ -1,15 +1,8 @@
 {
- "updated": "2026-11-29T12:11+09:00",
- "seeds": 82,
- "suggestions": 653,
+ "updated": "2026-12-06T12:25+09:00",
+ "seeds": 79,
+ "suggestions": 622,
  "gaps": [
-  {
-   "query": "korean bbq portland",
-   "seeds": [
-    "korean bbq"
-   ],
-   "score": 10
-  },
   {
    "query": "seoraksan national park",
    "seeds": [
@@ -25,9 +18,16 @@
    "score": 9
   },
   {
-   "query": "korean bbq seattle",
+   "query": "korea shopping online",
    "seeds": [
-    "korean bbq"
+    "korea shopping"
+   ],
+   "score": 9
+  },
+  {
+   "query": "myeongdong kyoja",
+   "seeds": [
+    "myeongdong"
    ],
    "score": 9
   },
@@ -81,27 +81,6 @@
    "score": 8
   },
   {
-   "query": "k-eta us citizen",
-   "seeds": [
-    "k-eta"
-   ],
-   "score": 8
-  },
-  {
-   "query": "korea shopping online",
-   "seeds": [
-    "korea shopping"
-   ],
-   "score": 8
-  },
-  {
-   "query": "myeongdong kyoja",
-   "seeds": [
-    "myeongdong"
-   ],
-   "score": 8
-  },
-  {
    "query": "korean skincare shopping website",
    "seeds": [
     "korean skincare shopping"
@@ -116,23 +95,9 @@
    "score": 8
   },
   {
-   "query": "busan in november temperature",
+   "query": "seoul travel packages",
    "seeds": [
-    "busan in november"
-   ],
-   "score": 8
-  },
-  {
-   "query": "korea autumn leaves forecast 2026",
-   "seeds": [
-    "korea autumn"
-   ],
-   "score": 8
-  },
-  {
-   "query": "first time in korea where to stay",
-   "seeds": [
-    "first time in korea"
+    "seoul travel"
    ],
    "score": 7
   },
@@ -144,30 +109,16 @@
    "score": 7
   },
   {
-   "query": "seoul food dc",
-   "seeds": [
-    "seoul food"
-   ],
-   "score": 7
-  },
-  {
-   "query": "jeonju hanok village photos",
-   "seeds": [
-    "jeonju hanok village"
-   ],
-   "score": 7
-  },
-  {
-   "query": "seoul subway system",
-   "seeds": [
-    "seoul subway"
-   ],
-   "score": 7
-  },
-  {
    "query": "t money card apple wallet",
    "seeds": [
     "t money card"
+   ],
+   "score": 7
+  },
+  {
+   "query": "ktx train speed",
+   "seeds": [
+    "ktx train"
    ],
    "score": 7
   },
@@ -200,9 +151,23 @@
    "score": 7
   },
   {
+   "query": "korean bbq and hot pot",
+   "seeds": [
+    "korean bbq"
+   ],
+   "score": 7
+  },
+  {
    "query": "halal korean fried chicken",
    "seeds": [
     "halal korea"
+   ],
+   "score": 7
+  },
+  {
+   "query": "k-eta us citizen",
+   "seeds": [
+    "k-eta"
    ],
    "score": 7
   },
@@ -214,23 +179,16 @@
    "score": 7
   },
   {
-   "query": "jjimjilbang seattle",
+   "query": "seoul in march temperature",
    "seeds": [
-    "jjimjilbang"
+    "seoul in march"
    ],
    "score": 7
   },
   {
-   "query": "jeju in november temperature",
+   "query": "seoul food dc",
    "seeds": [
-    "jeju in november"
-   ],
-   "score": 7
-  },
-  {
-   "query": "seoul travel packages",
-   "seeds": [
-    "seoul travel"
+    "seoul food"
    ],
    "score": 6
   },
@@ -256,16 +214,16 @@
    "score": 6
   },
   {
-   "query": "t money card designs",
+   "query": "seoul subway system",
    "seeds": [
-    "t money card"
+    "seoul subway"
    ],
    "score": 6
   },
   {
-   "query": "ktx train speed",
+   "query": "t money card app",
    "seeds": [
-    "ktx train"
+    "t money card"
    ],
    "score": 6
   },
@@ -298,9 +256,9 @@
    "score": 6
   },
   {
-   "query": "korean street food tampa",
+   "query": "korean bbq las vegas",
    "seeds": [
-    "korean street food"
+    "korean bbq"
    ],
    "score": 6
   },
@@ -315,6 +273,13 @@
    "query": "hongdae dakgalbi",
    "seeds": [
     "hongdae"
+   ],
+   "score": 6
+  },
+  {
+   "query": "gangnam spa",
+   "seeds": [
+    "gangnam"
    ],
    "score": 6
   },
@@ -340,13 +305,6 @@
    "score": 6
   },
   {
-   "query": "hanbok rental san francisco",
-   "seeds": [
-    "hanbok rental"
-   ],
-   "score": 6
-  },
-  {
    "query": "seoraksan cable car",
    "seeds": [
     "seoraksan"
@@ -361,21 +319,21 @@
    "score": 6
   },
   {
-   "query": "korea in november what to wear",
+   "query": "seoul in february temperature",
    "seeds": [
-    "korea in november"
+    "seoul in february"
    ],
    "score": 6
   },
   {
-   "query": "seoul in november temperature",
+   "query": "jeju in march april",
    "seeds": [
-    "seoul in november"
+    "jeju in march"
    ],
    "score": 6
   },
   {
-   "query": "korea winter fashion",
+   "query": "korea winter outfit",
    "seeds": [
     "korea winter"
    ],
@@ -392,13 +350,6 @@
    "query": "korea travel packages",
    "seeds": [
     "korea travel"
-   ],
-   "score": 5
-  },
-  {
-   "query": "first time in korea itinerary",
-   "seeds": [
-    "first time in korea"
    ],
    "score": 5
   },
@@ -424,16 +375,16 @@
    "score": 5
   },
   {
-   "query": "t money card korea app",
+   "query": "jeonju hanok village weather",
    "seeds": [
-    "t money card"
+    "jeonju hanok village"
    ],
    "score": 5
   },
   {
-   "query": "ktx train map",
+   "query": "t money card designs",
    "seeds": [
-    "ktx train"
+    "t money card"
    ],
    "score": 5
   },
@@ -445,9 +396,9 @@
    "score": 5
   },
   {
-   "query": "korean bbq and hot pot",
+   "query": "korean street food tampa",
    "seeds": [
-    "korean bbq"
+    "korean street food"
    ],
    "score": 5
   },
@@ -466,13 +417,6 @@
    "score": 5
   },
   {
-   "query": "gangnam station korean bbq",
-   "seeds": [
-    "gangnam"
-   ],
-   "score": 5
-  },
-  {
    "query": "korean beauty shopping seoul olive young",
    "seeds": [
     "korean skincare shopping"
@@ -480,9 +424,16 @@
    "score": 5
   },
   {
-   "query": "seoraksan national park from seoul",
+   "query": "dmz tournament",
    "seeds": [
-    "seoraksan"
+    "dmz tour"
+   ],
+   "score": 5
+  },
+  {
+   "query": "nami island weather",
+   "seeds": [
+    "nami island"
    ],
    "score": 5
   },
@@ -490,13 +441,6 @@
    "query": "essential korean phrases for travelers",
    "seeds": [
     "korean phrases for travelers"
-   ],
-   "score": 5
-  },
-  {
-   "query": "jeju in november itinerary",
-   "seeds": [
-    "jeju in november"
    ],
    "score": 5
   },
@@ -515,23 +459,16 @@
    "score": 5
   },
   {
-   "query": "seoul in january temperature",
+   "query": "busan temperature in march",
    "seeds": [
-    "seoul in january"
+    "busan in march"
    ],
    "score": 5
   },
   {
-   "query": "seoul in february temperature",
+   "query": "korea winter fashion",
    "seeds": [
-    "seoul in february"
-   ],
-   "score": 5
-  },
-  {
-   "query": "seoul autumn leaves",
-   "seeds": [
-    "seoul autumn"
+    "korea winter"
    ],
    "score": 5
   },
@@ -550,33 +487,84 @@
    "score": 4
   },
   {
-   "query": "jeju island population",
+   "query": "jeju island korean bbq and sushi",
    "seeds": [
     "jeju island"
    ],
    "score": 4
   },
   {
-   "query": "jeonju hanok village weather",
+   "query": "jeonju hanok village tickets",
    "seeds": [
     "jeonju hanok village"
+   ],
+   "score": 4
+  },
+  {
+   "query": "korea transportation safety authority",
+   "seeds": [
+    "korea transport"
+   ],
+   "score": 4
+  },
+  {
+   "query": "t money card korea app",
+   "seeds": [
+    "t money card"
+   ],
+   "score": 4
+  },
+  {
+   "query": "korea esim data only",
+   "seeds": [
+    "korea esim"
+   ],
+   "score": 4
+  },
+  {
+   "query": "wowpass vs tmoney card",
+   "seeds": [
+    "wowpass"
+   ],
+   "score": 4
+  },
+  {
+   "query": "tax refund korea skin treatment",
+   "seeds": [
+    "tax refund korea"
+   ],
+   "score": 4
+  },
+  {
+   "query": "korean food to try singapore",
+   "seeds": [
+    "korean food to try"
+   ],
+   "score": 4
+  },
+  {
+   "query": "korean street food names",
+   "seeds": [
+    "korean street food"
+   ],
+   "score": 4
+  },
+  {
+   "query": "k-eta official website",
+   "seeds": [
+    "k-eta"
+   ],
+   "score": 4
+  },
+  {
+   "query": "korea entry requirements for canadians",
+   "seeds": [
+    "korea entry requirements"
    ],
    "score": 4
   }
  ],
  "retitle": [
-  {
-   "query": "first time in korean",
-   "seeds": [
-    "first time in korea"
-   ],
-   "score": 10,
-   "pages": [
-    "seoul-vs-busan.html",
-    "best-time-to-visit-korea.html",
-    "korea-new-year-sunrise.html"
-   ]
-  },
   {
    "query": "korea budget airline",
    "seeds": [
@@ -585,40 +573,6 @@
    "score": 10,
    "pages": [
     "korea-domestic-flights-budget-airlines.html"
-   ]
-  },
-  {
-   "query": "seoul autumn festa 2026",
-   "seeds": [
-    "seoul autumn"
-   ],
-   "score": 10,
-   "pages": [
-    "christmas-new-year-seoul.html"
-   ]
-  },
-  {
-   "query": "korea travel autumn",
-   "seeds": [
-    "korea autumn travel"
-   ],
-   "score": 10,
-   "pages": [
-    "korea-travel-mistakes.html",
-    "korea-autumn-foliage-2026.html",
-    "korea-travel-budget.html"
-   ]
-  },
-  {
-   "query": "seoul winter festival",
-   "seeds": [
-    "seoul winter"
-   ],
-   "score": 10,
-   "pages": [
-    "christmas-new-year-seoul.html",
-    "day-trips-from-seoul.html",
-    "korea-winter-travel-guide.html"
    ]
   },
   {
@@ -634,6 +588,17 @@
    ]
   },
   {
+   "query": "incheon airport to seoul station",
+   "seeds": [
+    "incheon airport to seoul"
+   ],
+   "score": 9,
+   "pages": [
+    "incheon-airport-to-seoul.html",
+    "arriving-in-korea-checklist.html"
+   ]
+  },
+  {
    "query": "kakao taxi",
    "seeds": [
     "kakao t"
@@ -641,8 +606,8 @@
    "score": 9,
    "pages": [
     "naver-map-vs-google-maps-korea.html",
-    "kakaotalk-korea-guide.html",
-    "incheon-airport-to-seoul.html"
+    "incheon-airport-to-seoul.html",
+    "kakaotalk-korea-guide.html"
    ]
   },
   {
@@ -666,57 +631,61 @@
    ]
   },
   {
-   "query": "korea shopping district",
+   "query": "seoul in march weather",
    "seeds": [
-    "korea shopping"
+    "seoul in march"
    ],
    "score": 9,
    "pages": [
-    "seoul-shopping-districts.html"
+    "korea-in-february.html",
+    "korea-in-october.html",
+    "korea-winter-travel-guide.html"
    ]
   },
   {
-   "query": "gangnam korean bbq",
+   "query": "jeju in march weather",
    "seeds": [
-    "gangnam"
+    "jeju in march"
    ],
    "score": 9,
    "pages": [
-    "vegetarian-food-korea.html"
+    "jeju-in-winter.html",
+    "korea-in-october.html",
+    "korea-in-march.html"
    ]
   },
   {
-   "query": "korea autumn festival",
+   "query": "busan in march weather",
    "seeds": [
-    "korea autumn"
+    "busan in march"
    ],
    "score": 9,
    "pages": [
-    "day-trips-from-seoul.html",
-    "best-time-to-visit-korea.html",
-    "korea-winter-festivals.html"
+    "korea-in-october.html",
+    "korea-in-march.html"
    ]
   },
   {
-   "query": "seoul autumn festa",
+   "query": "seoul winter temperature",
    "seeds": [
-    "seoul autumn"
+    "seoul winter"
    ],
    "score": 9,
    "pages": [
-    "christmas-new-year-seoul.html"
+    "seoul-ice-skating-rinks.html",
+    "korea-winter-travel-guide.html"
    ]
   },
   {
-   "query": "korea autumn trip",
+   "query": "korea trip flight",
    "seeds": [
-    "korea autumn travel"
+    "korea trip"
    ],
-   "score": 9,
+   "score": 8,
    "pages": [
+    "korea-travel-budget.html",
     "korea-trip-cost-calculator.html",
-    "korea-autumn-foliage-2026.html",
-    "korea-travel-budget.html"
+    "korean-public-holidays.html"
    ]
   },
   {
@@ -736,8 +705,9 @@
    ],
    "score": 8,
    "pages": [
+    "seoul-vs-busan.html",
     "seoul-neighborhoods-guide.html",
-    "seoul-vs-busan.html"
+    "seoul-shopping-districts.html"
    ]
   },
   {
@@ -753,16 +723,6 @@
    ]
   },
   {
-   "query": "jeonju hanok village map",
-   "seeds": [
-    "jeonju hanok village"
-   ],
-   "score": 8,
-   "pages": [
-    "jeonju-hanok-village-from-seoul.html"
-   ]
-  },
-  {
    "query": "korea transportation card for tourist",
    "seeds": [
     "korea transport"
@@ -773,15 +733,25 @@
    ]
   },
   {
-   "query": "cash in korea or card",
+   "query": "incheon airport to seoul train",
    "seeds": [
-    "cash in korea"
+    "incheon airport to seoul"
    ],
    "score": 8,
    "pages": [
-    "korea-transit-card-guide.html",
-    "sim-esim-wifi-korea.html",
-    "cash-cards-payments-korea.html"
+    "incheon-airport-to-seoul.html",
+    "arriving-in-korea-checklist.html"
+   ]
+  },
+  {
+   "query": "korean bbq sauce",
+   "seeds": [
+    "korean bbq"
+   ],
+   "score": 8,
+   "pages": [
+    "korean-bbq-guide.html",
+    "vegetarian-food-korea.html"
    ]
   },
   {
@@ -806,6 +776,16 @@
    ]
   },
   {
+   "query": "k-eta application",
+   "seeds": [
+    "k-eta"
+   ],
+   "score": 8,
+   "pages": [
+    "korea-entry-k-eta-e-arrival.html"
+   ]
+  },
+  {
    "query": "korea packing list october",
    "seeds": [
     "korea packing list"
@@ -813,6 +793,16 @@
    "score": 8,
    "pages": [
     "korea-packing-list.html"
+   ]
+  },
+  {
+   "query": "korea shopping district",
+   "seeds": [
+    "korea shopping"
+   ],
+   "score": 8,
+   "pages": [
+    "seoul-shopping-districts.html"
    ]
   },
   {
@@ -837,36 +827,39 @@
    ]
   },
   {
-   "query": "jeju in december with kids",
+   "query": "seoul in march 2027",
    "seeds": [
-    "jeju in december"
+    "seoul in march"
    ],
    "score": 8,
    "pages": [
-    "jeju-in-winter.html"
-   ]
-  },
-  {
-   "query": "seoul autumn foliage 2026",
-   "seeds": [
-    "seoul autumn"
-   ],
-   "score": 8,
-   "pages": [
-    "korea-autumn-foliage-2026.html",
+    "seoul-subway-for-foreigners.html",
+    "korea-travel-advisory.html",
     "day-trips-from-seoul.html"
    ]
   },
   {
-   "query": "south korea travel autumn",
+   "query": "jeju in march 2027",
    "seeds": [
-    "korea autumn travel"
+    "jeju in march"
    ],
    "score": 8,
    "pages": [
-    "korea-travel-mistakes.html",
-    "korea-autumn-foliage-2026.html",
-    "korea-travel-budget.html"
+    "jeju-in-winter.html",
+    "korea-in-october.html",
+    "korea-in-march.html"
+   ]
+  },
+  {
+   "query": "busan in march 2026",
+   "seeds": [
+    "busan in march"
+   ],
+   "score": 8,
+   "pages": [
+    "korea-in-october.html",
+    "korea-in-march.html",
+    "busan-1-day-itinerary.html"
    ]
   },
   {
@@ -876,19 +869,8 @@
    ],
    "score": 8,
    "pages": [
-    "korea-winter-travel-guide.html",
+    "busan-in-winter.html",
     "korea-packing-list.html",
-    "busan-in-winter.html"
-   ]
-  },
-  {
-   "query": "seoul winter temperature",
-   "seeds": [
-    "seoul winter"
-   ],
-   "score": 8,
-   "pages": [
-    "korea-winter-travel-guide.html",
     "seoul-ice-skating-rinks.html"
    ]
   },
@@ -903,18 +885,6 @@
    ]
   },
   {
-   "query": "korea trip itinerary",
-   "seeds": [
-    "korea trip"
-   ],
-   "score": 7,
-   "pages": [
-    "seoul-vs-busan.html",
-    "korea-10-day-itinerary.html",
-    "korea-travel-budget.html"
-   ]
-  },
-  {
    "query": "seoul korea travel tips",
    "seeds": [
     "south korea travel tips"
@@ -922,8 +892,8 @@
    "score": 7,
    "pages": [
     "korea-travel-mistakes.html",
-    "seoul-travel-pass.html",
-    "korea-winter-travel-guide.html"
+    "seollal-travel-tips.html",
+    "korea-travel-advisory.html"
    ]
   },
   {
@@ -933,8 +903,8 @@
    ],
    "score": 7,
    "pages": [
-    "korea-in-october.html",
     "jeju-in-winter.html",
+    "korea-in-october.html",
     "jeju-3-day-itinerary.html"
    ]
   },
@@ -962,6 +932,16 @@
    ]
   },
   {
+   "query": "jeonju hanok village photos",
+   "seeds": [
+    "jeonju hanok village"
+   ],
+   "score": 7,
+   "pages": [
+    "jeonju-hanok-village-from-seoul.html"
+   ]
+  },
+  {
    "query": "korea transportation app",
    "seeds": [
     "korea transport"
@@ -970,6 +950,18 @@
    "pages": [
     "korea-transit-card-guide.html",
     "naver-map-vs-google-maps-korea.html"
+   ]
+  },
+  {
+   "query": "cash in korea or card",
+   "seeds": [
+    "cash in korea"
+   ],
+   "score": 7,
+   "pages": [
+    "korea-transit-card-guide.html",
+    "cash-cards-payments-korea.html",
+    "sim-esim-wifi-korea.html"
    ]
   },
   {
@@ -986,16 +978,6 @@
    "query": "korea visa application",
    "seeds": [
     "korea visa"
-   ],
-   "score": 7,
-   "pages": [
-    "korea-entry-k-eta-e-arrival.html"
-   ]
-  },
-  {
-   "query": "k-eta application",
-   "seeds": [
-    "k-eta"
    ],
    "score": 7,
    "pages": [
@@ -1031,7 +1013,7 @@
    "pages": [
     "seoul-neighborhoods-guide.html",
     "seoul-subway-for-foreigners.html",
-    "kpop-seoul-guide.html"
+    "seoul-vs-busan.html"
    ]
   },
   {
@@ -1042,16 +1024,6 @@
    "score": 7,
    "pages": [
     "seoul-shopping-districts.html"
-   ]
-  },
-  {
-   "query": "korean festivals in october",
-   "seeds": [
-    "korean festivals"
-   ],
-   "score": 7,
-   "pages": [
-    "korea-in-october.html"
    ]
   },
   {
@@ -1075,25 +1047,37 @@
    ]
   },
   {
-   "query": "seoul autumn festival",
+   "query": "jeju in december with kids",
    "seeds": [
-    "seoul autumn"
+    "jeju in december"
    ],
    "score": 7,
    "pages": [
-    "day-trips-from-seoul.html"
+    "jeju-in-winter.html"
    ]
   },
   {
-   "query": "korea trip flight",
+   "query": "jeju in march 2026",
+   "seeds": [
+    "jeju in march"
+   ],
+   "score": 7,
+   "pages": [
+    "jeju-in-winter.html",
+    "korea-in-october.html",
+    "korea-in-march.html"
+   ]
+  },
+  {
+   "query": "korea trip itinerary",
    "seeds": [
     "korea trip"
    ],
    "score": 6,
    "pages": [
-    "korea-trip-cost-calculator.html",
     "korea-travel-budget.html",
-    "korean-public-holidays.html"
+    "seoul-shopping-districts.html",
+    "korea-7-day-itinerary.html"
    ]
   },
   {
@@ -1103,32 +1087,19 @@
    ],
    "score": 6,
    "pages": [
-    "sim-esim-wifi-korea.html",
-    "hanbok-rental-guide.html"
+    "myeongdong-night-market.html",
+    "hanbok-rental-guide.html",
+    "sim-esim-wifi-korea.html"
    ]
   },
   {
-   "query": "first time in korea what to do",
+   "query": "first time in korea where to stay",
    "seeds": [
     "first time in korea"
    ],
    "score": 6,
    "pages": [
-    "seoul-vs-busan.html",
-    "best-time-to-visit-korea.html",
-    "korea-new-year-sunrise.html"
-   ]
-  },
-  {
-   "query": "things to do in seoul in december",
-   "seeds": [
-    "things to do in seoul"
-   ],
-   "score": 6,
-   "pages": [
-    "korea-in-december.html",
-    "korea-in-november.html",
-    "korea-in-january.html"
+    "seoul-vs-busan.html"
    ]
   },
   {
@@ -1138,19 +1109,19 @@
    ],
    "score": 6,
    "pages": [
-    "visit-busan-pass.html",
-    "korea-7-day-itinerary.html"
+    "korea-7-day-itinerary.html",
+    "visit-busan-pass.html"
    ]
   },
   {
-   "query": "things to do in jeju in october",
+   "query": "things to do in jeju at night",
    "seeds": [
     "things to do in jeju"
    ],
    "score": 6,
    "pages": [
-    "korea-in-october.html",
-    "korea-in-november.html"
+    "korea-in-november.html",
+    "korea-in-december.html"
    ]
   },
   {
@@ -1164,17 +1135,18 @@
    ]
   },
   {
-   "query": "seoul subway hours",
+   "query": "ktx trains korea",
    "seeds": [
-    "seoul subway"
+    "ktx train"
    ],
    "score": 6,
    "pages": [
-    "seoul-subway-for-foreigners.html"
+    "ktx-train-guide.html",
+    "jeonju-hanok-village-from-seoul.html"
    ]
   },
   {
-   "query": "incheon airport to seoul taxi fare",
+   "query": "incheon airport to seoul station express train",
    "seeds": [
     "incheon airport to seoul"
    ],
@@ -1201,7 +1173,8 @@
    "score": 6,
    "pages": [
     "seoul-subway-for-foreigners.html",
-    "seoul-shopping-districts.html"
+    "seoul-shopping-districts.html",
+    "incheon-airport-to-seoul.html"
    ]
   },
   {
@@ -1213,8 +1186,38 @@
    "pages": [
     "korea-domestic-flights-budget-airlines.html"
    ]
+  },
+  {
+   "query": "k-eta for us citizens 2026",
+   "seeds": [
+    "k-eta"
+   ],
+   "score": 6,
+   "pages": [
+    "korea-entry-k-eta-e-arrival.html"
+   ]
+  },
+  {
+   "query": "korea entry requirements canada",
+   "seeds": [
+    "korea entry requirements"
+   ],
+   "score": 6,
+   "pages": [
+    "korea-entry-k-eta-e-arrival.html"
+   ]
+  },
+  {
+   "query": "korea shopping mall",
+   "seeds": [
+    "korea shopping"
+   ],
+   "score": 6,
+   "pages": [
+    "seoul-shopping-districts.html"
+   ]
   }
  ],
- "covered": 247,
+ "covered": 238,
  "note": "gaps = common searches no page title covers (new guide ideas); retitle = searches a page answers in its text but not in its title. Scores are relative, from autocomplete position."
 }
