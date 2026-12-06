@@ -455,6 +455,10 @@
     "korean-bathhouse-guide": {
       "at": "2026-12-06T09:28:04+00:00",
       "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3yiwy7pqv2a"
+    },
+    "korea-travel-mistakes": {
+      "at": "2026-12-06T18:51:47+00:00",
+      "ref": "at://did:plc:xl66keoz5nzmkdaguxd7kc3j/app.bsky.feed.post/3n3zigxlvph2w"
     }
   },
   "bluesky_videos": {
@@ -1509,6 +1513,10 @@
     "korean-convenience-store-tips": {
       "at": "2026-12-06T09:29:10+00:00",
       "ref": "1261611360380213_122120635173509276"
+    },
+    "korean-bathhouse-guide": {
+      "at": "2026-12-06T18:51:52+00:00",
+      "ref": "1261611360380213_122120714217509276"
     }
   },
   "threads": {
@@ -1947,6 +1955,10 @@
     "korean-convenience-store-tips": {
       "at": "2026-12-06T09:29:18+00:00",
       "ref": "17913043353596849"
+    },
+    "korean-bathhouse-guide": {
+      "at": "2026-12-06T18:52:03+00:00",
+      "ref": "18125413438948966"
     }
   }
 }
