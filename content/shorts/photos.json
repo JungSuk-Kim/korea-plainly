@@ -848,5 +848,15 @@
     "file": "_shorts/photos/us-restaurant-tipping.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Myung_Ga_Korea_BBQ_Restaurant.jpg",
     "credit": "Photo: Chongkian, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Busan windy beach": {
+    "file": "_shorts/photos/busan-windy-beach.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_(Busan,_Korea).jpg",
+    "credit": "Photo: dom brassey draws comics, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  "Busan winter beach": {
+    "file": "_shorts/photos/busan-winter-beach.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Busan_New_Year_Festival.jpg",
+    "credit": "Photo: Busan Metropolitan city, CC BY-SA 4.0, via Wikimedia Commons"
   }
 }

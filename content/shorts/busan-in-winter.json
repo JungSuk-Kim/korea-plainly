@@ -1,0 +1,95 @@
+{
+  "article": "busan-in-winter",
+  "fallback": "photo-busan-in-winter.jpg",
+  "title": "Busan vs Seoul in Winter: Pack for Sea Wind",
+  "summary": "Busan is milder than Seoul in winter, but sea winds can make beach evenings feel much colder. Learn what to pack and warm up with Busan comfort food.",
+  "hashtags": "#Busan #KoreaTravel #BusanTravel #KoreaWinter #WinterPacking",
+  "music": "Daily Beetle",
+  "format": "budget",
+  "partner": "the US",
+  "slides": [
+    {
+      "kicker": "BUSAN VS SEOUL",
+      "title": "3 LAYERS FOR WIND",
+      "sub": "Pack for the sea breeze",
+      "voice": "Busan winter: pack three layers for wind off the sea.",
+      "photo_query": "Busan windy beach",
+      "require": [
+        "busan",
+        "beach"
+      ],
+      "vs": {
+        "label": "SEOUL",
+        "text": "Seoul runs colder",
+        "photo_query": "Seoul winter street",
+        "require": [
+          "seoul",
+          "winter"
+        ]
+      }
+    },
+    {
+      "kicker": "PACK THIS",
+      "title": "Three Useful Layers",
+      "sub": "Thin top, warm jumper, windproof jacket",
+      "voice": "A thin top, warm jumper, and windproof jacket make three useful layers.",
+      "image": "photo-korea-packing-list.jpg",
+      "ai_image": "A simple flat-lay illustration of a thin top, warm jumper, and windproof jacket, with no text or people."
+    },
+    {
+      "kicker": "DECEMBER",
+      "title": "Busan's Milder Days",
+      "sub": "Daytime highs: Busan 10°C, Seoul 4°C",
+      "voice": "December daytime highs average ten degrees in Busan, versus four in Seoul.",
+      "image": "photo-busan-in-winter.jpg",
+      "vs": {
+        "label": "SEOUL",
+        "text": "4°C daytime high",
+        "photo_query": "Seoul winter palace",
+        "require": [
+          "seoul",
+          "winter"
+        ]
+      }
+    },
+    {
+      "kicker": "JANUARY",
+      "title": "Still Bring Warm Layers",
+      "sub": "Daytime highs: Busan 8°C, Seoul 2°C",
+      "voice": "January averages eight degrees by day in Busan, versus two in Seoul; sea wind still bites.",
+      "photo_query": "Busan winter beach",
+      "require": [
+        "busan",
+        "winter"
+      ],
+      "vs": {
+        "label": "SEOUL",
+        "text": "2°C daytime high",
+        "photo_query": "Seoul snowy palace",
+        "require": [
+          "seoul",
+          "palace"
+        ]
+      }
+    },
+    {
+      "kicker": "WARM UP",
+      "title": "Try Busan Comfort Food",
+      "sub": "Pork-and-rice soup or fish cakes in broth",
+      "voice": "Warm up with dwaeji gukbap, or hot fish cakes with broth.",
+      "image": "photo-own-gukbap-set.jpg"
+    },
+    {
+      "end": true,
+      "title": "New Korea tips",
+      "sub": "Five days a week",
+      "voice": "Subscribe for more Korea tips five days a week."
+    }
+  ],
+  "thumb": {
+    "home": "SEOUL",
+    "korea": "BUSAN",
+    "line1": "3 LAYERS",
+    "line2": "for Busan's sea wind"
+  }
+}
