@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "source": "EngService2",
  "festivals": [
   {
@@ -19,15 +19,6 @@
    "address": "219 Gwanganhaebyeon-ro, Suyeong-gu, Busan",
    "lat": 35.1537727886,
    "lon": 129.1185199367
-  },
-  {
-   "id": "3113698",
-   "title": "APAP Artwork Tour (APAP 작품투어 (안양공공예술프로젝트))",
-   "start": "2026-03-10",
-   "end": "2026-11-30",
-   "address": "180 Yesulgongwon-ro, Manan-gu, Anyang-si, Gyeonggi-do",
-   "lat": 37.41945269174406,
-   "lon": 126.92561681569023
   },
   {
    "id": "3435554",
@@ -141,10 +132,19 @@
    "id": "4135897",
    "title": "Seoul Light Gwanghwamun (서울라이트 광화문)",
    "start": "2026-12-11",
-   "end": "2027-01-03",
-   "address": "1-68 Sejongno, Jongno-gu, Seoul",
-   "lat": 37.5716249337,
-   "lon": 126.9767679222
+   "end": "2027-01-10",
+   "address": "B172 Sejong-daero, Jongno-gu, Seoul",
+   "lat": 37.5716228233,
+   "lon": 126.9767879926
+  },
+  {
+   "id": "4076928",
+   "title": "Hangang River Festival (한강페스티벌)",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "address": "8 Yeouido-dong, Yeongdeungpo-gu, Seoul Yeouido Hangang Park",
+   "lat": 37.5263474738,
+   "lon": 126.9335954317
   },
   {
    "id": "2758139",
@@ -154,6 +154,24 @@
    "address": "14 Myeongdong-gil, Jung-gu, Seoul",
    "lat": 37.5634116488,
    "lon": 126.982887725
+  },
+  {
+   "id": "3565768",
+   "title": "Suseong Light Art Festival (수성빛예술제)",
+   "start": "2026-12-24",
+   "end": "2027-01-03",
+   "address": "112 Muhak-ro, Suseong-gu, Daegu",
+   "lat": 35.8293753137,
+   "lon": 128.6205782501
+  },
+  {
+   "id": "1145227",
+   "title": "Ganjeolgot Sunrise Festival (간절곶 해맞이)",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "address": "Daesong-ri, Seosaeng-myeon, Ulju-gun, Ulsan",
+   "lat": 35.359132,
+   "lon": 129.36189
   },
   {
    "id": "293277",
@@ -166,7 +184,7 @@
   },
   {
    "id": "1117592",
-   "title": "Jeongdongjin Sunrise Festival (정동진 해맞이 행사)",
+   "title": "Jumunjin Sunrise & Goblin Fireworks Festival (정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제)",
    "start": "2026-12-31",
    "end": "2027-01-01",
    "address": "515 Gyeongpo-ro, Gangneung-si, Gangwon-do",
@@ -208,6 +226,15 @@
    "address": "208, Hantangang-gil, Dongsong-eup, Cheorwon-gun, Gangwon-do",
    "lat": 38.2034447208,
    "lon": 127.2700362977
+  },
+  {
+   "id": "655023",
+   "title": "Yeongdong Dried Persimmon Festival (영동곶감축제)",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "address": "1 Yeongdongcheon 2-gil, Yeongdong-eup, Yeongdong-gun, Chungcheongbuk-do",
+   "lat": 36.1737921533,
+   "lon": 127.7754693922
   },
   {
    "id": "892611",
