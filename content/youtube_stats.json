@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:20+09:00",
+  "updated": "2026-12-07T13:42+09:00",
   "analytics": true,
   "videos": [
     {
@@ -10,14 +10,24 @@
       "uploaded": "2026-12-12T22:00:00+09:00",
       "status": "public",
       "seconds": 36,
-      "views": 1089,
+      "views": 1093,
       "likes": 26,
       "comments": 0,
-      "avg_view_seconds": null,
-      "avg_view_percent": null,
-      "subscribers_gained": 0,
-      "shares": 0,
-      "retention": null
+      "avg_view_seconds": 28,
+      "avg_view_percent": 77.05,
+      "subscribers_gained": 2,
+      "shares": 1,
+      "retention": {
+        "at": {
+          "10%": 118,
+          "25%": 89,
+          "50%": 73,
+          "75%": 63,
+          "95%": 55
+        },
+        "biggest_drop_at": "98%",
+        "biggest_drop": 7
+      }
     },
     {
       "id": "gM6FWpXxoTI",
@@ -27,13 +37,14 @@
       "uploaded": "2026-12-06T22:00:00+09:00",
       "status": "public",
       "seconds": 39,
-      "views": 15,
+      "views": 24,
       "likes": 0,
       "comments": 0,
-      "avg_view_seconds": 24,
-      "avg_view_percent": 61.55,
+      "avg_view_seconds": 26,
+      "avg_view_percent": 65.92,
       "subscribers_gained": 0,
-      "shares": 0
+      "shares": 0,
+      "retention": null
     },
     {
       "id": "uqTUuj8HbNo",
@@ -41,15 +52,16 @@
       "article": "korea-travel-mistakes",
       "format": "short",
       "uploaded": "2026-12-05T23:12:45+09:00",
-      "status": "private",
+      "status": "public",
       "seconds": 35,
-      "views": 0,
-      "likes": 0,
+      "views": 112,
+      "likes": 1,
       "comments": 0,
       "avg_view_seconds": null,
       "avg_view_percent": null,
       "subscribers_gained": 0,
-      "shares": 0
+      "shares": 0,
+      "retention": null
     },
     {
       "id": "SREwPzWDEVc",
@@ -59,8 +71,8 @@
       "uploaded": "2026-12-05T23:02:43+09:00",
       "status": "public",
       "seconds": 33,
-      "views": 69,
-      "likes": 1,
+      "views": 198,
+      "likes": 3,
       "comments": 0,
       "avg_view_seconds": null,
       "avg_view_percent": null,
@@ -76,20 +88,20 @@
       "uploaded": "2026-12-05T22:00:00+09:00",
       "status": "public",
       "seconds": 37,
-      "views": 276,
+      "views": 275,
       "likes": 0,
       "comments": 0,
       "avg_view_seconds": 26,
-      "avg_view_percent": 68.43,
+      "avg_view_percent": 70.08,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": {
         "at": {
           "10%": 125,
           "25%": 88,
-          "50%": 44,
-          "75%": 44,
-          "95%": 44
+          "50%": 50,
+          "75%": 50,
+          "95%": 50
         },
         "biggest_drop_at": "9%",
         "biggest_drop": 12
@@ -107,15 +119,15 @@
       "likes": 3,
       "comments": 0,
       "avg_view_seconds": 16,
-      "avg_view_percent": 62.34,
+      "avg_view_percent": 62.16,
       "subscribers_gained": 1,
       "shares": 0,
       "retention": {
         "at": {
           "10%": 114,
           "25%": 84,
-          "50%": 56,
-          "75%": 44,
+          "50%": 55,
+          "75%": 43,
           "95%": 28
         },
         "biggest_drop_at": "25%",
@@ -130,11 +142,11 @@
       "uploaded": "2026-11-28T22:00:00+09:00",
       "status": "public",
       "seconds": 37,
-      "views": 478,
+      "views": 479,
       "likes": 1,
       "comments": 0,
       "avg_view_seconds": 57,
-      "avg_view_percent": 152.51,
+      "avg_view_percent": 152.08,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": {
@@ -142,8 +154,8 @@
           "10%": 215,
           "25%": 162,
           "50%": 148,
-          "75%": 134,
-          "95%": 127
+          "75%": 133,
+          "95%": 126
         },
         "biggest_drop_at": "14%",
         "biggest_drop": 8
@@ -157,22 +169,22 @@
       "uploaded": "2026-11-26T18:28:14+09:00",
       "status": "public",
       "seconds": 41,
-      "views": 68,
+      "views": 69,
       "likes": 0,
       "comments": 1,
-      "avg_view_seconds": 15,
-      "avg_view_percent": 37.47,
+      "avg_view_seconds": 14,
+      "avg_view_percent": 36.28,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": {
         "at": {
-          "10%": 95,
-          "25%": 41,
-          "50%": 27,
-          "75%": 18,
-          "95%": 18
+          "10%": 96,
+          "25%": 39,
+          "50%": 26,
+          "75%": 17,
+          "95%": 17
         },
-        "biggest_drop_at": "19%",
+        "biggest_drop_at": "13%",
         "biggest_drop": 9
       }
     },
@@ -211,28 +223,28 @@
       "uploaded": "2026-11-24T20:29:36+09:00",
       "status": "public",
       "seconds": 435,
-      "views": 15,
+      "views": 18,
       "likes": 1,
       "comments": 0,
-      "avg_view_seconds": 50,
-      "avg_view_percent": 11.65,
+      "avg_view_seconds": 86,
+      "avg_view_percent": 19.78,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": null,
       "traffic_sources": [
+        {
+          "source": "RELATED_VIDEO",
+          "views": 4,
+          "avg_view_seconds": 134
+        },
         {
           "source": "SUBSCRIBER",
           "views": 3,
           "avg_view_seconds": 36
         },
         {
-          "source": "RELATED_VIDEO",
-          "views": 2,
-          "avg_view_seconds": 70
-        },
-        {
           "source": "YT_SEARCH",
-          "views": 1,
+          "views": 2,
           "avg_view_seconds": 0
         },
         {
@@ -304,7 +316,7 @@
       "uploaded": "2026-11-20T17:19:24+09:00",
       "status": "public",
       "seconds": 35,
-      "views": 100,
+      "views": 101,
       "likes": 0,
       "comments": 0,
       "avg_view_seconds": 25,
@@ -358,29 +370,29 @@
       "uploaded": "2026-11-17T18:46:39+09:00",
       "status": "public",
       "seconds": 450,
-      "views": 24,
+      "views": 31,
       "likes": 0,
       "comments": 1,
-      "avg_view_seconds": 97,
-      "avg_view_percent": 21.6,
+      "avg_view_seconds": 95,
+      "avg_view_percent": 21.33,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": {
         "at": {
-          "10%": 36,
-          "25%": 36,
-          "50%": 27,
-          "75%": 9,
-          "95%": 9
+          "10%": 42,
+          "25%": 33,
+          "50%": 25,
+          "75%": 8,
+          "95%": 8
         },
-        "biggest_drop_at": "18%",
-        "biggest_drop": 18,
-        "biggest_drop_at_seconds": 81,
+        "biggest_drop_at": "3%",
+        "biggest_drop": 17,
+        "biggest_drop_at_seconds": 14,
         "at_seconds": {
-          "15s": 82,
-          "30s": 55,
-          "1m": 45,
-          "2m": 36
+          "15s": 83,
+          "30s": 58,
+          "1m": 50,
+          "2m": 42
         }
       },
       "traffic_sources": [
@@ -388,6 +400,11 @@
           "source": "YT_SEARCH",
           "views": 14,
           "avg_view_seconds": 89
+        },
+        {
+          "source": "RELATED_VIDEO",
+          "views": 3,
+          "avg_view_seconds": 50
         },
         {
           "source": "YT_CHANNEL",
@@ -403,11 +420,6 @@
           "source": "NO_LINK_OTHER",
           "views": 1,
           "avg_view_seconds": 17
-        },
-        {
-          "source": "RELATED_VIDEO",
-          "views": 1,
-          "avg_view_seconds": 19
         }
       ]
     },
@@ -436,23 +448,23 @@
       "uploaded": "2026-11-16T11:22:59+09:00",
       "status": "public",
       "seconds": 42,
-      "views": 361,
+      "views": 422,
       "likes": 2,
       "comments": 0,
       "avg_view_seconds": 23,
-      "avg_view_percent": 54.96,
+      "avg_view_percent": 55.88999999999999,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": {
         "at": {
-          "10%": 92,
-          "25%": 67,
-          "50%": 54,
-          "75%": 43,
+          "10%": 93,
+          "25%": 69,
+          "50%": 55,
+          "75%": 44,
           "95%": 17
         },
         "biggest_drop_at": "88%",
-        "biggest_drop": 7
+        "biggest_drop": 8
       }
     },
     {
@@ -463,23 +475,23 @@
       "uploaded": "2026-11-16T11:15:08+09:00",
       "status": "public",
       "seconds": 37,
-      "views": 65,
+      "views": 67,
       "likes": 1,
       "comments": 0,
-      "avg_view_seconds": 34,
-      "avg_view_percent": 91.45,
+      "avg_view_seconds": 33,
+      "avg_view_percent": 88.38,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": {
         "at": {
-          "10%": 116,
+          "10%": 112,
           "25%": 100,
-          "50%": 94,
-          "75%": 87,
-          "95%": 58
+          "50%": 91,
+          "75%": 82,
+          "95%": 55
         },
         "biggest_drop_at": "90%",
-        "biggest_drop": 13
+        "biggest_drop": 12
       }
     },
     {
@@ -524,7 +536,7 @@
       "uploaded": "2026-11-09T16:52:19+09:00",
       "status": "public",
       "seconds": 38,
-      "views": 103,
+      "views": 108,
       "likes": 1,
       "comments": 0,
       "avg_view_seconds": 25,
@@ -595,11 +607,11 @@
       "uploaded": "2026-11-04T16:26:24+09:00",
       "status": "public",
       "seconds": 41,
-      "views": 18,
+      "views": 19,
       "likes": 0,
       "comments": 0,
-      "avg_view_seconds": 28,
-      "avg_view_percent": 66.97,
+      "avg_view_seconds": 26,
+      "avg_view_percent": 63.470000000000006,
       "subscribers_gained": 0,
       "shares": 0
     },
@@ -611,51 +623,51 @@
       "uploaded": "2026-11-03T17:21:18+09:00",
       "status": "public",
       "seconds": 359,
-      "views": 375,
+      "views": 392,
       "likes": 1,
       "comments": 1,
-      "avg_view_seconds": 131,
-      "avg_view_percent": 36.44,
+      "avg_view_seconds": 129,
+      "avg_view_percent": 36.08,
       "subscribers_gained": 1,
       "shares": 2,
       "retention": {
         "at": {
           "10%": 62,
-          "25%": 51,
+          "25%": 50,
           "50%": 32,
           "75%": 26,
-          "95%": 23
+          "95%": 22
         },
         "biggest_drop_at": "2%",
-        "biggest_drop": 8,
+        "biggest_drop": 9,
         "biggest_drop_at_seconds": 7,
         "at_seconds": {
-          "15s": 85,
+          "15s": 84,
           "30s": 69,
-          "1m": 52,
-          "2m": 46
+          "1m": 53,
+          "2m": 45
         }
       },
       "traffic_sources": [
         {
           "source": "YT_SEARCH",
-          "views": 270,
+          "views": 276,
           "avg_view_seconds": 134
         },
         {
           "source": "SUBSCRIBER",
-          "views": 34,
-          "avg_view_seconds": 111
+          "views": 39,
+          "avg_view_seconds": 109
         },
         {
           "source": "RELATED_VIDEO",
-          "views": 25,
-          "avg_view_seconds": 136
+          "views": 27,
+          "avg_view_seconds": 133
         },
         {
           "source": "NO_LINK_OTHER",
-          "views": 9,
-          "avg_view_seconds": 145
+          "views": 11,
+          "avg_view_seconds": 136
         },
         {
           "source": "EXT_URL",
@@ -671,6 +683,11 @@
           "source": "YT_OTHER_PAGE",
           "views": 1,
           "avg_view_seconds": 359
+        },
+        {
+          "source": "PLAYLIST",
+          "views": 1,
+          "avg_view_seconds": 135
         }
       ]
     },
@@ -725,23 +742,23 @@
       "uploaded": "2026-10-30T15:59:42+09:00",
       "status": "public",
       "seconds": 36,
-      "views": 277,
+      "views": 289,
       "likes": 1,
       "comments": 0,
       "avg_view_seconds": 18,
-      "avg_view_percent": 52.27,
+      "avg_view_percent": 52.35999999999999,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": {
         "at": {
-          "10%": 96,
-          "25%": 68,
+          "10%": 97,
+          "25%": 69,
           "50%": 50,
           "75%": 40,
           "95%": 12
         },
         "biggest_drop_at": "87%",
-        "biggest_drop": 9
+        "biggest_drop": 8
       }
     },
     {
@@ -752,7 +769,7 @@
       "uploaded": "2026-10-28T15:48:00+09:00",
       "status": "public",
       "seconds": 34,
-      "views": 48,
+      "views": 49,
       "likes": 0,
       "comments": 0,
       "avg_view_seconds": 20,
@@ -852,7 +869,7 @@
       "uploaded": "2026-10-23T14:55:27+09:00",
       "status": "public",
       "seconds": 34,
-      "views": 486,
+      "views": 487,
       "likes": 2,
       "comments": 0,
       "avg_view_seconds": 14,
@@ -906,7 +923,7 @@
       "uploaded": "2026-10-21T12:00:10+09:00",
       "status": "public",
       "seconds": 37,
-      "views": 57,
+      "views": 58,
       "likes": 0,
       "comments": 0,
       "avg_view_seconds": 18,
@@ -933,17 +950,17 @@
       "uploaded": "2026-10-20T15:33:19+09:00",
       "status": "public",
       "seconds": 587,
-      "views": 151,
+      "views": 156,
       "likes": 0,
       "comments": 1,
-      "avg_view_seconds": 172,
-      "avg_view_percent": 29.439999999999998,
+      "avg_view_seconds": 171,
+      "avg_view_percent": 29.160000000000004,
       "subscribers_gained": 0,
       "shares": 0,
       "retention": {
         "at": {
           "10%": 55,
-          "25%": 45,
+          "25%": 44,
           "50%": 23,
           "75%": 19,
           "95%": 22
@@ -952,17 +969,17 @@
         "biggest_drop": 15,
         "biggest_drop_at_seconds": 12,
         "at_seconds": {
-          "15s": 77,
+          "15s": 76,
           "30s": 71,
           "1m": 55,
-          "2m": 49
+          "2m": 48
         }
       },
       "traffic_sources": [
         {
           "source": "YT_SEARCH",
-          "views": 75,
-          "avg_view_seconds": 151
+          "views": 77,
+          "avg_view_seconds": 148
         },
         {
           "source": "RELATED_VIDEO",
@@ -971,7 +988,7 @@
         },
         {
           "source": "SUBSCRIBER",
-          "views": 23,
+          "views": 26,
           "avg_view_seconds": 248
         },
         {
@@ -1249,29 +1266,44 @@
   ],
   "channel": {
     "subscribers": 6,
-    "views": 6936,
-    "videos": 40
+    "views": 7054,
+    "videos": 41
   },
   "countries": [
     {
       "country": "KR",
-      "views": 1120,
-      "minutes": 146
+      "views": 1228,
+      "minutes": 165
     },
     {
       "country": "US",
-      "views": 226,
-      "minutes": 26
+      "views": 409,
+      "minutes": 95
     },
     {
       "country": "IN",
-      "views": 84,
-      "minutes": 8
+      "views": 150,
+      "minutes": 19
+    },
+    {
+      "country": "JP",
+      "views": 97,
+      "minutes": 23
     },
     {
       "country": "PH",
-      "views": 43,
-      "minutes": 9
+      "views": 85,
+      "minutes": 19
+    },
+    {
+      "country": "CA",
+      "views": 63,
+      "minutes": 15
+    },
+    {
+      "country": "ID",
+      "views": 60,
+      "minutes": 13
     },
     {
       "country": "SG",
@@ -1279,22 +1311,22 @@
       "minutes": 9
     },
     {
-      "country": "BD",
-      "views": 0,
-      "minutes": 0
+      "country": "ZA",
+      "views": 23,
+      "minutes": 4
     },
     {
       "country": "GB",
-      "views": 0,
-      "minutes": 0
+      "views": 22,
+      "minutes": 5
     },
     {
-      "country": "ID",
-      "views": 0,
-      "minutes": 0
+      "country": "AU",
+      "views": 21,
+      "minutes": 4
     },
     {
-      "country": "JP",
+      "country": "BD",
       "views": 0,
       "minutes": 0
     },
@@ -1307,27 +1339,27 @@
   "traffic_sources": [
     {
       "source": "SHORTS",
-      "views": 3266
+      "views": 4304
     },
     {
       "source": "YT_SEARCH",
-      "views": 1910
+      "views": 1980
     },
     {
       "source": "RELATED_VIDEO",
-      "views": 150
+      "views": 156
     },
     {
       "source": "SUBSCRIBER",
-      "views": 128
+      "views": 138
     },
     {
       "source": "YT_OTHER_PAGE",
-      "views": 48
+      "views": 61
     },
     {
       "source": "YT_CHANNEL",
-      "views": 30
+      "views": 37
     },
     {
       "source": "EXT_URL",
@@ -1335,19 +1367,19 @@
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 23
+      "views": 25
     },
     {
       "source": "PLAYLIST",
-      "views": 3
+      "views": 4
+    },
+    {
+      "source": "NOTIFICATION",
+      "views": 2
     },
     {
       "source": "END_SCREEN",
       "views": 2
-    },
-    {
-      "source": "NOTIFICATION",
-      "views": 1
     },
     {
       "source": "SHORTS_CONTENT_LINKS",
@@ -1355,9 +1387,9 @@
     }
   ],
   "total": {
-    "views": 6967,
-    "likes": 54,
+    "views": 7339,
+    "likes": 57,
     "comments": 8,
-    "subscribers_gained": 4
+    "subscribers_gained": 6
   }
 }
