@@ -116,10 +116,7 @@ Return JSON only, in this form:
 ]}}
 
 This Short's structure: {format}
-This Short compares Korea with: {partner}. Use it only where you are sure of a widely known, true fact about
-{partner} for this topic (how people pay, tip, ride, eat, bathe there); for any slide where you are not sure,
-compare with Japan or simply "home" instead. Never guess a price or rule for another country.
-
+{compare_intro}
 Rules:
 - 4 or 5 slides, 30-38 seconds in total (the subscribe ending is included in that). Viewers swipe away fast, so
   every second must earn its place.
@@ -142,34 +139,7 @@ Rules:
   on-screen "title" of slide 1 shows the number or the mistake in at most four words, and slide 2 gives the fix
   at once. This is about a mistake that costs the viewer time or money, not a scare: the rule above still holds.
   Only say tourists get something wrong when the article itself says so; never invent a mistake, a price or a fee.
-- 30 Nov 2026: tell every Short as a COMPARISON between Korea and what the viewer knows from home (or Japan, the
-  country most first-timers compare Korea with). Our hand-made comparison Shorts ("Stop Tipping in Korea: 4 Things
-  Tourists Get Wrong" 920 views, "Is Myeongdong a Tourist Trap? ₩10,000 vs ¥1,000" 458) beat the neutral explainers
-  (about 60 views) many times over. The facts stay the article's; only the frame changes:
-  * hook: home habit, then the Korean difference: "Seoul subway: at home you tap out anywhere. Here, tap twice."
-    or "Korean bathhouses aren't Japanese onsen. Five steps differ."
-  * each tip slide: one "back home / in Korea" contrast in one or two short sentences, the Korean side being the
-    article's fact. The "elsewhere" side must be common, true knowledge (tipping in the US, onsen in Japan, paying
-    by card abroad); never invent a fact about another country, and if no honest contrast exists for a slide,
-    just give the Korean tip plainly.
-  * kicker may say "KOREA VS HOME", "NOT LIKE JAPAN", "DIFFERENT HERE"; slide 2 still pays off the hook at once.
-  * no mocking of any country, Korea included; the tone is "here's what's different", friendly and useful.
-  * The screen is split like our hand-made comparison Shorts: on slides with a contrast (the hook and at least two
-    more), add "vs" (Korea is shown on top, the other place below): "label" = the other place in capitals, 1-2 words ("JAPAN", "TOKYO", "THE US", "HOME");
-    "text" = the home side in at most 26 characters ("Tap out at any gate"); "photo_query" = a short (2-5 words) stock search, used on Pixabay and Wikimedia Commons,
-    search for a photo of exactly that home-side thing ("Tokyo Metro ticket gate"), "require" = 1-2 lowercase words
-    that must be in its file title. The slide's own photo is the Korean side. Leave "vs" out where there is no
-    honest contrast. "thumb" (as on our hand-made thumbnails): "korea" and "home" place labels in capitals
-    ("SEOUL" / "TOKYO", "JJIMJILBANG · KOREA" / "ONSEN · JAPAN"). The other side must be a real country or city,
-    never just "HOME": if you cannot name one with a sure fact, leave "vs" out and the Short is a plain one.
-    Compare like with like: a country with a country (KOREA vs THE US) or a city with a city (SEOUL vs NEW YORK),
-    never a country with a city, and use the same pair on every slide and on the thumbnail.
-    A comparison Short names both sides in its TITLE, as our hand-made ones do: "Jjimjilbang vs Onsen: ...",
-    "Korea vs the US: 4 Money Mistakes", "Korean Convenience Stores Don't Work Like Japan's". The Korea label names the place the Korean photos
-    really show ("JEONGDONGJIN", "BUSAN"); use "SEOUL" only for Seoul, and "KOREA" when unsure. "line1" a short number or hook of at most 18
-    characters ("3 MISTAKES", "5 steps", "Convenience stores"), "line2" what it is about in at most 22 characters
-    ("on the Seoul subway", "for first-timers", "work differently").
-- What has worked best on our channel (Nov 2026): "Korea in January: What to Pack and Do" (37 s, 6 slides, hook
+{compare_rules}- What has worked best on our channel (Nov 2026): "Korea in January: What to Pack and Do" (37 s, 6 slides, hook
   "January: Pack For Seoul's Cold") is the best so far: 111% watched on average (viewers rewatch it), 113% still
   there at the halfway point. "Korea in November" (37 s, 4 slides) is the other model: 56% watched on average.
   Copy their shape exactly:
@@ -208,16 +178,7 @@ Rules:
 - "title" of the video: at most 60 characters. Start with the words a traveller would type into YouTube search
   (place + what they want), then a short promise, e.g. "Busan One Day Itinerary: The Easy East Coast Route",
   "Seoul Subway for Foreigners: 5 Things to Know", "Korea in December: What to Pack and Do". Title Case.
-  Nearly half of our views come from YouTube search (1,156, against 1,347 from the Shorts feed, by 27 Nov 2026),
-  so the search words must sit in the first four words. Since 1 Dec 2026 the title may also open like our best
-  hand-made Shorts, with "Stop", "Don't" or a question, as long as the place and topic follow at once:
-  "Stop Tipping in Korea: 4 Things Tourists Get Wrong" (920 views), "Is Myeongdong a Tourist Trap? ₩10,000 vs ¥1,000",
-  "Don't Ride the Seoul Subway Like This: 3 Tourist Mistakes". Use such an opening for about half the Shorts and
-  only when the article backs the mistake; otherwise start with the search words. The first two seconds (hook
-  slide) show the number or the mistake. The part after the colon carries the pull: a number, a mistake to avoid, or what they save. A comparison is welcome right after the
-  search words or after the colon: "Jjimjilbang vs Onsen: 5 Steps That Differ", "Korean Convenience Stores: Not Like
-  Japan's", "Korea in December: What's Different From Home".
-  For a topic about the whole country, start with "Korea" (e.g. "Korea in January: ...", "Korea 10 Day Itinerary: ...").
+{title_rule}  For a topic about the whole country, start with "Korea" (e.g. "Korea in January: ...", "Korea 10 Day Itinerary: ...").
   For anything seasonal, name the month, not the season: viewers search and click month names ("Korea in December"
   444 views, "Korea in November" 226) far more than seasons ("Korea Autumn Leaves" 11). So "Korea in January:
   Winter Festivals to See", not "Korea Winter Festivals"; "Jeju in December: ...", not "Jeju in Winter". Use the
@@ -231,6 +192,82 @@ Site photos (file: what it shows):
 Article: {title}
 {text}
 """
+
+
+# 8 Dec 2026, owner's call: the "Korea vs" comparison is the hand-made series' job (they got 300-1,200 views; the
+# automatic "vs US" ones about 100-200 and one repeated the hand-made tipping topic). Automatic Shorts go back to plain
+# Korea Shorts with the 28 Nov rules. The comparison build below is kept, switched off: KP_SHORTS_COMPARE=1 brings it back.
+COMPARE = os.environ.get("KP_SHORTS_COMPARE", "") == "1"
+PLAIN_FORMATS = [
+    ("mistakes", 'MISTAKES: "Three things trip first-timers up here." Each slide is one mistake the article names and '
+                 'what to do instead.'),
+    ("numbers", 'NUMBERS: the hook gives a number from the article ("Three things in your bag decide your January '
+                'trip."), slide 2 pays it off at once, one item per slide.'),
+    ("quiz", 'QUIZ: the hook asks a yes/no question a visitor would get wrong, slide 2 answers it at once, the rest '
+             'explain.'),
+    ("steps", 'STEPS: follow a first visit in order (arrive, pay, use, leave), one step per slide.'),
+]
+COMPARE_INTRO = """This Short compares Korea with: {partner}. Use it only where you are sure of a widely known, true fact about
+{partner} for this topic (how people pay, tip, ride, eat, bathe there); for any slide where you are not sure,
+compare with Japan or simply "home" instead. Never guess a price or rule for another country.
+"""
+PLAIN_INTRO = """This is a plain Korea Short: do NOT compare Korea with another country or with "home", and leave out
+"vs" and "thumb". Our hand-made "Korea vs" series covers comparisons; this Short must not repeat its topics or
+hooks. The hand-made series has already covered: {handmade}.
+"""
+COMPARE_RULES = """- 30 Nov 2026: tell every Short as a COMPARISON between Korea and what the viewer knows from home (or Japan, the
+  country most first-timers compare Korea with). Our hand-made comparison Shorts ("Stop Tipping in Korea: 4 Things
+  Tourists Get Wrong" 920 views, "Is Myeongdong a Tourist Trap? ₩10,000 vs ¥1,000" 458) beat the neutral explainers
+  (about 60 views) many times over. The facts stay the article's; only the frame changes:
+  * hook: home habit, then the Korean difference: "Seoul subway: at home you tap out anywhere. Here, tap twice."
+    or "Korean bathhouses aren't Japanese onsen. Five steps differ."
+  * each tip slide: one "back home / in Korea" contrast in one or two short sentences, the Korean side being the
+    article's fact. The "elsewhere" side must be common, true knowledge (tipping in the US, onsen in Japan, paying
+    by card abroad); never invent a fact about another country, and if no honest contrast exists for a slide,
+    just give the Korean tip plainly.
+  * kicker may say "KOREA VS HOME", "NOT LIKE JAPAN", "DIFFERENT HERE"; slide 2 still pays off the hook at once.
+  * no mocking of any country, Korea included; the tone is "here's what's different", friendly and useful.
+  * The screen is split like our hand-made comparison Shorts: on slides with a contrast (the hook and at least two
+    more), add "vs" (Korea is shown on top, the other place below): "label" = the other place in capitals, 1-2 words ("JAPAN", "TOKYO", "THE US", "HOME");
+    "text" = the home side in at most 26 characters ("Tap out at any gate"); "photo_query" = a short (2-5 words) stock search, used on Pixabay and Wikimedia Commons,
+    search for a photo of exactly that home-side thing ("Tokyo Metro ticket gate"), "require" = 1-2 lowercase words
+    that must be in its file title. The slide's own photo is the Korean side. Leave "vs" out where there is no
+    honest contrast. "thumb" (as on our hand-made thumbnails): "korea" and "home" place labels in capitals
+    ("SEOUL" / "TOKYO", "JJIMJILBANG · KOREA" / "ONSEN · JAPAN"). The other side must be a real country or city,
+    never just "HOME": if you cannot name one with a sure fact, leave "vs" out and the Short is a plain one.
+    Compare like with like: a country with a country (KOREA vs THE US) or a city with a city (SEOUL vs NEW YORK),
+    never a country with a city, and use the same pair on every slide and on the thumbnail.
+    A comparison Short names both sides in its TITLE, as our hand-made ones do: "Jjimjilbang vs Onsen: ...",
+    "Korea vs the US: 4 Money Mistakes", "Korean Convenience Stores Don't Work Like Japan's". The Korea label names the place the Korean photos
+    really show ("JEONGDONGJIN", "BUSAN"); use "SEOUL" only for Seoul, and "KOREA" when unsure. "line1" a short number or hook of at most 18
+    characters ("3 MISTAKES", "5 steps", "Convenience stores"), "line2" what it is about in at most 22 characters
+    ("on the Seoul subway", "for first-timers", "work differently").
+"""
+COMPARE_TITLE_RULE = """  Nearly half of our views come from YouTube search (1,156, against 1,347 from the Shorts feed, by 27 Nov 2026),
+  so the search words must sit in the first four words. Since 1 Dec 2026 the title may also open like our best
+  hand-made Shorts, with "Stop", "Don't" or a question, as long as the place and topic follow at once:
+  "Stop Tipping in Korea: 4 Things Tourists Get Wrong" (920 views), "Is Myeongdong a Tourist Trap? ₩10,000 vs ¥1,000",
+  "Don't Ride the Seoul Subway Like This: 3 Tourist Mistakes". Use such an opening for about half the Shorts and
+  only when the article backs the mistake; otherwise start with the search words. The first two seconds (hook
+  slide) show the number or the mistake. The part after the colon carries the pull: a number, a mistake to avoid, or what they save. A comparison is welcome right after the
+  search words or after the colon: "Jjimjilbang vs Onsen: 5 Steps That Differ", "Korean Convenience Stores: Not Like
+  Japan's", "Korea in December: What's Different From Home".
+"""
+PLAIN_TITLE_RULE = """  Nearly half of our views come from YouTube search (1,156, against 1,347 from the Shorts feed, by 27 Nov 2026),
+  so the search words always come first and stay plain: never open the title with a question, "Stop", "Don't" or
+  "Why" (those openings belong to the hand-made "Korea vs" series), and never put "vs" in it. The part after the
+  colon carries the pull: a number, a mistake to avoid, or what they save ("Seoul T-Money Card: 3 Mistakes Tourists
+  Make", "Korean Street Food: Don't Overpay for These"). The first two seconds (hook slide) show the number or the
+  mistake.
+"""
+
+
+def handmade_titles():
+    p = SHORTS / "uploads.json"
+    if not p.exists():
+        return "nothing yet"
+    t = [v.get("title", "") for v in json.loads(read(p)).values() if v.get("handmade") and v.get("title")]
+    return "; ".join(f'"{x}"' for x in t) or "nothing yet"
 
 
 def trim_words(slides, max_words):
@@ -265,7 +302,8 @@ def partner():
 
 def fmt():
     """The structure for the next Short, in turn (counted from the Shorts already made)."""
-    return FORMATS[len(done()) % len(FORMATS)]
+    forms = FORMATS if COMPARE else PLAIN_FORMATS
+    return forms[len(done()) % len(forms)]
 
 
 def clean_vs(v):
@@ -353,7 +391,12 @@ def write(slug):
     title, text, cover = article_text(slug)
     photos = site_photos()
     form = fmt()
-    prompt = PROMPT.format(max_words=MAX_WORDS, title=title, text=text, format=form[1], partner=partner(),
+    if COMPARE:
+        intro, rules, title_rule = COMPARE_INTRO.format(partner=partner()), COMPARE_RULES, COMPARE_TITLE_RULE
+    else:
+        intro, rules, title_rule = PLAIN_INTRO.format(handmade=handmade_titles()), "", PLAIN_TITLE_RULE
+    prompt = PROMPT.format(max_words=MAX_WORDS, title=title, text=text, format=form[1], compare_intro=intro,
+                           compare_rules=rules, title_rule=title_rule,
                            photos="\n".join(f"{f}: {d}" for f, d in sorted(photos.items())))
     client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
     spec = None
@@ -371,7 +414,7 @@ def write(slug):
         sys.exit("no valid JSON after three tries")
     slides = []
     for s in spec["slides"][:MAX_SLIDES]:  # extras dropped from the end, before the outro
-        vs = clean_vs(s.get("vs"))
+        vs = clean_vs(s.get("vs")) if COMPARE else None
         s = {k: v for k, v in s.items() if k in ("kicker", "title", "sub", "voice", "image", "photo_query", "require",
                                                   "ai_image")}
         if vs:
@@ -420,7 +463,7 @@ def write(slug):
     fallback = cover if cover in photos else next((x["image"] for x in slides if x.get("image")), next(iter(photos), ""))
     out = {"article": slug, "fallback": fallback, "title": spec["title"][:90],
            "summary": spec.get("summary", ""), "hashtags": spec.get("hashtags", "#Korea #KoreaTravel"),
-           "music": TRACKS[len(done()) % len(TRACKS)], "format": form[0], "partner": partner(),
+           "music": TRACKS[len(done()) % len(TRACKS)], "format": form[0], "partner": partner() if COMPARE else None,
            "slides": slides}
     th = spec.get("thumb") if isinstance(spec.get("thumb"), dict) else {}
     if th.get("plain"):
