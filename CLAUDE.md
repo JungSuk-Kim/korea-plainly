@@ -77,13 +77,15 @@ on again only with `KP_SHORTS_COMPARE=1`). By 7 Dec the hand-made comparisons ha
 "vs US" ones 112-198 (one repeated the hand-made tipping topic), so comparisons stay hand-made and automatic Shorts are
 plain Korea Shorts again: no "vs", plain one-photo thumbnail, titles open with the search words (no "Stop", "Don't" or
 question openings), formats rotate (`PLAIN_FORMATS`), and the prompt lists the hand-made titles so they are not repeated.
-Hand-made "Korea vs" comparison Shorts (scheduled Sat/Sun 22:00 KST from 28 Nov) are uploaded by hand, outside this queue.
+8 Dec 2026, owner's call, the weekly plan: hand-made "Korea vs" Shorts Mon/Wed/Fri 22:00 KST, automatic Shorts
+Tue/Thu (`shorts-auto.yml` cron `7 1 * * 2,4`, 10:07 KST), long-form on Sunday (`longform-auto.yml` cron `23 1 * * 0`).
+Hand-made "Korea vs" comparison Shorts (Sat/Sun 22:00 KST from 28 Nov, Mon/Wed/Fri from 9 Dec) are uploaded by hand, outside this queue.
 After uploading one, record it so the site, Reels, Facebook and Threads pick it up: add to `content/shorts/uploads.json`
 `"handmade-<youtube id>": {"article": "<guide slug>", "youtube": "<id>", "status": "private", "uploaded": "<ISO time>",
 "title": "<title>", "seconds": <length>, "handmade": true}` (the hourly check turns it public on the site, using YouTube's
 thumbnail as the poster; hand-made Shorts do not count in the episode numbers), and put the mp4 on the `reels` release as
 `<youtube id>.mp4` (`gh release upload reels <id>.mp4`) so `post_meta.py` can make the Reel and Page video. Until that file is there, the Reel and Page video wait (only the Threads link is posted).
-Long-form (16:9, 5-6 min; opens on the best view and signature food, first sentence = the promise, route map within 15 s): "Long-form video (weekly)" runs Tuesdays: `write_longform.py` (script from the next article in
+Long-form (16:9, 5-6 min; opens on the best view and signature food, first sentence = the promise, route map within 15 s): "Long-form video (weekly)" runs Sundays (Tuesdays until 8 Dec 2026): `write_longform.py` (script from the next article in
 `content/longform/queue.json`, map stops geocoded with OSM Nominatim) → `make_longform.py` (OSM maps, chapters, subtitles,
 Kkachi) → `youtube_upload.py` (private) → `youtube_shorts.py record-long`; the hourly check embeds it at the top of the
 article once public (a Short for the same article moves to the end). Since 24 Nov 2026 segments stay at most 30 words and the Intro under 80 words (`intro_problems` warns; Busan retention). Kkachi the magpie mascot lives in `scripts/mascot/`;
