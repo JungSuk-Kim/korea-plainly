@@ -408,5 +408,14 @@
     "poster": "img/video-busan-in-winter.jpg",
     "description": "Busan vs Seoul in Winter: Pack for Sea Wind: the short version of our guide.",
     "caption": "Watch the one-minute version"
+  },
+  "korean-street-food-guide": {
+    "youtube": "4O5r0Geb_So",
+    "title": "Seoul vs Taipei Street Food: What $7 Gets You",
+    "uploaded": "2026-12-09T22:00:00+09:00",
+    "seconds": 25,
+    "poster": "img/video-korean-street-food-guide.jpg",
+    "description": "Seoul vs Taipei Street Food: What $7 Gets You: the short version of our guide.",
+    "caption": "Watch the one-minute version"
   }
 }
