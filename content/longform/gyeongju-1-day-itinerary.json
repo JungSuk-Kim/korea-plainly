@@ -1,0 +1,773 @@
+{
+  "title": "Gyeongju One Day Itinerary: Temples, Tombs and Wolji Pond",
+  "intro": "See how to fit Gyeongju’s temple, royal tombs and historic centre into one full day. This practical route ends at Wolji Pond, when the palace pavilions glow after dark.",
+  "hashtags": "#Gyeongju #KoreaTravel #SouthKorea #KoreaItinerary #WoljiPond",
+  "thumb": {
+    "big": "1 DAY",
+    "mid": "GYEONGJU",
+    "small": "TEMPLE TO WOLJI"
+  },
+  "maps": {
+    "overview": {
+      "stops": [
+        {
+          "name": "Bulguksa",
+          "lat": 35.7889948,
+          "lon": 129.3308902
+        },
+        {
+          "name": "Donggung and Wolji",
+          "lat": 35.8329008,
+          "lon": 129.2286349
+        }
+      ],
+      "route": false,
+      "note": "One-day highlights; see the route maps for the order"
+    },
+    "morning": {
+      "stops": [
+        {
+          "name": "Bulguksa",
+          "lat": 35.7889948,
+          "lon": 129.3308902
+        }
+      ],
+      "route": true,
+      "note": "Temple first, then lunch in the historic centre"
+    },
+    "afternoon": {
+      "stops": [
+        {
+          "name": "Gyochon",
+          "lat": 35.8296451,
+          "lon": 129.2149218
+        },
+        {
+          "name": "Donggung and Wolji",
+          "lat": 35.8329008,
+          "lon": 129.2286349
+        }
+      ],
+      "route": true,
+      "note": "Walk or cycle through the historic centre, ending at Wolji Pond"
+    }
+  },
+  "chapters": [
+    {
+      "name": "Intro",
+      "segments": [
+        {
+          "voice": "One day in Gyeongju, from Wolji Pond reflections to hanok street food.",
+          "show": [
+            {
+              "photo_query": "Donggung Wolji night",
+              "require": [
+                "wolji"
+              ]
+            },
+            {
+              "photo_query": "Hwangnidan-gil food",
+              "require": [
+                "hwangnidan"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "I’ll show you the route, what to see at each stop, how to get around, and what to avoid.",
+          "show": [
+            {
+              "map": "overview"
+            }
+          ]
+        },
+        {
+          "voice": "The best finish is the palace pond after dark.",
+          "show": [
+            {
+              "photo_query": "Wolji Pond night",
+              "require": [
+                "wolji"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "Gyeongju in one full day.",
+          "show": [
+            {
+              "card": {
+                "big": "1 DAY",
+                "title": "Gyeongju: Temples, Tombs and Wolji",
+                "sub": "A practical route from morning to night"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "One day in Gyeongju",
+      "segments": [
+        {
+          "voice": "Gyeongju was the Silla kingdom’s capital for nearly a thousand years. This plan starts at a hillside temple, then explores the compact historic centre.",
+          "show": [
+            {
+              "card": {
+                "big": "GYEONGJU",
+                "title": "One day, from temple to pond",
+                "sub": "Morning, afternoon and evening"
+              }
+            }
+          ]
+        },
+        {
+          "voice": "Start at Bulguksa, return to the centre for lunch, then walk or cycle between the historic sights and finish at Wolji Pond.",
+          "show": [
+            {
+              "map": "afternoon"
+            }
+          ]
+        },
+        {
+          "voice": "Bulguksa is a UNESCO World Heritage temple on the slopes of Tohamsan, east of the city centre.",
+          "show": [
+            {
+              "image": "regional-gyeongju-culture-bulguksa.jpg"
+            }
+          ],
+          "label": {
+            "kicker": "DAY · MORNING",
+            "title": "Bulguksa Temple"
+          }
+        },
+        {
+          "voice": "Its stone bridges, terraces and pagodas date from the Silla era. Allow about an hour and a half to explore.",
+          "show": [
+            {
+              "photo_query": "Bulguksa stone pagoda",
+              "require": [
+                "bulguksa"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · MORNING",
+            "title": "Bulguksa Temple"
+          }
+        },
+        {
+          "voice": "Arrive early, before the tour buses. If you have the time and energy, continue higher up the mountain to Seokguram Grotto.",
+          "show": [
+            {
+              "photo_query": "Seokguram Grotto",
+              "require": [
+                "seokguram"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · MORNING",
+            "title": "Bulguksa Temple"
+          }
+        },
+        {
+          "voice": "Seokguram holds a Silla-era stone Buddha inside a man-made cave. A shuttle bus or hiking trail connects it with Bulguksa.",
+          "show": [
+            {
+              "photo_query": "Seokguram Buddha",
+              "require": [
+                "seokguram"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · MORNING",
+            "title": "Seokguram option"
+          }
+        },
+        {
+          "voice": "Head back into the historic centre for lunch on Hwangnidan-gil, a street of hanok-style restaurants, cafes and small shops beside the royal tombs.",
+          "show": [
+            {
+              "photo_query": "Hwangnidan-gil hanok",
+              "require": [
+                "hwangnidan"
+              ]
+            },
+            {
+              "photo_query": "Hwangnidan-gil cafe",
+              "require": [
+                "hwangnidan"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · LUNCH",
+            "title": "Hwangnidan-gil"
+          }
+        },
+        {
+          "voice": "It gets busy on weekends, so try eating a little early or late. Cafe Arae Heon is one option for coffee in a traditional-style building.",
+          "show": [
+            {
+              "photo_query": "Cafe Arae Heon",
+              "require": [
+                "arae"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · LUNCH",
+            "title": "Hwangnidan-gil"
+          }
+        },
+        {
+          "voice": "After lunch, follow the historic-centre loop. These sights are close together, and the centre is flat enough to explore on foot or by bicycle.",
+          "show": [
+            {
+              "map": "afternoon"
+            }
+          ]
+        },
+        {
+          "voice": "Daereungwon is a park of enormous grassy royal burial mounds. It gives you a striking sense of how the old capital sits inside the modern city.",
+          "show": [
+            {
+              "photo_query": "Daereungwon royal tombs",
+              "require": [
+                "daereungwon"
+              ]
+            },
+            {
+              "photo_query": "Gyeongju grassy tombs",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · AFTERNOON",
+            "title": "Daereungwon Tomb Complex"
+          }
+        },
+        {
+          "voice": "You can enter one tomb, Cheonmachong, to see how the tombs were built and replicas of objects found inside.",
+          "show": [
+            {
+              "photo_query": "Cheonmachong tomb",
+              "require": [
+                "cheonmachong"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · AFTERNOON",
+            "title": "Daereungwon Tomb Complex"
+          }
+        },
+        {
+          "voice": "Next, walk to Cheomseongdae, a stone tower from the seventh century. It is thought to be one of East Asia’s oldest surviving astronomical observatories.",
+          "show": [
+            {
+              "photo_query": "Cheomseongdae observatory",
+              "require": [
+                "cheomseongdae"
+              ]
+            },
+            {
+              "photo_query": "Cheomseongdae tower",
+              "require": [
+                "cheomseongdae"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · AFTERNOON",
+            "title": "Cheomseongdae"
+          }
+        },
+        {
+          "voice": "The fields around the tower are planted with seasonal flowers. The view changes through the year, so pause for a look as you pass.",
+          "show": [
+            {
+              "photo_query": "Cheomseongdae flowers",
+              "require": [
+                "cheomseongdae"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · AFTERNOON",
+            "title": "Cheomseongdae"
+          }
+        },
+        {
+          "voice": "Gyochon Traditional Village is a neighbourhood of restored hanok houses. Take a slow walk through its lanes and look for small museums and places to eat.",
+          "show": [
+            {
+              "photo_query": "Gyochon Traditional Village",
+              "require": [
+                "gyochon"
+              ]
+            },
+            {
+              "photo_query": "Gyochon hanok houses",
+              "require": [
+                "gyochon"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · AFTERNOON",
+            "title": "Gyochon Traditional Village"
+          }
+        },
+        {
+          "voice": "The village adds a quieter stretch to the day. You are still close to the other central sights, so there is no need to rush through it.",
+          "show": [
+            {
+              "photo_query": "Gyochon village lane",
+              "require": [
+                "gyochon"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · AFTERNOON",
+            "title": "Gyochon Traditional Village"
+          }
+        },
+        {
+          "voice": "From Gyochon, head to Woljeonggyo, a reconstructed covered wooden bridge over the stream. It is especially beautiful as the light begins to fade.",
+          "show": [
+            {
+              "image": "regional-gyeongju-travel-woljeonggyo-bridge.jpg"
+            },
+            {
+              "photo_query": "Woljeonggyo sunset",
+              "require": [
+                "woljeonggyo"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · SUNSET",
+            "title": "Woljeonggyo Bridge"
+          }
+        },
+        {
+          "voice": "Take time to see the bridge from the water’s edge. You can return after dark, when it is lit, or continue on to the evening’s final stop.",
+          "show": [
+            {
+              "photo_query": "Woljeonggyo evening",
+              "require": [
+                "woljeonggyo"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · SUNSET",
+            "title": "Woljeonggyo Bridge"
+          }
+        },
+        {
+          "voice": "If you want more history, the Gyeongju National Museum is a short walk south-east. Its collection includes treasures found in the tombs, including gold crowns.",
+          "show": [
+            {
+              "photo_query": "Gyeongju National Museum",
+              "require": [
+                "museum"
+              ]
+            },
+            {
+              "photo_query": "Gyeongju gold crown",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "OPTIONAL STOP",
+            "title": "Gyeongju National Museum"
+          }
+        },
+        {
+          "voice": "Allow at least an hour at the museum. Treat it as an extra rather than squeezing it into the central loop if you would rather keep the day relaxed.",
+          "show": [
+            {
+              "photo_query": "Gyeongju museum exhibit",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "OPTIONAL STOP",
+            "title": "Gyeongju National Museum"
+          }
+        },
+        {
+          "voice": "End at Donggung Palace and Wolji Pond, a former Silla royal palace site. The rebuilt pavilions look beautiful reflected in the water.",
+          "show": [
+            {
+              "image": "photo-own-gyeongju-wolji-night.jpg"
+            }
+          ],
+          "label": {
+            "kicker": "DAY · EVENING",
+            "title": "Donggung Palace and Wolji Pond"
+          }
+        },
+        {
+          "voice": "Arrive around sunset and stay after dark, when the pavilions are lit. This is one of the most photographed views in Korea.",
+          "show": [
+            {
+              "image": "photo-gyeongju-1-day-itinerary.jpg"
+            }
+          ],
+          "label": {
+            "kicker": "DAY · EVENING",
+            "title": "Donggung Palace and Wolji Pond"
+          }
+        },
+        {
+          "voice": "The night view is worth lingering over. Afterward, walk back toward Woljeonggyo or return to Hwangnidan-gil for dinner and a drink.",
+          "show": [
+            {
+              "photo_query": "Wolji Pond pavilion",
+              "require": [
+                "wolji"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · EVENING",
+            "title": "Donggung Palace and Wolji Pond"
+          }
+        },
+        {
+          "voice": "For a relaxed cocktail, the article suggests Bar Boon. Or simply choose a place on Hwangnidan-gil and enjoy the historic centre after dark.",
+          "show": [
+            {
+              "photo_query": "Hwangnidan-gil night",
+              "require": [
+                "hwangnidan"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "DAY · EVENING",
+            "title": "Dinner in the historic centre"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Getting around",
+      "segments": [
+        {
+          "voice": "Gyeongju is a useful stop between Seoul and Busan. From Seoul, the KTX to Singyeongju takes about two to two and a half hours.",
+          "show": [
+            {
+              "image": "photo-ktx-train-guide.jpg"
+            },
+            {
+              "photo_query": "Singyeongju Station",
+              "require": [
+                "singyeongju"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "Singyeongju Station is outside the city. Take a local bus or taxi into town, and check the current bus route on Naver Map or KakaoMap.",
+          "show": [
+            {
+              "image": "photo-seoul-bus-guide.jpg"
+            },
+            {
+              "image": "photo-kakao-t-taxi-korea.jpg"
+            }
+          ]
+        },
+        {
+          "voice": "From Busan, you can take the KTX or an intercity bus. The bus terminal is close to Gyeongju’s centre, which makes that option convenient for this route.",
+          "show": [
+            {
+              "photo_query": "Gyeongju bus terminal",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "Buses connect Bulguksa with the city centre. A taxi is faster if you are short on time, but check the current options before you go.",
+          "show": [
+            {
+              "photo_query": "Bulguksa local bus",
+              "require": [
+                "bulguksa"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "In the historic centre, walking or renting a bicycle works well. The sights are close together, and the centre is flat.",
+          "show": [
+            {
+              "photo_query": "Gyeongju rental bicycle",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Good to know",
+      "segments": [
+        {
+          "voice": "Spring and autumn are lovely times to visit. Cherry blossoms usually come in early April, while autumn colours arrive in late October and November.",
+          "show": [
+            {
+              "photo_query": "Gyeongju cherry blossoms",
+              "require": [
+                "gyeongju"
+              ]
+            },
+            {
+              "photo_query": "Gyeongju autumn leaves",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "Weekends can be busy on Hwangnidan-gil and at Donggung Palace and Wolji Pond. If you can, plan this route for a weekday.",
+          "show": [
+            {
+              "photo_query": "Hwangnidan-gil weekend",
+              "require": [
+                "hwangnidan"
+              ]
+            },
+            {
+              "photo_query": "Donggung Wolji visitors",
+              "require": [
+                "wolji"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "Sites and museums have their own opening hours and closing days. Check each one on the day, especially if you are planning to add the museum.",
+          "show": [
+            {
+              "photo_query": "Gyeongju museum entrance",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "One day covers Bulguksa and the main central sights. If you can stay overnight, a second day gives you more time for the hills and lakeside.",
+          "show": [
+            {
+              "photo_query": "Bomun Lake Gyeongju",
+              "require": [
+                "bomun"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "A second day could include Seokguram, Yangdong Folk Village or Bomun Lake. You can see more without trying to fit everything into one tiring day.",
+          "show": [
+            {
+              "photo_query": "Yangdong Folk Village",
+              "require": [
+                "yangdong"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mistakes to avoid",
+      "segments": [
+        {
+          "voice": "Keep these four things in mind: arriving late at Bulguksa, underestimating weekend crowds, trying to squeeze in every extra, and forgetting to check opening details.",
+          "show": [
+            {
+              "list": {
+                "heading": "Avoid these four snags",
+                "items": [
+                  "Arriving late at Bulguksa",
+                  "Ignoring weekend crowds",
+                  "Overloading the itinerary",
+                  "Skipping opening checks"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "voice": "First, get to Bulguksa early, before the tour buses. The temple is outside the centre, so leave room for the journey there and back.",
+          "show": [
+            {
+              "photo_query": "Bulguksa morning temple",
+              "require": [
+                "bulguksa"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "Second, expect Hwangnidan-gil and Wolji Pond to be busier at weekends. Shift your meal time a little, or choose a weekday if you have the choice.",
+          "show": [
+            {
+              "photo_query": "Hwangnidan-gil crowd",
+              "require": [
+                "hwangnidan"
+              ]
+            },
+            {
+              "photo_query": "Wolji Pond evening visitors",
+              "require": [
+                "wolji"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "Third, Seokguram and the National Museum are useful additions, not mandatory stops. Choose the extras that matter most to you and keep the main route comfortable.",
+          "show": [
+            {
+              "photo_query": "Seokguram mountain temple",
+              "require": [
+                "seokguram"
+              ]
+            },
+            {
+              "photo_query": "Gyeongju museum gallery",
+              "require": [
+                "museum"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "Finally, do not assume every site follows the same schedule. Check hours, closing days and current transport routes before setting out.",
+          "show": [
+            {
+              "photo_query": "Gyeongju historic site entrance",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quick questions",
+      "segments": [
+        {
+          "voice": "Is one day enough? Yes. A full day covers Bulguksa and the main sights in the centre. Two days let you add more without rushing.",
+          "show": [
+            {
+              "photo_query": "Gyeongju historic centre",
+              "require": [
+                "gyeongju"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "Q&A",
+            "title": "Is one day enough?"
+          }
+        },
+        {
+          "voice": "How do you get from Seoul? Take the KTX to Singyeongju Station. The journey takes about two to two and a half hours, then continue by bus or taxi.",
+          "show": [
+            {
+              "card": {
+                "big": "Q&A",
+                "title": "How do I get from Seoul?",
+                "sub": "Korea Plainly"
+              }
+            }
+          ],
+          "label": {
+            "kicker": "Q&A",
+            "title": "How do I get from Seoul?"
+          }
+        },
+        {
+          "voice": "When is Wolji Pond best? Go around sunset and stay after dark, when the pavilions are lit and reflected in the water.",
+          "show": [
+            {
+              "photo_query": "Wolji Pond reflection",
+              "require": [
+                "wolji"
+              ]
+            }
+          ],
+          "label": {
+            "kicker": "Q&A",
+            "title": "When should I visit Wolji?"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Summary",
+      "segments": [
+        {
+          "voice": "The simple plan: Bulguksa in the morning, lunch on Hwangnidan-gil, tombs and historic lanes in the afternoon, then Wolji Pond after dark.",
+          "show": [
+            {
+              "list": {
+                "heading": "Your one-day Gyeongju route",
+                "items": [
+                  "Morning: Bulguksa",
+                  "Lunch: Hwangnidan-gil",
+                  "Afternoon: tombs, tower and Gyochon",
+                  "Evening: Wolji Pond"
+                ]
+              }
+            },
+            {
+              "photo_query": "Wolji Pond night view",
+              "require": [
+                "wolji"
+              ]
+            }
+          ]
+        },
+        {
+          "voice": "The full guide, with maps and links for every stop, is free at Korea Plainly dot com. The link is at the top of the description. If this helped, subscribe for more plain, practical guides to Korea.",
+          "show": [
+            {
+              "card": {
+                "big": "KOREA PLAINLY",
+                "title": "The full guide is in the description",
+                "sub": "korea-plainly.com"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "article": "gyeongju-1-day-itinerary",
+  "music": "Laid Back Guitars",
+  "fallback": "photo-gyeongju-1-day-itinerary.jpg",
+  "thumb_photo": "photo-gyeongju-1-day-itinerary.jpg"
+}
