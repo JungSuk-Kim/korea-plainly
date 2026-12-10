@@ -1,0 +1,56 @@
+{
+  "article": "korea-in-march",
+  "fallback": "photo-korea-in-march.jpg",
+  "title": "Korea in March: Don't Skip Warm Layers",
+  "summary": "Can you skip warm layers in Korea in March? Learn what to pack, when to look for Jeju canola, and how to prepare for cold snaps and fine dust.",
+  "hashtags": "#Korea #KoreaTravel #Seoul #Jeju #MarchInKorea",
+  "music": "Daily Beetle",
+  "format": "quiz",
+  "partner": null,
+  "slides": [
+    {
+      "kicker": "MARCH QUIZ",
+      "title": "MARCH: SKIP WARM LAYERS?",
+      "sub": "Can you leave the warm layer behind?",
+      "voice": "Korea in March: can you skip the warm layer?",
+      "ai_image": "A simple illustration of an open suitcase with a single light shirt inside, beside a folded warm sweater and scarf. No text, no logos, no faces.",
+      "image": "photo-korea-packing-list.jpg"
+    },
+    {
+      "kicker": "THE ANSWER",
+      "title": "Pack Layers, Not Just One",
+      "sub": "Warm coat, sweater, scarf; layers to remove",
+      "voice": "No. Early March needs a warm coat, sweater, and scarf. Later, switch to a windproof jacket over a hoodie or knit.",
+      "ai_image": "A simple clothing illustration showing a warm coat, sweater, scarf, hoodie, and windproof jacket arranged in layers. No text, no logos, no faces.",
+      "image": "photo-korea-in-january.jpg"
+    },
+    {
+      "kicker": "BLOSSOMS",
+      "title": "Follow The First Flowers",
+      "sub": "Jeju canola peaks March into April",
+      "voice": "Jeju’s canola peaks from March into April. Seoul’s cherry blossoms usually wait until early April.",
+      "image": "photo-korea-in-march.jpg"
+    },
+    {
+      "kicker": "CHECK DAILY",
+      "title": "Cold Snap + Fine Dust",
+      "sub": "Check dust levels; mask on bad days",
+      "voice": "March can snap cold again, and fine dust starts. Check AirKorea each morning; carry a KF ninety-four mask for bad days.",
+      "photo_query": "KF94 dust mask Korea",
+      "require": [
+        "kf94"
+      ]
+    },
+    {
+      "end": true,
+      "title": "New Korea tips",
+      "sub": "Five days a week",
+      "voice": "Subscribe for more Korea tips five days a week."
+    }
+  ],
+  "thumb": {
+    "plain": true,
+    "line1": "MARCH: SKIP WARM LAY",
+    "line2": ""
+  }
+}
