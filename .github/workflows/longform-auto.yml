@@ -39,7 +39,10 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
-          spec=$(python scripts/write_longform.py ${{ inputs.article }} | tail -1)
+          # fail loudly (a 429 'no credits' on 1 Dec 2026 showed as a green run that uploaded nothing)
+          python scripts/write_longform.py ${{ inputs.article }} > out.txt 2> err.txt || {
+            echo "::error::script writer failed: $(tail -c 600 err.txt | tr '\n' ' ')"; exit 1; }
+          spec=$(tail -1 out.txt)
           echo "$spec"
           case "$spec" in content/longform/*.json) echo "spec=$spec" >> "$GITHUB_OUTPUT"; echo "slug=$(basename "$spec" .json)" >> "$GITHUB_OUTPUT";; esac
       - name: Render
