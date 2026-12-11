@@ -25,6 +25,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://korea-plainly.com"
+
+
+def utm(url, source, medium="social", campaign=""):
+    """Tag a site link with where it was shared, so Analytics shows it instead of "(direct)" (12 Dec 2026).
+    Pages carry a canonical URL, so the tags do not create duplicate pages for Google."""
+    q = f"utm_source={source}&utm_medium={medium}" + (f"&utm_campaign={campaign}" if campaign else "")
+    return url + ("&" if "?" in url else "?") + q
 STATE = ROOT / "content" / "social_posted.json"
 HASHTAGS = ["KoreaTravel", "Korea"]
 
@@ -103,7 +110,7 @@ def thumbnail(image, max_bytes=950_000):
 
 def bluesky_text(a):
     """Post text plus facets (clickable link and hashtags). Bluesky allows 300 characters."""
-    url = f"{BASE}/{a['slug']}.html"
+    url = utm(f"{BASE}/{a['slug']}.html", "bluesky", campaign=a["slug"])
     tags = " ".join("#" + t for t in HASHTAGS)
     room = 300 - len(url) - len(tags) - 4
     title = shorten(a["title"], 120)
@@ -141,7 +148,7 @@ def link_facets(text, urls, tags):
 
 def video_text(v):
     """A video post: what it is, the YouTube link (shown as a player card) and the guide on the site."""
-    guide = f"{BASE}/{v['slug']}.html"
+    guide = utm(f"{BASE}/{v['slug']}.html", "bluesky", campaign=v["slug"])
     tags = HASHTAGS + ["KoreaPlainly"]
     kind = "New video" if v["long"] else "New one-minute video"
     head = f"{kind}: {shorten(v['title'], 110)}"

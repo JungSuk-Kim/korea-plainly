@@ -114,7 +114,7 @@ Analytics calls retry on 5xx/429; if they still fail, the last good numbers are 
 `content/keyword_ideas.json`: "gaps" (common searches with no page) feed new topics, "retitle" feeds title fixes.
 Daily Publish runs `refill_topics.py` before the guide: under 7 unused topics, it asks the model to choose new ones
 from the gaps (plus a seasonal one) and appends them to `content/topics.json` (searched phrase kept as `"query"`).
-Every description starts with the link to the free guide (`scripts/video_text.py`); to retitle videos already on
+Every description starts with the link to the free guide (`scripts/video_text.py`; since 12 Dec 2026 all shared site links carry utm tags: `video_text.site_link` for YouTube, `post_social.utm` for Facebook, Threads and Bluesky, so Analytics stops lumping them into "(direct)"; the Instagram bio link is set by hand); to retitle videos already on
 YouTube, list them in `content/shorts/retitle.json` and run the "YouTube titles" workflow (`youtube_meta.py`).
 
 ## Checking the bots

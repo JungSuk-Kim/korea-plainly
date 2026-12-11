@@ -29,7 +29,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from post_social import BASE, STATE, articles, read, shorten, videos  # noqa: E402
+from post_social import BASE, STATE, articles, read, shorten, utm, videos  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 GV = "v23.0"
@@ -205,11 +205,13 @@ def run_videos(state, limit, dry):
     if not todo:
         print("meta videos: nothing new")
     for v in todo:
-        guide = f"{BASE}/{v['slug']}.html"
+        page = f"{BASE}/{v['slug']}.html"
+        guide = utm(page, "facebook", campaign=v["slug"])
+        th_guide = utm(page, "threads", campaign=v["slug"])
         tags = hashtags(v)
         ig_caption = f"{v['title']}\n\n{v['desc']}\n\nThe full guide is free on korea-plainly.com (link in bio).\n\n{tags}"
         fb_text = f"{v['title']}\n\n{v['desc']}\n\nFull guide: {guide}\n\n{tags}"
-        th_text = f"{'New video' if v['long'] else 'New one-minute video'}: {v['title']}\n\nWatch: {v['youtube']}\nFull guide: {guide}"
+        th_text = f"{'New video' if v['long'] else 'New one-minute video'}: {v['title']}\n\nWatch: {v['youtube']}\nFull guide: {th_guide}"
         if dry:
             print("--- video", v["key"], v["slug"], "\n", ig_caption, "\n", th_text)
             continue
@@ -220,7 +222,7 @@ def run_videos(state, limit, dry):
                             "Reel and Page video wait for it")
             if E.get("THREADS_ACCESS_TOKEN") and v["key"] not in done["threads_videos"]:
                 try:
-                    done["threads_videos"][v["key"]] = stamp(threads_post(th_text, guide))
+                    done["threads_videos"][v["key"]] = stamp(threads_post(th_text, th_guide))
                     note("notice", f"threads_videos: shared {v['slug']} ({v['key']})")
                 except Exception as e:
                     note("error", f"threads_videos: could not share {v['slug']}: {e}")
@@ -234,7 +236,7 @@ def run_videos(state, limit, dry):
         for key, ok, fn in (("facebook_videos", lambda: E.get("FB_PAGE_TOKEN") and data, lambda: facebook_video(v, data, fb_text)),
                             ("instagram_videos", lambda: not v["long"] and E.get("IG_ACCESS_TOKEN") and (data or fb_ref()),
                              lambda: instagram_reel(release_url(v, data) if data else fb_video_source(fb_ref()), ig_caption)),
-                            ("threads_videos", lambda: E.get("THREADS_ACCESS_TOKEN"), lambda: threads_post(th_text, guide))):
+                            ("threads_videos", lambda: E.get("THREADS_ACCESS_TOKEN"), lambda: threads_post(th_text, th_guide))):
             if v["key"] in done[key]:
                 continue
             if not ok():
@@ -257,7 +259,7 @@ def run_articles(state, limit, dry):
         done = state.setdefault(key, {})
         todo = [a for a in articles() if a["slug"] not in done][:limit]
         for a in todo:
-            url = f"{BASE}/{a['slug']}.html"
+            url = utm(f"{BASE}/{a['slug']}.html", key, campaign=a["slug"])
             text = f"{a['title']}\n\n{shorten(a['desc'], 300)}\n\n{url}\n\n{TAGS}" if key == "facebook" else \
                    f"{shorten(a['title'], 120)}\n\n{shorten(a['desc'], 280)}"
             if dry:

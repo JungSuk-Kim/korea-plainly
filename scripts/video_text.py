@@ -30,11 +30,16 @@ def booking(article):
             + [f"{link[0]}: {tracked(link, conf)[0]}" for link in entry["links"][:2]] + [""])
 
 
+def site_link(path="", campaign=""):
+    """Site links in YouTube descriptions carry utm tags so Analytics shows YouTube, not "(direct)" (12 Dec 2026)."""
+    return f"{SITE}/{path}?utm_source=youtube&utm_medium=video" + (f"&utm_campaign={campaign}" if campaign else "")
+
+
 def header(article, summary, links=False):
-    return [f"Free full guide, with maps and tips: {SITE}/{article}.html", "",
+    return [f"Free full guide, with maps and tips: {site_link(article + '.html', article)}", "",
             summary.strip(), ""] + (booking(article) if links else []) + [
             f"New Korea travel videos every week, subscribe: {CHANNEL}",
-            f"More plain, practical Korea guides: {SITE}", ""]
+            f"More plain, practical Korea guides: {site_link()}", ""]
 
 
 def refresh(text, article, summary, links=False):
