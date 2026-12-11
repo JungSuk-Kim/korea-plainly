@@ -81,6 +81,7 @@ question openings), formats rotate (`PLAIN_FORMATS`), and the prompt lists the h
 8 Dec 2026, owner's call, the weekly plan: hand-made "Korea vs" Shorts Mon/Wed/Fri 22:00 KST, automatic Shorts
 Tue/Thu (`shorts-auto.yml` cron `7 1 * * 2,4`, 10:07 KST), long-form on Sunday (`longform-auto.yml` cron `23 1 * * 0`).
 Hand-made "Korea vs" comparison Shorts (Sat/Sun 22:00 KST from 28 Nov, Mon/Wed/Fri from 9 Dec) are uploaded by hand, outside this queue.
+12 Dec 2026, owner's call: a hand-made comparison long-form (Seoul vs Tokyo prices) takes the 13 Dec Sunday slot as a test against the automatic long-form; a Sunday (KST date) listed in `content/longform_skip` makes the scheduled "Long-form video (weekly)" run skip. Record a hand-made long-form in `uploads.json` as `"handmade-long-<id>"` with `"format": "long"` and `"handmade": true`.
 After uploading one, record it so the site, Reels, Facebook and Threads pick it up: add to `content/shorts/uploads.json`
 `"handmade-<youtube id>": {"article": "<guide slug>", "youtube": "<id>", "status": "private", "uploaded": "<ISO time>",
 "title": "<title>", "seconds": <length>, "handmade": true}` (the hourly check turns it public on the site, using YouTube's

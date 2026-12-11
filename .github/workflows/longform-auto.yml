@@ -1,6 +1,6 @@
 name: Long-form video (weekly)
 
-# Tuesdays 10:23 KST: write a long-form script from the next article (content/longform/queue.json),
+# Sundays 10:23 KST: write a long-form script from the next article (content/longform/queue.json),
 # render it (maps, Kkachi, subtitles, music) and upload it to YouTube as PRIVATE for the owner to check.
 # "Shorts (automatic)" checks every hour and adds it to its article once it is public.
 on:
@@ -39,6 +39,9 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
+          # a hand-made long-form takes this week's slot: list its Sunday (KST) in content/longform_skip
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -qx "$(TZ=Asia/Seoul date +%F)" content/longform_skip 2>/dev/null; then
+            echo "Skipped: hand-made long-form this week (content/longform_skip)"; exit 0; fi
           # fail loudly (a 429 'no credits' on 1 Dec 2026 showed as a green run that uploaded nothing)
           python scripts/write_longform.py ${{ inputs.article }} > out.txt 2> err.txt || {
             echo "::error::script writer failed: $(tail -c 600 err.txt | tr '\n' ' ')"; exit 1; }
