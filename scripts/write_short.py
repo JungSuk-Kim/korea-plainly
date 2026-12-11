@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SHORTS = ROOT / "content" / "shorts"
 QUEUE = SHORTS / "queue.json"
 MODEL = os.environ.get("OPENAI_MODEL", "gpt-6-luna").strip()
-MAX_WORDS = 68           # content narration; with the outro about 30-38 s (our best Short, Korea in November, was 37 s)
+MAX_WORDS = 50           # 12 Dec 2026: 25-30 s like the hand-made Shorts that work (62-151% watched vs our 30-40%)
 MAX_SLIDES = 5           # content slides, before the outro
 TRACKS = json.loads((SHORTS / "music.json").read_text(encoding="utf-8"))["tracks"]
 # 30 Nov 2026: every Short is a Korea-vs-home comparison, but the build changes from one Short to the next (YouTube
@@ -118,8 +118,14 @@ Return JSON only, in this form:
 This Short's structure: {format}
 {compare_intro}
 Rules:
-- 4 or 5 slides, 30-38 seconds in total (the subscribe ending is included in that). Viewers swipe away fast, so
-  every second must earn its place.
+- 4 slides, 25-30 seconds in total (the subscribe ending is included in that). Viewers swipe away fast, so
+  every second must earn its place. (12 Dec 2026: our hand-made Shorts at 25-37 s are watched 62-151% through and
+  reach 300-1,400 views; our 35-54 s automatic ones are watched 25-40% and stop at about 100.)
+- The FIRST FRAME must make people stop: the hook slide's on-screen "title" is a concrete number or price from the
+  article in big words ("₩1,500 subway ride", "3 cards you need", "-10°C in January"), never a general title.
+- Give every slide a "clip_query": 2-5 words for a short moving stock clip of exactly what that slide shows, in
+  Korea ("Seoul subway gate", "Korean street food stall", "snow Seoul street"). Moving footage holds viewers better
+  than still photos.
 - Slide 1 is the hook, and the first two seconds decide everything (most viewers who leave do so in the first
   five seconds). Its "voice" is at most 10 spoken words: a concrete promise, or a mistake to avoid, that names the
   viewer's own problem with THIS place or topic. Model: "Korea in November swings from autumn to winter. Pack layers."
@@ -415,7 +421,7 @@ def write(slug):
     slides = []
     for s in spec["slides"][:MAX_SLIDES]:  # extras dropped from the end, before the outro
         vs = clean_vs(s.get("vs")) if COMPARE else None
-        s = {k: v for k, v in s.items() if k in ("kicker", "title", "sub", "voice", "image", "photo_query", "require",
+        s = {k: v for k, v in s.items() if k in ("kicker", "title", "sub", "voice", "image", "photo_query", "require", "clip_query",
                                                   "ai_image")}
         if vs:
             s["vs"] = vs

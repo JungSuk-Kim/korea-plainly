@@ -77,6 +77,7 @@ on again only with `KP_SHORTS_COMPARE=1`). By 7 Dec the hand-made comparisons ha
 "vs US" ones 112-198 (one repeated the hand-made tipping topic), so comparisons stay hand-made and automatic Shorts are
 plain Korea Shorts again: no "vs", plain one-photo thumbnail, titles open with the search words (no "Stop", "Don't" or
 question openings), formats rotate (`PLAIN_FORMATS`), and the prompt lists the hand-made titles so they are not repeated.
+12 Dec 2026, owner's call (hand-made Shorts are watched 62-151% through, automatic ones 25-40%): automatic Shorts are 4 slides, 25-30 s (`MAX_WORDS` 50); the first frame is only the hook, a concrete number or price in big yellow type (no series line, no Kkachi until slide 2); every slide has a `clip_query` and a checked Pixabay clip is tried first, the photo is the fallback.
 8 Dec 2026, owner's call, the weekly plan: hand-made "Korea vs" Shorts Mon/Wed/Fri 22:00 KST, automatic Shorts
 Tue/Thu (`shorts-auto.yml` cron `7 1 * * 2,4`, 10:07 KST), long-form on Sunday (`longform-auto.yml` cron `23 1 * * 0`).
 Hand-made "Korea vs" comparison Shorts (Sat/Sun 22:00 KST from 28 Nov, Mon/Wed/Fri from 9 Dec) are uploaded by hand, outside this queue.

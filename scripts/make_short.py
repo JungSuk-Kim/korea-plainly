@@ -123,9 +123,10 @@ def caption_overlay(slide, path, series=None):
         d.rounded_rectangle([80, y - 4, 80 + kw + 36, y + 56], radius=10, fill=RED)
         d.text((98, y + 4), kicker, font=font(40), fill=WHITE)
     y += 84
-    for line in wrap(d, slide["title"], font(92), SAFE_RIGHT - 80):
-        d.text((80, y), line, font=font(92), fill=WHITE)
-        y += 100
+    big = 132 if slide.get("hook") else 92   # 12 Dec 2026: the hook's number is the biggest thing on the first frame
+    for line in wrap(d, slide["title"], font(big), SAFE_RIGHT - 80):
+        d.text((80, y), line, font=font(big), fill=(255, 214, 10) if slide.get("hook") else WHITE)
+        y += big + 8
     y += 12
     for line in wrap(d, slide.get("sub", ""), font(50, False), SAFE_RIGHT - 80):
         d.text((80, y), line, font=font(50, False), fill=CREAM)
@@ -567,6 +568,8 @@ def run(cmd):
 
 def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False, korea_label="KOREA"):
     seg = tmp / f"seg{i:02d}.mp4"
+    if i == 0:   # 12 Dec 2026: nothing but the hook on the first frame (Kkachi joins from slide 2)
+        mascot = False
     audio = None
     if voice and slide.get("voice"):
         audio = tmp / f"voice{i:02d}.mp3"
@@ -620,7 +623,7 @@ def segment(slide, i, tmp, voice, mascot=False, series=None, follow=False, korea
     if moving:
         pan = Image.new("RGB", (W, H))
     over = tmp / f"cap{i:02d}.png"
-    caption_overlay(slide, over, series)
+    caption_overlay(dict(slide, hook=(i == 0)), over, series)
     travel = max(pan.width - W, 0)
     x = f"min({travel},{travel}*t/{dur:.2f})" if i % 2 == 0 else f"max(0,{travel}-{travel}*t/{dur:.2f})"
     chain, last = sub_chain(subs, 3, "base")
@@ -755,13 +758,15 @@ def main():
                                 print(f"note: Commons photo for {q!r} does not fit; using a text card")
                         except SystemExit as e:   # no free photo of the home side: a plain card says it instead
                             print(f"warning: {e}")
-                if s.get("photo_query") and not s.get("image"):   # the Korea side: a moving clip if one is checked
-                    c = stock_clip(f'{s["photo_query"]} (in Korea)', s.get("require", ()), clips)
+                cq = s.get("clip_query") or (s.get("photo_query") if not s.get("image") else None)
+                if cq and not s.get("end"):   # moving footage first, on every slide (12 Dec 2026), photo as fallback
+                    c = stock_clip(f'{cq} (in Korea)', s.get("require", ()) if cq == s.get("photo_query") else (), clips)
                     if c:
                         s["clip"] = str(c.relative_to(ROOT))
                         clips.add(s["clip"])
         mascot = spec.get("mascot", True) and (MASCOT_DIR / "kkachi_closed.png").exists()
-        series = f"{SERIES}  #{episode(Path(args.spec).stem)}" if spec.get("series", True) else None
+        # 12 Dec 2026: no series line on the first frame; the hook alone has to stop the scroll
+        series = f"{SERIES}  #{episode(Path(args.spec).stem)}" if spec.get("series", False) else None
         body = [i for i, s in enumerate(spec["slides"]) if not s.get("end")]
         mid = body[len(body) // 2] if len(body) > 1 else None
         kl = (spec.get("thumb") or {}).get("korea", "KOREA")
