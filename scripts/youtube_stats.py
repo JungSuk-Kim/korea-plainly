@@ -118,10 +118,13 @@ def main():
     print(f"::notice::YouTube token scopes: {', '.join(x.rsplit('/', 1)[-1] for x in scopes) or 'unknown'}")
     out = {"updated": datetime.now(KST).isoformat(timespec="minutes"), "analytics": False, "videos": [],
            "scopes": [x.rsplit("/", 1)[-1] for x in scopes]}
-    r = requests.get(f"{DATA}/videos", headers=auth, timeout=30,
-                     params={"part": "statistics,status", "id": ",".join(videos)})
-    r.raise_for_status()
-    stats = {i["id"]: i for i in r.json().get("items", [])}
+    stats = {}
+    ids = list(videos)
+    for i in range(0, len(ids), 50):   # videos.list takes at most 50 ids per call
+        r = requests.get(f"{DATA}/videos", headers=auth, timeout=30,
+                         params={"part": "statistics,status", "id": ",".join(ids[i:i + 50])})
+        r.raise_for_status()
+        stats.update({x["id"]: x for x in r.json().get("items", [])})
     ch = requests.get(f"{DATA}/channels", headers=auth, timeout=30, params={"part": "statistics", "mine": "true"})
     if ch.status_code == 200 and ch.json().get("items"):
         cs = ch.json()["items"][0].get("statistics", {})
