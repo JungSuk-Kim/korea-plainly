@@ -435,5 +435,17 @@
     "poster": "img/video-naver-map-vs-google-maps-korea.jpg",
     "description": "Google Maps in Korea: 3 Things Americans Get Wrong: the short version of our guide.",
     "caption": "Watch the one-minute version"
-  }
+  },
+  "gyeongju-1-day-itinerary": [
+    {
+      "youtube": "ZTRYtwUvHow",
+      "title": "Gyeongju One Day Itinerary: Temples, Tombs and Wolji Pond",
+      "uploaded": "2026-12-10T23:45:31+09:00",
+      "seconds": 476,
+      "poster": "img/video-gyeongju-1-day-itinerary-long.jpg",
+      "format": "long",
+      "description": "Gyeongju One Day Itinerary: Temples, Tombs and Wolji Pond: the full guide as a video.",
+      "caption": "Watch the whole guide, with maps (8 minutes)"
+    }
+  ]
 }
