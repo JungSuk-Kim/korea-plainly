@@ -151,8 +151,10 @@ def video_text(v):
     guide = utm(f"{BASE}/{v['slug']}.html", "bluesky", campaign=v["slug"])
     tags = HASHTAGS + ["KoreaPlainly"]
     kind = "New video" if v["long"] else "New one-minute video"
-    head = f"{kind}: {shorten(v['title'], 110)}"
-    text = f"{head}\n\nWatch: {v['youtube']}\nFull guide: {guide}\n" + " ".join("#" + t for t in tags)
+    rest = f"\n\nWatch: {v['youtube']}\nFull guide: {guide}\n" + " ".join("#" + t for t in tags)
+    # Bluesky allows 300 characters; the utm-tagged guide link is long, so the title gives way.
+    head = f"{kind}: {shorten(v['title'], min(110, 300 - len(rest) - len(kind) - 2))}"
+    text = head + rest
     return text, link_facets(text, [v["youtube"], guide], tags)
 
 
