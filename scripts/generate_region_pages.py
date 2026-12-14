@@ -10,6 +10,7 @@ INTROS = json.loads(INTROS_FILE.read_text(encoding="utf-8")) if INTROS_FILE.exis
 OVERVIEWS = json.loads(OVERVIEWS_FILE.read_text(encoding="utf-8")) if OVERVIEWS_FILE.exists() else {}
 PLACES_FILE = ROOT / "content" / "region_places.json"       # the places list on each region page (name, Korean name, why go)
 PLACES = json.loads(PLACES_FILE.read_text(encoding="utf-8")) if PLACES_FILE.exists() else {}
+TIPS_FILE = ROOT / "content" / "region_tips.json"         # the owner's own tip per region ("From my own trips" box)
 PHOTOS_FILE = ROOT / "content" / "region_photos.json"       # one credited photo per region (scripts/region_photos.py)
 PHOTOS = json.loads(PHOTOS_FILE.read_text(encoding="utf-8")) if PHOTOS_FILE.exists() else {}
 # first-timer pages linked in one sentence at the top of "Planning a trip to ..." (only if the page exists)
@@ -77,6 +78,18 @@ def more_photos(slug):
                        'color:#62635f;margin-top:6px;text-align:center">{} Photo: Jungsuk Kim</figcaption></figure>'.format(
                            esc(e["file"]), esc(e.get("alt", "")), esc(e.get("caption", ""))))
     return "".join(out)
+
+
+def own_tip(slug):
+    """The owner's own words about a region, in the same box the guides use. Never write one he did not give."""
+    tips = json.loads(TIPS_FILE.read_text(encoding="utf-8")) if TIPS_FILE.exists() else {}
+    t = tips.get(slug)
+    if not t:
+        return ""
+    return ('<aside class="kp-own-tip" style="max-width:760px;margin:40px 0 0;padding:16px 18px;border-left:4px solid #c9413a;'
+            'background:#fffdf8;border-radius:10px"><p style="margin:0 0 6px;font-size:13px;letter-spacing:.08em;font-weight:700;'
+            'color:#c9413a">FROM MY OWN TRIPS</p><p style="margin:0">{}</p><p style="margin:8px 0 0;font-size:14px;color:#62635f">'
+            '&mdash; Jungsuk Kim, Korea Plainly</p></aside>').format(esc(t))
 
 
 def places(slug, name):
@@ -163,7 +176,7 @@ h1{{font-size:clamp(44px,8vw,82px);line-height:1;margin:12px 0}}.intro{{max-widt
     overview = ('<section class="overview"><h2>Planning a trip to {}</h2>{}{}</section>'.format(
         esc(name), start_links(slug, name), "".join("<h3>{}</h3><p>{}</p>".format(esc(h), esc(t)) for h, t in ov)) if ov else "")
     return template.format(name=esc(name),title=esc(hub_title(name)),slug=esc(slug),grid=grid,chips=chips,intro=esc(intro),
-                           hero=hero(slug, name),places=places(slug, name) + more_photos(slug),
+                           hero=hero(slug, name),places=own_tip(slug) + places(slug, name) + more_photos(slug),
                            plans=plans,description=esc(description),overview=overview)
 
 data = json.loads(REGION_FILE.read_text(encoding="utf-8"))
