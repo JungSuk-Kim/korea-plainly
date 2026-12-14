@@ -23,7 +23,7 @@ DEFAULT_OG_IMAGE = f"{BASE}/og-default.jpg"
 
 THIN_WORDS = 80   # visible words inside <main>
 MIN_CARDS = 3     # "Read guide" cards on a hub
-PROTECTED = {"index.html", "about.html", "contact.html", "privacy.html",
+PROTECTED = {"index.html", "about.html", "contact.html", "privacy.html", "editorial-policy.html",
              "guides.html", "regions.html", "404.html"}
 MARK = 'data-kp="thin-hub"'
 NOINDEX_TAG = f'<meta name="robots" content="noindex,follow" {MARK}>'
