@@ -1,0 +1,67 @@
+{
+  "article": "how-to-order-korean-food",
+  "fallback": "photo-how-to-order-korean-food.jpg",
+  "title": "Korean Restaurant Ordering: 3 Easy Ways to Order",
+  "summary": "Learn how ordering works in Korean restaurants, from choosing an order method to paying at the counter. These simple steps make your first meal easier.",
+  "hashtags": "#KoreaTravel #KoreanFood #KoreaTravelTips #SeoulTravel #FirstTimeInKorea",
+  "music": "Carefree",
+  "format": "steps",
+  "partner": null,
+  "slides": [
+    {
+      "kicker": "KOREAN FOOD",
+      "title": "3 WAYS TO ORDER",
+      "sub": "Know what to look for when you arrive",
+      "voice": "Korean restaurants: three ways to order. Spot yours.",
+      "photo_query": "Korean restaurant entrance kiosk",
+      "require": [
+        "restaurant",
+        "kiosk"
+      ],
+      "clip_query": "Korean restaurant kiosk"
+    },
+    {
+      "kicker": "ORDER",
+      "title": "Pick Your Order Method",
+      "sub": "Call button, table tablet, or entrance kiosk",
+      "voice": "Use a table button, table tablet, or entrance kiosk. Look for English.",
+      "photo_query": "Korean restaurant table call button",
+      "require": [
+        "restaurant",
+        "button"
+      ],
+      "clip_query": "restaurant call button"
+    },
+    {
+      "kicker": "AT THE TABLE",
+      "title": "Help Yourself to Sides",
+      "sub": "Banchan comes with the meal; refills are usually free",
+      "voice": "Banchan comes with the meal; refills are usually free. Water may be self-service.",
+      "image": "photo-own-banchan-table.jpg",
+      "clip_query": "Korean banchan table"
+    },
+    {
+      "kicker": "CHECK OUT",
+      "title": "Pay at the Counter",
+      "sub": "Say “gyesan halgeyo” when you’re ready to pay",
+      "voice": "Pay at the counter: “gyesan halgeyo.” Cards are widely accepted.",
+      "photo_query": "Korean restaurant payment counter",
+      "require": [
+        "restaurant",
+        "counter"
+      ],
+      "clip_query": "Korean restaurant counter"
+    },
+    {
+      "end": true,
+      "title": "New Korea tips",
+      "sub": "Five days a week",
+      "voice": "Subscribe for more Korea tips five days a week."
+    }
+  ],
+  "thumb": {
+    "plain": true,
+    "line1": "3 WAYS TO ORDER",
+    "line2": ""
+  }
+}
