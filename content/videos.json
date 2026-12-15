@@ -114,15 +114,26 @@
       "place": "end"
     }
   ],
-  "korea-in-december": {
-    "youtube": "apUaMdk-ycI",
-    "title": "Korea in December: What to Wear and Do",
-    "uploaded": "2026-10-23T14:55:27+09:00",
-    "seconds": 34,
-    "poster": "img/video-korea-in-december.jpg",
-    "description": "Korea in December: What to Wear and Do: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "korea-in-december": [
+    {
+      "youtube": "apUaMdk-ycI",
+      "title": "Korea in December: What to Wear and Do",
+      "uploaded": "2026-10-23T14:55:27+09:00",
+      "seconds": 34,
+      "poster": "img/video-korea-in-december.jpg",
+      "description": "Korea in December: What to Wear and Do: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "qHLmYnzgoSI",
+      "title": "Seoul in December vs Manila: What to Pack (25°C Colder)",
+      "uploaded": "2026-12-14T22:00:00+09:00",
+      "seconds": 28,
+      "poster": "img/video-korea-in-december.jpg",
+      "description": "Seoul in December vs Manila: What to Pack (25°C Colder): the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "korea-in-january": {
     "youtube": "mJRA6nV6VJs",
     "title": "Korea In January: What To Pack And Do",
