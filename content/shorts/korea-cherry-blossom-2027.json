@@ -1,0 +1,60 @@
+{
+  "article": "korea-cherry-blossom-2027",
+  "fallback": "photo-korea-cherry-blossom-2027.jpg",
+  "title": "Korea Cherry Blossoms 2027: 3 Timing Mistakes",
+  "summary": "Cherry blossoms move from Jeju north through Korea over about two weeks. Learn when to check bloom dates, how to beat Jinhae crowds, and what to pack.",
+  "hashtags": "#Korea #KoreaTravel #CherryBlossoms #SpringInKorea #Jinhae",
+  "music": "Laid Back Guitars",
+  "format": "mistakes",
+  "partner": null,
+  "slides": [
+    {
+      "kicker": "SPRING 2027",
+      "title": "3 WEEKS: FOLLOW BLOOM NORTH",
+      "sub": "Travel south to north with the bloom",
+      "voice": "Korea cherry blossoms shift north over three weeks. Travel north.",
+      "image": "photo-own-spring-blossom.jpg",
+      "clip_query": "Korea cherry blossoms"
+    },
+    {
+      "kicker": "MISTAKE 1",
+      "title": "First Flowers Aren’t Peak",
+      "sub": "Full bloom follows about a week later",
+      "voice": "First flowers aren't peak. Full bloom follows about a week later; check 만개.",
+      "image": "photo-korea-cherry-blossom-2027.jpg",
+      "clip_query": "Seoul cherry blossoms"
+    },
+    {
+      "kicker": "MISTAKE 2",
+      "title": "Jinhae Before 9 AM",
+      "sub": "Go on a weekday; arrive before nine",
+      "voice": "For Jinhae, go on a weekday, arrive before nine, and walk between spots.",
+      "photo_query": "Jinhae Yeojwacheon cherry blossoms",
+      "require": [
+        "jinhae",
+        "yeojwacheon"
+      ],
+      "clip_query": "Jinhae blossom festival"
+    },
+    {
+      "kicker": "MISTAKE 3",
+      "title": "Pack For Cool Mornings",
+      "sub": "Bring layers and a mask; check dust",
+      "voice": "Mornings are cool; pack layers and a mask. Check AirKorea for dust.",
+      "image": "photo-korea-packing-list.jpg",
+      "ai_image": "A simple illustration of a light jacket and a face mask laid neatly beside a small travel bag, with no text, logos, faces, or real place.",
+      "clip_query": "spring travel layers"
+    },
+    {
+      "end": true,
+      "title": "New Korea tips",
+      "sub": "Five days a week",
+      "voice": "Subscribe for more Korea tips five days a week."
+    }
+  ],
+  "thumb": {
+    "plain": true,
+    "line1": "3 WEEKS: FOLLOW BLOO",
+    "line2": ""
+  }
+}
