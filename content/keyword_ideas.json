@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-13T18:45+09:00",
+ "updated": "2026-12-20T10:19+09:00",
  "seeds": 79,
- "suggestions": 636,
+ "suggestions": 635,
  "gaps": [
+  {
+   "query": "korea shopping online",
+   "seeds": [
+    "korea shopping"
+   ],
+   "score": 10
+  },
   {
    "query": "seoraksan national park",
    "seeds": [
@@ -18,16 +25,9 @@
    "score": 9
   },
   {
-   "query": "jeju island purple fields",
+   "query": "korean bbq spokane",
    "seeds": [
-    "jeju island"
-   ],
-   "score": 9
-  },
-  {
-   "query": "korea shopping online",
-   "seeds": [
-    "korea shopping"
+    "korean bbq"
    ],
    "score": 9
   },
@@ -46,6 +46,13 @@
    "score": 9
   },
   {
+   "query": "korean words for travelers",
+   "seeds": [
+    "korean phrases for travelers"
+   ],
+   "score": 9
+  },
+  {
    "query": "korea winter travel package",
    "seeds": [
     "korea winter travel"
@@ -60,6 +67,13 @@
    "score": 8
   },
   {
+   "query": "jeju island solo leveling",
+   "seeds": [
+    "jeju island"
+   ],
+   "score": 8
+  },
+  {
    "query": "t money card seoul",
    "seeds": [
     "t money card"
@@ -70,13 +84,6 @@
    "query": "korea esim unlimited data",
    "seeds": [
     "korea esim"
-   ],
-   "score": 8
-  },
-  {
-   "query": "korean bbq ellensburg",
-   "seeds": [
-    "korean bbq"
    ],
    "score": 8
   },
@@ -102,13 +109,6 @@
    "score": 8
   },
   {
-   "query": "jeju island purple",
-   "seeds": [
-    "jeju island"
-   ],
-   "score": 7
-  },
-  {
    "query": "seoul subway system",
    "seeds": [
     "seoul subway"
@@ -119,6 +119,20 @@
    "query": "t money card apple wallet",
    "seeds": [
     "t money card"
+   ],
+   "score": 7
+  },
+  {
+   "query": "korea sim card price",
+   "seeds": [
+    "korea sim card"
+   ],
+   "score": 7
+  },
+  {
+   "query": "korea esim red",
+   "seeds": [
+    "korea esim"
    ],
    "score": 7
   },
@@ -151,7 +165,7 @@
    "score": 7
   },
   {
-   "query": "korean bbq richland wa",
+   "query": "korean bbq cda",
    "seeds": [
     "korean bbq"
    ],
@@ -165,30 +179,9 @@
    "score": 7
   },
   {
-   "query": "k-eta us citizen",
-   "seeds": [
-    "k-eta"
-   ],
-   "score": 7
-  },
-  {
    "query": "hongdae boy",
    "seeds": [
     "hongdae"
-   ],
-   "score": 7
-  },
-  {
-   "query": "gangnam bbq",
-   "seeds": [
-    "gangnam"
-   ],
-   "score": 7
-  },
-  {
-   "query": "hanbok rentals near gyeongbokgung palace",
-   "seeds": [
-    "hanbok rental"
    ],
    "score": 7
   },
@@ -198,13 +191,6 @@
     "nami island"
    ],
    "score": 7
-  },
-  {
-   "query": "korea travel packages",
-   "seeds": [
-    "korea travel"
-   ],
-   "score": 6
   },
   {
    "query": "seoul travel packages",
@@ -235,16 +221,9 @@
    "score": 6
   },
   {
-   "query": "korea sim card price",
+   "query": "ktx train speed",
    "seeds": [
-    "korea sim card"
-   ],
-   "score": 6
-  },
-  {
-   "query": "korea esim red",
-   "seeds": [
-    "korea esim"
+    "ktx train"
    ],
    "score": 6
   },
@@ -256,23 +235,23 @@
    "score": 6
   },
   {
-   "query": "korea budget deficit",
-   "seeds": [
-    "korea budget"
-   ],
-   "score": 6
-  },
-  {
-   "query": "korean street food sandwich",
+   "query": "korean street food names with pictures",
    "seeds": [
     "korean street food"
    ],
    "score": 6
   },
   {
-   "query": "korean bbq yakima",
+   "query": "k-eta us citizen",
    "seeds": [
-    "korean bbq"
+    "k-eta"
+   ],
+   "score": 6
+  },
+  {
+   "query": "olive young seattle",
+   "seeds": [
+    "olive young"
    ],
    "score": 6
   },
@@ -280,13 +259,6 @@
    "query": "hongdae south korea",
    "seeds": [
     "hongdae"
-   ],
-   "score": 6
-  },
-  {
-   "query": "gangnam korean restaurant",
-   "seeds": [
-    "gangnam"
    ],
    "score": 6
   },
@@ -305,9 +277,16 @@
    "score": 6
   },
   {
-   "query": "dmz tournament",
+   "query": "dmz tourniquet",
    "seeds": [
     "dmz tour"
+   ],
+   "score": 6
+  },
+  {
+   "query": "hanbok rentals near gyeongbokgung palace",
+   "seeds": [
+    "hanbok rental"
    ],
    "score": 6
   },
@@ -326,7 +305,7 @@
    "score": 6
   },
   {
-   "query": "korea winter fashion",
+   "query": "korea winter outfit",
    "seeds": [
     "korea winter"
    ],
@@ -340,9 +319,9 @@
    "score": 6
   },
   {
-   "query": "seoul itinerary 5 days pdf",
+   "query": "korea travel packages",
    "seeds": [
-    "seoul itinerary"
+    "korea travel"
    ],
    "score": 5
   },
@@ -357,20 +336,6 @@
    "query": "seoul food charlotte nc",
    "seeds": [
     "seoul food"
-   ],
-   "score": 5
-  },
-  {
-   "query": "jeju island solo leveling",
-   "seeds": [
-    "jeju island"
-   ],
-   "score": 5
-  },
-  {
-   "query": "gyeongju national museum",
-   "seeds": [
-    "gyeongju"
    ],
    "score": 5
   },
@@ -410,35 +375,28 @@
    "score": 5
   },
   {
-   "query": "korea budget per day",
+   "query": "korea budget deficit",
    "seeds": [
     "korea budget"
    ],
    "score": 5
   },
   {
-   "query": "korean street food names with pictures",
+   "query": "korean street food sandwich",
    "seeds": [
     "korean street food"
    ],
    "score": 5
   },
   {
-   "query": "korean bbq tri cities",
+   "query": "korean bbq spokane valley",
    "seeds": [
     "korean bbq"
    ],
    "score": 5
   },
   {
-   "query": "k-eta official website",
-   "seeds": [
-    "k-eta"
-   ],
-   "score": 5
-  },
-  {
-   "query": "korea entry requirements for australian",
+   "query": "korea entry requirements for singaporeans",
    "seeds": [
     "korea entry requirements"
    ],
@@ -452,6 +410,13 @@
    "score": 5
   },
   {
+   "query": "gangnam korean restaurant",
+   "seeds": [
+    "gangnam"
+   ],
+   "score": 5
+  },
+  {
    "query": "korean beauty shopping seoul olive young",
    "seeds": [
     "korean skincare shopping"
@@ -459,7 +424,7 @@
    "score": 5
   },
   {
-   "query": "dmz tourniquet",
+   "query": "dmz tournament",
    "seeds": [
     "dmz tour"
    ],
@@ -487,6 +452,13 @@
    "score": 5
   },
   {
+   "query": "korea winter fashion",
+   "seeds": [
+    "korea winter"
+   ],
+   "score": 5
+  },
+  {
    "query": "first time in korea tv show",
    "seeds": [
     "first time in korea"
@@ -501,9 +473,23 @@
    "score": 4
   },
   {
+   "query": "jeju island population",
+   "seeds": [
+    "jeju island"
+   ],
+   "score": 4
+  },
+  {
    "query": "things to do in jeju island in november",
    "seeds": [
     "things to do in jeju"
+   ],
+   "score": 4
+  },
+  {
+   "query": "gyeongju national museum",
+   "seeds": [
+    "gyeongju"
    ],
    "score": 4
   },
@@ -522,23 +508,9 @@
    "score": 4
   },
   {
-   "query": "t money card app",
+   "query": "t money card on iphone",
    "seeds": [
     "t money card"
-   ],
-   "score": 4
-  },
-  {
-   "query": "ktx train speed",
-   "seeds": [
-    "ktx train"
-   ],
-   "score": 4
-  },
-  {
-   "query": "korea sim card unlimited data",
-   "seeds": [
-    "korea sim card"
    ],
    "score": 4
   },
@@ -550,16 +522,44 @@
    "score": 4
   },
   {
-   "query": "kakao tapas",
+   "query": "tax refund korea percentage",
    "seeds": [
-    "kakao t"
+    "tax refund korea"
    ],
    "score": 4
   },
   {
-   "query": "tax refund korea percentage",
+   "query": "korean food to try singapore",
    "seeds": [
-    "tax refund korea"
+    "korean food to try"
+   ],
+   "score": 4
+  },
+  {
+   "query": "vegetarian korean cookbook",
+   "seeds": [
+    "vegetarian korea"
+   ],
+   "score": 4
+  },
+  {
+   "query": "korea visa for indians",
+   "seeds": [
+    "korea visa"
+   ],
+   "score": 4
+  },
+  {
+   "query": "k-eta official website",
+   "seeds": [
+    "k-eta"
+   ],
+   "score": 4
+  },
+  {
+   "query": "korea entry requirements for canadians",
+   "seeds": [
+    "korea entry requirements"
    ],
    "score": 4
   }
@@ -587,18 +587,6 @@
    ]
   },
   {
-   "query": "seoul winter festival",
-   "seeds": [
-    "seoul winter"
-   ],
-   "score": 10,
-   "pages": [
-    "korea-winter-travel-guide.html",
-    "day-trips-from-seoul.html",
-    "korea-winter-festivals.html"
-   ]
-  },
-  {
    "query": "t money card korea",
    "seeds": [
     "t money card"
@@ -606,19 +594,18 @@
    "score": 9,
    "pages": [
     "korea-transit-card-guide.html",
-    "wowpass-card-korea.html",
-    "korea-money-exchange.html"
+    "korea-money-exchange.html",
+    "wowpass-card-korea.html"
    ]
   },
   {
-   "query": "incheon airport to seoul station",
+   "query": "kakao talk app",
    "seeds": [
-    "incheon airport to seoul"
+    "kakao t"
    ],
    "score": 9,
    "pages": [
-    "incheon-airport-to-seoul.html",
-    "arriving-in-korea-checklist.html"
+    "kakaotalk-korea-guide.html"
    ]
   },
   {
@@ -652,18 +639,6 @@
    ]
   },
   {
-   "query": "seoul winter festival 2026",
-   "seeds": [
-    "seoul winter"
-   ],
-   "score": 9,
-   "pages": [
-    "korea-winter-travel-guide.html",
-    "day-trips-from-seoul.html",
-    "korea-winter-festivals.html"
-   ]
-  },
-  {
    "query": "things to do in seoul for young adults",
    "seeds": [
     "things to do in seoul"
@@ -693,27 +668,6 @@
    "score": 8,
    "pages": [
     "sim-esim-wifi-korea.html"
-   ]
-  },
-  {
-   "query": "incheon airport to seoul train",
-   "seeds": [
-    "incheon airport to seoul"
-   ],
-   "score": 8,
-   "pages": [
-    "incheon-airport-to-seoul.html",
-    "arriving-in-korea-checklist.html"
-   ]
-  },
-  {
-   "query": "kakao talk app",
-   "seeds": [
-    "kakao t"
-   ],
-   "score": 8,
-   "pages": [
-    "kakaotalk-korea-guide.html"
    ]
   },
   {
@@ -765,7 +719,7 @@
    "pages": [
     "seoul-neighborhoods-guide.html",
     "seoul-subway-for-foreigners.html",
-    "korea-ski-resorts-guide.html"
+    "korea-in-march.html"
    ]
   },
   {
@@ -786,9 +740,9 @@
    ],
    "score": 7,
    "pages": [
+    "korean-public-holidays.html",
     "korea-travel-budget.html",
-    "korea-trip-cost-calculator.html",
-    "korean-public-holidays.html"
+    "korea-trip-cost-calculator.html"
    ]
   },
   {
@@ -799,7 +753,7 @@
    "score": 7,
    "pages": [
     "korea-travel-mistakes.html",
-    "korea-winter-travel-guide.html",
+    "seoul-travel-pass.html",
     "hanbok-rental-guide.html"
    ]
   },
@@ -831,20 +785,9 @@
    ],
    "score": 7,
    "pages": [
+    "jeju-3-day-itinerary.html",
     "korea-in-november.html",
-    "korea-in-december.html",
-    "jeju-3-day-itinerary.html"
-   ]
-  },
-  {
-   "query": "gyeongju world",
-   "seeds": [
-    "gyeongju"
-   ],
-   "score": 7,
-   "pages": [
-    "lotte-world-vs-everland.html",
-    "gyeongju-1-day-itinerary.html"
+    "korea-in-january.html"
    ]
   },
   {
@@ -855,6 +798,16 @@
    "score": 7,
    "pages": [
     "jeonju-hanok-village-from-seoul.html"
+   ]
+  },
+  {
+   "query": "korea itinerary 14 days",
+   "seeds": [
+    "korea itinerary"
+   ],
+   "score": 7,
+   "pages": [
+    "seoul-3-day-itinerary.html"
    ]
   },
   {
@@ -869,25 +822,22 @@
    ]
   },
   {
-   "query": "ktx trains korea",
+   "query": "ktx train map",
    "seeds": [
     "ktx train"
    ],
    "score": 7,
    "pages": [
-    "jeonju-hanok-village-from-seoul.html",
-    "ktx-train-guide.html"
+    "jeonju-hanok-village-from-seoul.html"
    ]
   },
   {
-   "query": "kakao taxi",
+   "query": "incheon airport to seoul taxi fare",
    "seeds": [
-    "kakao t"
+    "incheon airport to seoul"
    ],
    "score": 7,
    "pages": [
-    "naver-map-vs-google-maps-korea.html",
-    "kakaotalk-korea-guide.html",
     "incheon-airport-to-seoul.html"
    ]
   },
@@ -904,13 +854,13 @@
    ]
   },
   {
-   "query": "korea budget air",
+   "query": "tax refund korea online",
    "seeds": [
-    "korea budget"
+    "tax refund korea"
    ],
    "score": 7,
    "pages": [
-    "korea-domestic-flights-budget-airlines.html"
+    "olive-young-korea-guide.html"
    ]
   },
   {
@@ -938,6 +888,16 @@
    "query": "korea visa portal",
    "seeds": [
     "korea visa"
+   ],
+   "score": 7,
+   "pages": [
+    "korea-entry-k-eta-e-arrival.html"
+   ]
+  },
+  {
+   "query": "k-eta exemption",
+   "seeds": [
+    "k-eta"
    ],
    "score": 7,
    "pages": [
@@ -985,27 +945,6 @@
    ]
   },
   {
-   "query": "korean phrases for travel",
-   "seeds": [
-    "korean phrases for travelers"
-   ],
-   "score": 7,
-   "pages": [
-    "useful-korean-phrases.html"
-   ]
-  },
-  {
-   "query": "korea in december temperature",
-   "seeds": [
-    "korea in december"
-   ],
-   "score": 7,
-   "pages": [
-    "korea-winter-travel-guide.html",
-    "busan-in-winter.html"
-   ]
-  },
-  {
    "query": "jeju in december with kids",
    "seeds": [
     "jeju in december"
@@ -1016,14 +955,24 @@
    ]
   },
   {
+   "query": "korea travel requirements for us citizens",
+   "seeds": [
+    "korea travel"
+   ],
+   "score": 6,
+   "pages": [
+    "korea-entry-k-eta-e-arrival.html"
+   ]
+  },
+  {
    "query": "south korea tourist tips",
    "seeds": [
     "south korea travel tips"
    ],
    "score": 6,
    "pages": [
-    "hanbok-rental-guide.html",
     "myeongdong-night-market.html",
+    "hanbok-rental-guide.html",
     "sim-esim-wifi-korea.html"
    ]
   },
@@ -1044,8 +993,20 @@
    ],
    "score": 6,
    "pages": [
-    "korean-food-to-try.html",
-    "myeongdong-night-market.html"
+    "myeongdong-night-market.html",
+    "korean-food-to-try.html"
+   ]
+  },
+  {
+   "query": "busan travel itinerary",
+   "seeds": [
+    "busan travel"
+   ],
+   "score": 6,
+   "pages": [
+    "visit-busan-pass.html",
+    "korea-winter-travel-guide.html",
+    "korea-7-day-itinerary.html"
    ]
   },
   {
@@ -1055,9 +1016,9 @@
    ],
    "score": 6,
    "pages": [
-    "busan-1-day-itinerary.html",
     "busan-in-winter.html",
-    "things-to-do-in-busan.html"
+    "busan-1-day-itinerary.html",
+    "korea-in-november.html"
    ]
   },
   {
@@ -1069,16 +1030,6 @@
    "pages": [
     "korea-in-november.html",
     "korea-in-december.html"
-   ]
-  },
-  {
-   "query": "korea itinerary 14 days",
-   "seeds": [
-    "korea itinerary"
-   ],
-   "score": 6,
-   "pages": [
-    "seoul-3-day-itinerary.html"
    ]
   },
   {
@@ -1102,23 +1053,15 @@
    ]
   },
   {
-   "query": "ktx train map",
+   "query": "kakao taxi",
    "seeds": [
-    "ktx train"
+    "kakao t"
    ],
    "score": 6,
    "pages": [
-    "jeonju-hanok-village-from-seoul.html"
-   ]
-  },
-  {
-   "query": "incheon airport to seoul station train",
-   "seeds": [
-    "incheon airport to seoul"
-   ],
-   "score": 6,
-   "pages": [
-    "incheon-airport-to-seoul.html"
+    "naver-map-vs-google-maps-korea.html",
+    "incheon-airport-to-seoul.html",
+    "kakaotalk-korea-guide.html"
    ]
   },
   {
@@ -1129,28 +1072,28 @@
    "score": 6,
    "pages": [
     "seoul-subway-for-foreigners.html",
-    "seoul-shopping-districts.html",
-    "incheon-airport-to-seoul.html"
+    "incheon-airport-to-seoul.html",
+    "seoul-shopping-districts.html"
    ]
   },
   {
-   "query": "tax refund korea online",
+   "query": "korea budget air",
    "seeds": [
-    "tax refund korea"
+    "korea budget"
    ],
    "score": 6,
    "pages": [
-    "olive-young-korea-guide.html"
+    "korea-domestic-flights-budget-airlines.html"
    ]
   },
   {
-   "query": "k-eta exemption",
+   "query": "korean bbq sauce",
    "seeds": [
-    "k-eta"
+    "korean bbq"
    ],
    "score": 6,
    "pages": [
-    "korea-entry-k-eta-e-arrival.html"
+    "korean-bbq-guide.html"
    ]
   },
   {
@@ -1174,16 +1117,6 @@
    ]
   },
   {
-   "query": "olive young korean website",
-   "seeds": [
-    "olive young"
-   ],
-   "score": 6,
-   "pages": [
-    "olive-young-korea-guide.html"
-   ]
-  },
-  {
    "query": "nami island photos",
    "seeds": [
     "nami island"
@@ -1203,8 +1136,72 @@
     "korea-festivals.html",
     "korea-in-november.html"
    ]
+  },
+  {
+   "query": "noraebang seoul",
+   "seeds": [
+    "noraebang"
+   ],
+   "score": 6,
+   "pages": [
+    "korean-bathhouse-guide.html",
+    "seoul-neighborhoods-guide.html",
+    "korea-nightlife-districts.html"
+   ]
+  },
+  {
+   "query": "korea nightlife for foreigners",
+   "seeds": [
+    "korea nightlife"
+   ],
+   "score": 6,
+   "pages": [
+    "korea-nightlife-districts.html"
+   ]
+  },
+  {
+   "query": "korea in december temperature",
+   "seeds": [
+    "korea in december"
+   ],
+   "score": 6,
+   "pages": [
+    "busan-in-winter.html",
+    "korea-winter-travel-guide.html"
+   ]
+  },
+  {
+   "query": "seoul in december temperature",
+   "seeds": [
+    "seoul in december"
+   ],
+   "score": 6,
+   "pages": [
+    "korea-winter-travel-guide.html"
+   ]
+  },
+  {
+   "query": "korea in january temperature",
+   "seeds": [
+    "korea in january"
+   ],
+   "score": 6,
+   "pages": [
+    "busan-in-winter.html",
+    "korea-winter-travel-guide.html"
+   ]
+  },
+  {
+   "query": "jeju island in january",
+   "seeds": [
+    "jeju in january"
+   ],
+   "score": 6,
+   "pages": [
+    "jeju-in-winter.html"
+   ]
   }
  ],
- "covered": 256,
+ "covered": 262,
  "note": "gaps = common searches no page title covers (new guide ideas); retitle = searches a page answers in its text but not in its title. Scores are relative, from autocomplete position."
 }
