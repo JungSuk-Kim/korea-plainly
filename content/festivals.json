@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "source": "EngService2",
  "festivals": [
   {
@@ -75,15 +75,6 @@
    "lon": 126.6946859929
   },
   {
-   "id": "4191245",
-   "title": "Culture Lounge Gyeonggi, Jang (컬처라운지 경기, 장(場))",
-   "start": "2026-04-18",
-   "end": "2026-12-15",
-   "address": "B36 Docheong-ro, Yeongtong-gu, Suwon-si, Gyeonggi-do",
-   "lat": 37.2879129896,
-   "lon": 127.0544910447
-  },
-  {
    "id": "4189787",
    "title": "2026 Seoul Street Performance Guseokguseok Live (2026 서울거리공연 구석구석라이브)",
    "start": "2026-05-01",
@@ -156,6 +147,15 @@
    "lon": 129.1625766016
   },
   {
+   "id": "4274616",
+   "title": "Gangnam Eyes Media Winter FESTA (강남아이즈 미디어 윈터페스타)",
+   "start": "2026-12-03",
+   "end": "2026-12-27",
+   "address": "B538 Teheran-ro, Gangnam-gu, Seoul",
+   "lat": 37.5088619974,
+   "lon": 127.0630730098
+  },
+  {
    "id": "1866962",
    "title": "Lighting Festival at The Garden of Morning Calm (아침고요수목원 오색별빛정원전)",
    "start": "2026-12-04",
@@ -163,15 +163,6 @@
    "address": "432 Sumogwon-ro, Gapyeong-gun, Gyeonggi-do",
    "lat": 37.7447847934,
    "lon": 127.3525659127
-  },
-  {
-   "id": "3536904",
-   "title": "Oh Slow Vintage Christmas Market (오슬로우 빈티지 크리스마스 마켓)",
-   "start": "2026-12-04",
-   "end": "2026-12-20",
-   "address": "33 Wolmi-ro, Jemulpo-gu, Incheon",
-   "lat": 37.476568524,
-   "lon": 126.6144291728
   },
   {
    "id": "1876890",
@@ -217,15 +208,6 @@
    "address": "8 Yeouido-dong, Yeongdeungpo-gu, Seoul Yeouido Hangang Park",
    "lat": 37.5263474738,
    "lon": 126.9335954317
-  },
-  {
-   "id": "3507211",
-   "title": "Jemulpo Wave Market (제물포웨이브마켓)",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "address": "33 Wolmi-ro, Jemulpo-gu, Incheon",
-   "lat": 37.4760834131,
-   "lon": 126.6146527143
   },
   {
    "id": "2758139",
@@ -286,7 +268,7 @@
    "title": "Pyeongchang Trout Festival (평창송어축제)",
    "start": "2027-01-01",
    "end": "2027-01-31",
-   "address": "3562, Gyeonggang-ro, Jinbu-myeon, Pyeongchang-gun, Gangwon-do",
+   "address": "3562, Gyeonggang-ro, Jinbu-myeon, Pyeongchang-gun, Gangwon-do Pyeongchang Trout Festival grounds, Odaecheon Stream, Jinbu-myeon",
    "lat": 37.633179513,
    "lon": 128.5569912325
   },
@@ -295,9 +277,9 @@
    "title": "Hwacheon Sancheoneo Ice Festival (얼음나라화천 산천어축제)",
    "start": "2027-01-09",
    "end": "2027-01-31",
-   "address": "137, Sancheoneo-gil, Hwacheon-eup, Hwacheon-gun, Gangwon-do",
-   "lat": 38.1126243028,
-   "lon": 127.7098811689
+   "address": "79, Sancheoneo-gil, Hwacheon-eup, Hwacheon-gun, Gangwon-do Main Venue: Hwacheoncheon Stream",
+   "lat": 38.1087286117,
+   "lon": 127.7115939273
   },
   {
    "id": "3310502",
