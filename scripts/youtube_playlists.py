@@ -36,15 +36,19 @@ LISTS = {
                   r"itinerary|days?-in"),
     "seasons": ("Korea by Season", "When to go and what to see: cherry blossoms, autumn leaves, winter festivals and month-by-month guides.",
                 r"autumn|foliage|cherry|blossom|winter|summer|spring|christmas|new-year|sunrise|festival|korea-in-|best-time"),
+    "korea-vs": ("Korea vs the World", "Korea compared with Japan, Taiwan, the US, the Philippines, Thailand and Vietnam: prices, food, "
+                 "habits and holidays, one short a day.", None),   # every hand-made comparison Short (see lists_for)
     "basics": ("Korea Travel Tips for First-Timers", "The basics, plainly explained: transport, money, apps, food and everyday life in Korea.",
                None),   # anything that fits no place or season list
 }
 
 
-def lists_for(article):
+def lists_for(article, handmade=False, long=False):
     keys = [k for k, (_, _, rule) in LISTS.items() if rule and re.search(rule, article)]
     if not any(k in keys for k in ("seoul", "busan", "jeju", "regions", "seasons")):
         keys.append("basics")
+    if handmade and not long:
+        keys.insert(0, "korea-vs")
     return keys
 
 
@@ -55,9 +59,10 @@ def main():
     state.setdefault("added", {})
     todo = []
     for v in uploads.values():
-        for k in lists_for(v.get("article", "")):
+        for k in lists_for(v.get("article", ""), v.get("handmade", False), v.get("format") == "long"):
             if k not in state["added"].get(v["youtube"], []):
                 todo.append((k, v))
+    todo.sort(key=lambda kv: kv[1].get("uploaded", ""))   # oldest first, so a series plays in order
     if not todo:
         print("playlists up to date")
         return
