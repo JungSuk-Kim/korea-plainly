@@ -111,12 +111,6 @@
     "category": "Food"
   },
   {
-    "slug": "korea-in-november",
-    "filename": "korea-in-november.html",
-    "title": "Korea in November: Things to Do in Seoul, Busan and Jeju, Weather and What to Pack",
-    "category": "Travel"
-  },
-  {
     "slug": "korea-cherry-blossom-2027",
     "filename": "korea-cherry-blossom-2027.html",
     "title": "Cherry Blossom in Korea 2027: Forecast, Best Spots and Festival Dates",
@@ -133,24 +127,6 @@
     "filename": "ktx-train-guide.html",
     "title": "How to Ride the KTX: Booking Korea's High-Speed Trains",
     "category": "Transport"
-  },
-  {
-    "slug": "korea-in-december",
-    "filename": "korea-in-december.html",
-    "title": "Korea in December: Things to Do in Seoul, Busan and Jeju, Weather and What to Pack",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-january",
-    "filename": "korea-in-january.html",
-    "title": "Korea in January: Things to Do in Seoul, Busan and Jeju, Weather and What to Pack",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-february",
-    "filename": "korea-in-february.html",
-    "title": "Korea in February: Seoul Weather, Seollal 2027 and What to Do",
-    "category": "Travel"
   },
   {
     "slug": "korea-winter-festivals",
@@ -222,54 +198,6 @@
     "slug": "seoul-vs-busan",
     "filename": "seoul-vs-busan.html",
     "title": "First Time in Korea: Seoul or Busan? How to Choose (or Do Both)",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-march",
-    "filename": "korea-in-march.html",
-    "title": "Korea in March: Seoul, Busan and Jeju Weather, What to Wear and What to Do",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-october",
-    "filename": "korea-in-october.html",
-    "title": "Korea in October: Seoul, Busan and Jeju Weather and What to Pack",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-april",
-    "filename": "korea-in-april.html",
-    "title": "Korea in April: Cherry Blossoms, Weather and What to Pack",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-may",
-    "filename": "korea-in-may.html",
-    "title": "Korea in May: Seoul, Busan and Jeju Weather, Buddha's Birthday 2027 and What to Do",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-june",
-    "filename": "korea-in-june.html",
-    "title": "Korea in June: Weather, When the Rainy Season Starts and What to Do",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-july",
-    "filename": "korea-in-july.html",
-    "title": "Korea in July: Weather, Monsoon, Festivals and What to Do",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-august",
-    "filename": "korea-in-august.html",
-    "title": "Korea in August: Weather, Heat, Typhoons and What to Do",
-    "category": "Travel"
-  },
-  {
-    "slug": "korea-in-september",
-    "filename": "korea-in-september.html",
-    "title": "Korea in September: Seoul and Gyeongju Weather, Chuseok 2027 and What to Do",
     "category": "Travel"
   },
   {
@@ -504,6 +432,24 @@
     "slug": "namhae-island-road-trip",
     "filename": "namhae-island-road-trip.html",
     "title": "Namhae Road Trip: German Village, Boriam and Sea-View Cafes",
+    "category": "Travel"
+  },
+  {
+    "slug": "korea-in-spring",
+    "filename": "korea-in-spring.html",
+    "title": "Korea in Spring: March, April and May Weather, Cherry Blossoms and What to Pack",
+    "category": "Travel"
+  },
+  {
+    "slug": "korea-in-summer",
+    "filename": "korea-in-summer.html",
+    "title": "Korea in Summer: June, July and August Weather, Rainy Season and What to Do",
+    "category": "Travel"
+  },
+  {
+    "slug": "korea-in-autumn",
+    "filename": "korea-in-autumn.html",
+    "title": "Korea in Autumn: September, October and November Weather, Foliage and What to Pack",
     "category": "Travel"
   }
 ]

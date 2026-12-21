@@ -275,6 +275,10 @@
     "hash": "6b29039283df",
     "updated": "2026-12-14"
   },
+  "korea-in-autumn.html": {
+    "hash": "d685458598cd",
+    "updated": "2026-12-22"
+  },
   "korea-in-december.html": {
     "hash": "e0b529341e50",
     "updated": "2026-12-15"
@@ -314,6 +318,14 @@
   "korea-in-september.html": {
     "hash": "f2853f3017e6",
     "updated": "2026-12-13"
+  },
+  "korea-in-spring.html": {
+    "hash": "402c5f85e8ad",
+    "updated": "2026-12-22"
+  },
+  "korea-in-summer.html": {
+    "hash": "15df98d43fba",
+    "updated": null
   },
   "korea-intercity-bus-guide.html": {
     "hash": "bc10abb2a75d",
@@ -392,7 +404,7 @@
     "updated": "2026-12-19"
   },
   "korea-winter-travel-guide.html": {
-    "hash": "f862b4eace18",
+    "hash": "8e79f3078fe7",
     "updated": "2026-12-22"
   },
   "korean-atm-guide.html": {

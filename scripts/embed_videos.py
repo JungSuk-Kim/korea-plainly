@@ -64,6 +64,9 @@ def block(slug, v, nl, first=True):
     ])
 
 
+MAX_SHORTS = 2
+
+
 def main():
     path = ROOT / "content" / "videos.json"
     videos = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
@@ -76,6 +79,10 @@ def main():
         new = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\r?\n?", "", s, flags=re.S)
         entries = videos.get(p.stem) or []
         entries = [e for e in (entries if isinstance(entries, list) else [entries]) if (ROOT / e["poster"]).exists()]
+        # a page shows every long-form but at most MAX_SHORTS Shorts (the newest), so merged pages stay readable
+        shorts = sorted((e for e in entries if e.get("format") != "long"), key=lambda e: e.get("uploaded", ""), reverse=True)
+        keep = {id(e) for e in shorts[:MAX_SHORTS]}
+        entries = [e for e in entries if e.get("format") == "long" or id(e) in keep]
         art = new.find("<article")
         for k, v in enumerate(entries):
             # "top" (default): just after the table of contents; "end": before the FAQ, or the last section

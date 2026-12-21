@@ -374,5 +374,53 @@
   "yeosu-travel-hyangilam-hermitage.html": {
     "to": "yeosu.html",
     "title": "Yeosu travel guide"
+  },
+  "korea-in-march.html": {
+    "to": "korea-in-spring.html",
+    "title": "Korea in Spring: March, April and May Weather, Cherry Blossoms and What to Pack"
+  },
+  "korea-in-april.html": {
+    "to": "korea-in-spring.html",
+    "title": "Korea in Spring: March, April and May Weather, Cherry Blossoms and What to Pack"
+  },
+  "korea-in-may.html": {
+    "to": "korea-in-spring.html",
+    "title": "Korea in Spring: March, April and May Weather, Cherry Blossoms and What to Pack"
+  },
+  "korea-in-june.html": {
+    "to": "korea-in-summer.html",
+    "title": "Korea in Summer: June, July and August Weather, Rainy Season and What to Do"
+  },
+  "korea-in-july.html": {
+    "to": "korea-in-summer.html",
+    "title": "Korea in Summer: June, July and August Weather, Rainy Season and What to Do"
+  },
+  "korea-in-august.html": {
+    "to": "korea-in-summer.html",
+    "title": "Korea in Summer: June, July and August Weather, Rainy Season and What to Do"
+  },
+  "korea-in-september.html": {
+    "to": "korea-in-autumn.html",
+    "title": "Korea in Autumn: September, October and November Weather, Foliage and What to Pack"
+  },
+  "korea-in-october.html": {
+    "to": "korea-in-autumn.html",
+    "title": "Korea in Autumn: September, October and November Weather, Foliage and What to Pack"
+  },
+  "korea-in-november.html": {
+    "to": "korea-in-autumn.html",
+    "title": "Korea in Autumn: September, October and November Weather, Foliage and What to Pack"
+  },
+  "korea-in-december.html": {
+    "to": "korea-winter-travel-guide.html",
+    "title": "Korea in Winter: Seoul Winter Temperature, What to Wear and a 7-Day Itinerary"
+  },
+  "korea-in-january.html": {
+    "to": "korea-winter-travel-guide.html",
+    "title": "Korea in Winter: Seoul Winter Temperature, What to Wear and a 7-Day Itinerary"
+  },
+  "korea-in-february.html": {
+    "to": "korea-winter-travel-guide.html",
+    "title": "Korea in Winter: Seoul Winter Temperature, What to Wear and a 7-Day Itinerary"
   }
 }

@@ -74,15 +74,17 @@
       "place": "end"
     }
   ],
-  "korea-in-november": {
-    "youtube": "dZHgCjZqXwY",
-    "title": "Korea In November: What To Pack For Changing Weather",
-    "uploaded": "2026-10-19T15:00:04+09:00",
-    "seconds": 37,
-    "poster": "img/video-korea-in-november.jpg",
-    "description": "Korea In November: What To Pack For Changing Weather: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "korea-in-autumn": [
+    {
+      "youtube": "dZHgCjZqXwY",
+      "title": "Korea In November: What To Pack For Changing Weather",
+      "uploaded": "2026-10-19T15:00:04+09:00",
+      "seconds": 37,
+      "poster": "img/video-korea-in-november.jpg",
+      "description": "Korea In November: What To Pack For Changing Weather: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "olive-young-korea-guide": {
     "youtube": "oRDEWeKT3Z4",
     "title": "Olive Young Korea Shopping: Get The Tax Refund",
@@ -114,7 +116,7 @@
       "place": "end"
     }
   ],
-  "korea-in-december": [
+  "korea-winter-travel-guide": [
     {
       "youtube": "apUaMdk-ycI",
       "title": "Korea in December: What to Wear and Do",
@@ -132,17 +134,56 @@
       "poster": "img/video-korea-in-december.jpg",
       "description": "Seoul in December vs Manila: What to Pack (25°C Colder): the short version of our guide.",
       "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "mJRA6nV6VJs",
+      "title": "Korea In January: What To Pack And Do",
+      "uploaded": "2026-10-26T14:58:24+09:00",
+      "seconds": 37,
+      "poster": "img/video-korea-in-january.jpg",
+      "description": "Korea In January: What To Pack And Do: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "SElTmhw6JUM",
+      "title": "Korea in December, January and February: Weather and What to Do",
+      "uploaded": "2026-11-03T17:21:18+09:00",
+      "seconds": 359,
+      "poster": "img/video-korea-winter-travel-guide-long.jpg",
+      "format": "long",
+      "description": "Korea in December, January and February: Weather and What to Do: the full guide as a video.",
+      "caption": "Watch the whole guide, with maps (6 minutes)"
+    },
+    {
+      "youtube": "EKSnEZxPeNE",
+      "title": "Korea In January: What To Wear And Do",
+      "uploaded": "2026-11-09T16:52:19+09:00",
+      "seconds": 38,
+      "poster": "img/video-korea-winter-travel-guide.jpg",
+      "description": "Korea In January: What To Wear And Do: the short version of our guide.",
+      "caption": "Short on time? The guide in under a minute",
+      "place": "end"
+    },
+    {
+      "youtube": "E5kcKr1OcAc",
+      "title": "Bungeoppang vs Taiyaki: Fish Bread in Seoul vs Tokyo",
+      "uploaded": "2026-12-21T22:00:00+09:00",
+      "seconds": 27,
+      "poster": "img/video-korea-winter-travel-guide.jpg",
+      "description": "Bungeoppang vs Taiyaki: Fish Bread in Seoul vs Tokyo: the short version of our guide.",
+      "caption": "Short on time? The guide in under a minute",
+      "place": "end"
+    },
+    {
+      "youtube": "IBu_Y2JxwKk",
+      "title": "Korea in February Weather: What to Pack",
+      "uploaded": "2026-11-04T16:26:24+09:00",
+      "seconds": 41,
+      "poster": "img/video-korea-in-february.jpg",
+      "description": "Korea in February: Pack Smart, Plan Seollal: the short version of our guide.",
+      "caption": "Watch the one-minute version"
     }
   ],
-  "korea-in-january": {
-    "youtube": "mJRA6nV6VJs",
-    "title": "Korea In January: What To Pack And Do",
-    "uploaded": "2026-10-26T14:58:24+09:00",
-    "seconds": 37,
-    "poster": "img/video-korea-in-january.jpg",
-    "description": "Korea In January: What To Pack And Do: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
   "korea-10-day-itinerary": [
     {
       "youtube": "e8eL0hCR8bs",
@@ -203,47 +244,6 @@
     "seconds": 40,
     "poster": "img/video-korea-packing-list.jpg",
     "description": "Korea Packing List: What to Bring in Every Season: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
-  "korea-winter-travel-guide": [
-    {
-      "youtube": "SElTmhw6JUM",
-      "title": "Korea in December, January and February: Weather and What to Do",
-      "uploaded": "2026-11-03T17:21:18+09:00",
-      "seconds": 359,
-      "poster": "img/video-korea-winter-travel-guide-long.jpg",
-      "format": "long",
-      "description": "Korea in December, January and February: Weather and What to Do: the full guide as a video.",
-      "caption": "Watch the whole guide, with maps (6 minutes)"
-    },
-    {
-      "youtube": "EKSnEZxPeNE",
-      "title": "Korea In January: What To Wear And Do",
-      "uploaded": "2026-11-09T16:52:19+09:00",
-      "seconds": 38,
-      "poster": "img/video-korea-winter-travel-guide.jpg",
-      "description": "Korea In January: What To Wear And Do: the short version of our guide.",
-      "caption": "Short on time? The guide in under a minute",
-      "place": "end"
-    },
-    {
-      "youtube": "E5kcKr1OcAc",
-      "title": "Bungeoppang vs Taiyaki: Fish Bread in Seoul vs Tokyo",
-      "uploaded": "2026-12-21T22:00:00+09:00",
-      "seconds": 27,
-      "poster": "img/video-korea-winter-travel-guide.jpg",
-      "description": "Bungeoppang vs Taiyaki: Fish Bread in Seoul vs Tokyo: the short version of our guide.",
-      "caption": "Short on time? The guide in under a minute",
-      "place": "end"
-    }
-  ],
-  "korea-in-february": {
-    "youtube": "IBu_Y2JxwKk",
-    "title": "Korea in February Weather: What to Pack",
-    "uploaded": "2026-11-04T16:26:24+09:00",
-    "seconds": 41,
-    "poster": "img/video-korea-in-february.jpg",
-    "description": "Korea in February: Pack Smart, Plan Seollal: the short version of our guide.",
     "caption": "Watch the one-minute version"
   },
   "korea-ski-resorts-guide": {
@@ -439,15 +439,17 @@
     "description": "Seoul vs Taipei Street Food: What $7 Gets You: the short version of our guide.",
     "caption": "Watch the one-minute version"
   },
-  "korea-in-march": {
-    "youtube": "1o6V7PI3ER0",
-    "title": "Korea in March: Don't Skip Warm Layers",
-    "uploaded": "2026-12-11T00:24:30+09:00",
-    "seconds": 37,
-    "poster": "img/video-korea-in-march.jpg",
-    "description": "Korea in March: Don't Skip Warm Layers: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "korea-in-spring": [
+    {
+      "youtube": "1o6V7PI3ER0",
+      "title": "Korea in March: Don't Skip Warm Layers",
+      "uploaded": "2026-12-11T00:24:30+09:00",
+      "seconds": 37,
+      "poster": "img/video-korea-in-march.jpg",
+      "description": "Korea in March: Don't Skip Warm Layers: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "naver-map-vs-google-maps-korea": {
     "youtube": "3tQowpy9VX4",
     "title": "Google Maps in Korea: 3 Things Americans Get Wrong | Korea vs #6",
