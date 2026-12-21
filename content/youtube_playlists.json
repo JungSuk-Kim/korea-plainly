@@ -6,7 +6,8 @@
     "seasons": "PLPAmMLMMHRV0",
     "jeju": "PLAWfo6ykY960",
     "basics": "PLVPmVKfBaFtA",
-    "regions": "PLW5iD9URH6lw"
+    "regions": "PLW5iD9URH6lw",
+    "korea-vs": "PLVxBmlIdXagM"
   },
   "added": {
     "P5Dq3oF2XfY": [
@@ -127,19 +128,24 @@
       "basics"
     ],
     "IK8i5VnZ9C4": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "WMU9mGJ_lGc": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "qfzGAvVaR0A": [
-      "seoul"
+      "seoul",
+      "korea-vs"
     ],
     "gM6FWpXxoTI": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "Q6iD05lcBg8": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "c6p-0c--E0Y": [
       "seasons"
@@ -158,29 +164,37 @@
       "seasons"
     ],
     "4O5r0Geb_So": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "3tQowpy9VX4": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "qHLmYnzgoSI": [
-      "seasons"
+      "seasons",
+      "korea-vs"
     ],
     "nJpAaqgGHgE": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "EI3gsFlsspU": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "E5kcKr1OcAc": [
-      "seasons"
+      "seasons",
+      "korea-vs"
     ],
     "3fQRmXZWOls": [
       "seoul",
-      "seasons"
+      "seasons",
+      "korea-vs"
     ],
     "bhwU9wW0D9A": [
-      "seasons"
+      "seasons",
+      "korea-vs"
     ],
     "ZTRYtwUvHow": [
       "regions",
@@ -200,16 +214,20 @@
     ],
     "ZO_cvlZdqzY": [
       "seoul",
-      "seasons"
+      "seasons",
+      "korea-vs"
     ],
     "H5zjoIrRjl0": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "1VdO2kfNpo8": [
-      "basics"
+      "basics",
+      "korea-vs"
     ],
     "yFTNM_w7Mpc": [
-      "basics"
+      "basics",
+      "korea-vs"
     ]
   }
 }
