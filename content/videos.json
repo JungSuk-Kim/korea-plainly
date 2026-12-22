@@ -206,15 +206,26 @@
       "place": "end"
     }
   ],
-  "christmas-new-year-seoul": {
-    "youtube": "BMaEaDAh6O4",
-    "title": "Seoul in December: Christmas Lights and New Year's Eve",
-    "uploaded": "2026-10-30T15:59:42+09:00",
-    "seconds": 36,
-    "poster": "img/video-christmas-new-year-seoul.jpg",
-    "description": "Seoul in December: Christmas Lights and New Year's Eve: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "christmas-new-year-seoul": [
+    {
+      "youtube": "BMaEaDAh6O4",
+      "title": "Seoul in December: Christmas Lights and New Year's Eve",
+      "uploaded": "2026-10-30T15:59:42+09:00",
+      "seconds": 36,
+      "poster": "img/video-christmas-new-year-seoul.jpg",
+      "description": "Seoul in December: Christmas Lights and New Year's Eve: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "ZO_cvlZdqzY",
+      "title": "Korea vs Japan Christmas: ₩600,000 Cake or a KFC Bucket? | Korea vs #12",
+      "uploaded": "2026-12-22T22:00:00+09:00",
+      "seconds": 31,
+      "poster": "img/video-christmas-new-year-seoul.jpg",
+      "description": "Korea vs Japan Christmas: ₩600,000 Cake or a KFC Bucket? | Korea vs #12: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "korea-winter-festivals": [
     {
       "youtube": "TLc-ukGZnAc",
