@@ -450,15 +450,26 @@
     "description": "Busan vs Seoul in Winter: Pack for Sea Wind: the short version of our guide.",
     "caption": "Watch the one-minute version"
   },
-  "korean-street-food-guide": {
-    "youtube": "4O5r0Geb_So",
-    "title": "Seoul vs Taipei Street Food: What $7 Gets You | Korea vs #5",
-    "uploaded": "2026-12-09T22:00:00+09:00",
-    "seconds": 25,
-    "poster": "img/video-korean-street-food-guide.jpg",
-    "description": "Seoul vs Taipei Street Food: What $7 Gets You: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "korean-street-food-guide": [
+    {
+      "youtube": "4O5r0Geb_So",
+      "title": "Seoul vs Taipei Street Food: What $7 Gets You | Korea vs #5",
+      "uploaded": "2026-12-09T22:00:00+09:00",
+      "seconds": 25,
+      "poster": "img/video-korean-street-food-guide.jpg",
+      "description": "Seoul vs Taipei Street Food: What $7 Gets You: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "H5zjoIrRjl0",
+      "title": "Seoul vs Taipei Night Market: $4 Pancake or $3 Giant Chicken? | Korea vs #14",
+      "uploaded": "2026-12-24T22:00:00+09:00",
+      "seconds": 30,
+      "poster": "img/video-korean-street-food-guide.jpg",
+      "description": "Seoul vs Taipei Night Market: $4 Pancake or $3 Giant Chicken? | Korea vs #14: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "korea-in-spring": [
     {
       "youtube": "1o6V7PI3ER0",
