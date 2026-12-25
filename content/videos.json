@@ -423,15 +423,26 @@
     "description": "Korean Convenience Stores Don't Work Like Japan's: the short version of our guide.",
     "caption": "Watch the one-minute version"
   },
-  "korea-new-year-sunrise": {
-    "youtube": "SREwPzWDEVc",
-    "title": "Korea New Year Sunrise vs US Midnight: 3 Tips",
-    "uploaded": "2026-12-05T23:02:43+09:00",
-    "seconds": 33,
-    "poster": "img/video-korea-new-year-sunrise.jpg",
-    "description": "Korea New Year Sunrise vs US Midnight: 3 Tips: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "korea-new-year-sunrise": [
+    {
+      "youtube": "SREwPzWDEVc",
+      "title": "Korea New Year Sunrise vs US Midnight: 3 Tips",
+      "uploaded": "2026-12-05T23:02:43+09:00",
+      "seconds": 33,
+      "poster": "img/video-korea-new-year-sunrise.jpg",
+      "description": "Korea New Year Sunrise vs US Midnight: 3 Tips: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "bhwU9wW0D9A",
+      "title": "New Year's Eve in Seoul vs New York: 33 Bells vs the Ball Drop | Korea vs #15",
+      "uploaded": "2026-12-25T22:00:00+09:00",
+      "seconds": 29,
+      "poster": "img/video-korea-new-year-sunrise.jpg",
+      "description": "New Year's Eve in Seoul vs New York: 33 Bells vs the Ball Drop | Korea vs #15: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "korea-travel-mistakes": {
     "youtube": "uqTUuj8HbNo",
     "title": "Korea vs US Tipping: 4 Money Mistakes to Skip",
