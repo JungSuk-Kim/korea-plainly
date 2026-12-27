@@ -333,15 +333,26 @@
     "description": "Korea Entry Requirements 2026-27: Check These Forms: the short version of our guide.",
     "caption": "Watch the one-minute version"
   },
-  "seollal-travel-tips": {
-    "youtube": "CloTE770bpE",
-    "title": "Seollal 2027 in Korea: How to Plan Your Trip",
-    "uploaded": "2026-11-20T17:19:24+09:00",
-    "seconds": 35,
-    "poster": "img/video-seollal-travel-tips.jpg",
-    "description": "Seollal 2027 in Korea: How to Plan Your Trip: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "seollal-travel-tips": [
+    {
+      "youtube": "CloTE770bpE",
+      "title": "Seollal 2027 in Korea: How to Plan Your Trip",
+      "uploaded": "2026-11-20T17:19:24+09:00",
+      "seconds": 35,
+      "poster": "img/video-seollal-travel-tips.jpg",
+      "description": "Seollal 2027 in Korea: How to Plan Your Trip: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "yFTNM_w7Mpc",
+      "title": "Korea vs Vietnam Lunar New Year 2027: Same Moon, Different Day? | Korea vs #17",
+      "uploaded": "2026-12-27T22:00:00+09:00",
+      "seconds": 31,
+      "poster": "img/video-seollal-travel-tips.jpg",
+      "description": "Korea vs Vietnam Lunar New Year 2027: Same Moon, Different Day? | Korea vs #17: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "learn-hangul": {
     "youtube": "mfUmgX7ZeUY",
     "title": "Korean Hangul for Travel: Read Signs in an Hour",
@@ -515,6 +526,16 @@
   ],
   "korea-travel-budget": [
     {
+      "youtube": "LNup_rQZ3ik",
+      "title": "Seoul vs Taipei: Which Is Cheaper for a 3-Day Trip? (2026 Prices)",
+      "uploaded": "2026-12-27T22:00:00+09:00",
+      "seconds": 171,
+      "poster": "img/video-korea-travel-budget-long.jpg",
+      "format": "long",
+      "description": "Seoul vs Taipei: Which Is Cheaper for a 3-Day Trip? (2026 Prices): the full guide as a video.",
+      "caption": "Watch the whole guide, with maps (3 minutes)"
+    },
+    {
       "youtube": "FAfWgVv5jEQ",
       "title": "Seoul vs Tokyo Prices 2026: Which Is Cheaper Now? (Weak Yen)",
       "uploaded": "2026-12-13T22:00:00+09:00",
@@ -522,7 +543,8 @@
       "poster": "img/video-korea-travel-budget-long.jpg",
       "format": "long",
       "description": "Seoul vs Tokyo Prices 2026: Which Is Cheaper Now? (Weak Yen): the full guide as a video.",
-      "caption": "Watch the whole guide, with maps (4 minutes)"
+      "caption": "Short on time? The guide in under a minute",
+      "place": "end"
     }
   ],
   "korea-travel-apps": {
