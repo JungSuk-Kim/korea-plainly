@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "source": "EngService2",
  "festivals": [
-  {
-   "id": "4190789",
-   "title": "PAINTERS (페인터즈)",
-   "start": "2022-11-01",
-   "end": "2026-12-31",
-   "address": "3 Jeongdong-gil, Jung-gu, Seoul",
-   "lat": 37.5681732681,
-   "lon": 126.9699761132
-  },
-  {
-   "id": "4189886",
-   "title": "DDP Architecture Tour (DDP 건축투어)",
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "address": "281 Eulji-ro, Jung-gu, Seoul",
-   "lat": 37.5660539726,
-   "lon": 127.0095547691
-  },
   {
    "id": "4060947",
    "title": "Gugak Performance Jinyeon (국악공연 진연)",
@@ -37,69 +19,6 @@
    "address": "219 Gwanganhaebyeon-ro, Suyeong-gu, Busan",
    "lat": 35.1537727886,
    "lon": 129.1185199367
-  },
-  {
-   "id": "4190945",
-   "title": "Traditional Cultural Events Including the Namsan Beacon Fire Ceremony (남산봉수의식 등 전통문화행사)",
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "address": "54 Jong-ro, Jongno-gu, Seoul (Gwancheol-dong)",
-   "lat": 37.569767386,
-   "lon": 126.9836776174
-  },
-  {
-   "id": "4190532",
-   "title": "A Royal Stroll (왕가의 산책)",
-   "start": "2026-01-05",
-   "end": "2026-12-31",
-   "address": "272 Gonghang-ro, Yeongjong-gu, Incheon (Sejongno)",
-   "lat": 37.4583507123,
-   "lon": 126.4276992935
-  },
-  {
-   "id": "4190017",
-   "title": "2026 Year of Island Visits (2026 섬 방문의 해)",
-   "start": "2026-03-01",
-   "end": "2026-12-31",
-   "address": "6 Seoneosijang-gil, Yeosu-si, Jeonnam-Gwangju Special Metropolitan City",
-   "lat": 34.7395781562,
-   "lon": 127.7363717871
-  },
-  {
-   "id": "4070501",
-   "title": "Ssokssokdeul-i Festival (국립극장 쏙쏙들이페스티벌)",
-   "start": "2026-03-14",
-   "end": "2026-12-26",
-   "address": "16 Heyri-ro, Tanhyeon-myeon, Paju-si, Gyeonggi-do",
-   "lat": 37.7832839326,
-   "lon": 126.6946859929
-  },
-  {
-   "id": "4189787",
-   "title": "2026 Seoul Street Performance Guseokguseok Live (2026 서울거리공연 구석구석라이브)",
-   "start": "2026-05-01",
-   "end": "2026-12-31",
-   "address": "B172 Sejong-daero, Jongno-gu, Seoul",
-   "lat": 37.5716228233,
-   "lon": 126.9767879926
-  },
-  {
-   "id": "4190664",
-   "title": "Seoul Plaza, Where Culture Flows (문화가 흐르는 서울광장)",
-   "start": "2026-05-06",
-   "end": "2026-12-31",
-   "address": "B12 Eulji-ro, Jung-gu, Seoul",
-   "lat": 37.565448355,
-   "lon": 126.9787818353
-  },
-  {
-   "id": "4189771",
-   "title": "Eight-Colored Splendor (팔색찬란)",
-   "start": "2026-06-04",
-   "end": "2026-12-31",
-   "address": "45 Hyoja-ro 13-gil, Jongno-gu, Seoul",
-   "lat": 37.5825448754,
-   "lon": 126.9730592833
   },
   {
    "id": "4149562",
@@ -120,24 +39,6 @@
    "lon": 128.5600983436
   },
   {
-   "id": "4135883",
-   "title": "Busan Christmas Village (크리스마스 빌리지 부산)",
-   "start": "2026-11-26",
-   "end": "2026-12-25",
-   "address": "120 Suyeonggangbyeon-daero, Haeundae-gu, Busan",
-   "lat": 35.1710365257,
-   "lon": 129.1270845116
-  },
-  {
-   "id": "3583850",
-   "title": "Ulsan Christmas Market (울산 크리스마스 마켓)",
-   "start": "2026-11-27",
-   "end": "2026-12-26",
-   "address": "94 Daegongwon-ro, Nam-gu, Ulsan",
-   "lat": 35.5316566254,
-   "lon": 129.2935190325
-  },
-  {
    "id": "3565954",
    "title": "Haeundae Light Festival (해운대 빛축제)",
    "start": "2026-11-29",
@@ -145,15 +46,6 @@
    "address": "280 Haeundaehaebyeon-ro, Haeundae-gu, Busan",
    "lat": 35.1594965784,
    "lon": 129.1625766016
-  },
-  {
-   "id": "4274616",
-   "title": "Gangnam Eyes Media Winter FESTA (강남아이즈 미디어 윈터페스타)",
-   "start": "2026-12-03",
-   "end": "2026-12-27",
-   "address": "B538 Teheran-ro, Gangnam-gu, Seoul",
-   "lat": 37.5088619974,
-   "lon": 127.0630730098
   },
   {
    "id": "1866962",
@@ -199,15 +91,6 @@
    "address": "B172 Sejong-daero, Jongno-gu, Seoul",
    "lat": 37.5724321,
    "lon": 126.976902
-  },
-  {
-   "id": "4076928",
-   "title": "Hangang River Festival (한강페스티벌)",
-   "start": "2026-12-19",
-   "end": "2026-12-27",
-   "address": "8 Yeouido-dong, Yeongdeungpo-gu, Seoul Yeouido Hangang Park",
-   "lat": 37.5263474738,
-   "lon": 126.9335954317
   },
   {
    "id": "2758139",
