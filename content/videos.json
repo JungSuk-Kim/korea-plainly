@@ -425,15 +425,26 @@
     "description": "Jjimjilbang vs Onsen: Don't Get These 5 Steps Wrong: the short version of our guide.",
     "caption": "Watch the one-minute version"
   },
-  "korean-convenience-store-tips": {
-    "youtube": "Q6iD05lcBg8",
-    "title": "Korean Convenience Stores Don't Work Like Japan's | Korea vs #7",
-    "uploaded": "2026-12-12T22:00:00+09:00",
-    "seconds": 36,
-    "poster": "img/video-korean-convenience-store-tips.jpg",
-    "description": "Korean Convenience Stores Don't Work Like Japan's: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "korean-convenience-store-tips": [
+    {
+      "youtube": "Q6iD05lcBg8",
+      "title": "Korean Convenience Stores Don't Work Like Japan's | Korea vs #7",
+      "uploaded": "2026-12-12T22:00:00+09:00",
+      "seconds": 36,
+      "poster": "img/video-korean-convenience-store-tips.jpg",
+      "description": "Korean Convenience Stores Don't Work Like Japan's: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "U8wNI2dl34o",
+      "title": "Korea vs Thailand 7-Eleven: ฿35 Toastie or a ₩1,500 Kimbap? | Korea vs #20",
+      "uploaded": "2026-12-30T22:00:00+09:00",
+      "seconds": 31,
+      "poster": "img/video-korean-convenience-store-tips.jpg",
+      "description": "Korea vs Thailand 7-Eleven: ฿35 Toastie or a ₩1,500 Kimbap? | Korea vs #20: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "korea-new-year-sunrise": [
     {
       "youtube": "SREwPzWDEVc",
