@@ -266,15 +266,26 @@
     "description": "Korea Packing List: What to Bring in Every Season: the short version of our guide.",
     "caption": "Watch the one-minute version"
   },
-  "korea-ski-resorts-guide": {
-    "youtube": "jHcZOGcYw2E",
-    "title": "Korea Skiing From Seoul: Easy Shuttle Tips",
-    "uploaded": "2026-11-06T17:25:22+09:00",
-    "seconds": 38,
-    "poster": "img/video-korea-ski-resorts-guide.jpg",
-    "description": "Korea Skiing From Seoul: Easy Shuttle Tips: the short version of our guide.",
-    "caption": "Watch the one-minute version"
-  },
+  "korea-ski-resorts-guide": [
+    {
+      "youtube": "jHcZOGcYw2E",
+      "title": "Korea Skiing From Seoul: Easy Shuttle Tips",
+      "uploaded": "2026-11-06T17:25:22+09:00",
+      "seconds": 38,
+      "poster": "img/video-korea-ski-resorts-guide.jpg",
+      "description": "Korea Skiing From Seoul: Easy Shuttle Tips: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    },
+    {
+      "youtube": "CHMlQoJ656I",
+      "title": "Skiing in Korea vs Japan: ₩111,000 or ¥13,500 Day Pass? | Korea vs #21",
+      "uploaded": "2026-12-31T22:00:00+09:00",
+      "seconds": 33,
+      "poster": "img/video-korea-ski-resorts-guide.jpg",
+      "description": "Skiing in Korea vs Japan: ₩111,000 or ¥13,500 Day Pass? | Korea vs #21: the short version of our guide.",
+      "caption": "Watch the one-minute version"
+    }
+  ],
   "seoul-5-day-itinerary": [
     {
       "youtube": "gc6lAJakbrM",
